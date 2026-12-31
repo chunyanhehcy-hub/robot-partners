@@ -76,7 +76,43 @@ assert set(lib)=={'studies','sourceLinks'}
 print('News by year',Counter(r['date'][:4] for r in news['items']))
 sectors=read('data/sectors.json')
 assert all(u.startswith('https://') and label in ('快递分拣','仓储物流','工业制造','渠道与集成') for u,label in sectors.items())
-page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':read('data/talent.json'),'sectors':sectors})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8'))
+events=read('data/events.json')
+event_studies=read('data/event-studies.json')
+event_ids={e['id'] for e in events}
+firms=read('data/talent.json')
+orgs={x['org'] for x in firms}
+assert len(event_ids)==len(events) and len(events)>=63
+assert len({r['url'] for e in events for r in e['sources']})>=107
+assert len({g['name'] for e in events for g in e['guests']})>=56
+for e in events:
+    assert set(e)<={'host','primary','org','date','sector','agenda','cooperation','guests','id','title','topics','city','size','sources','alternate'}
+    assert e['sources'] and e['agenda'] and e['cooperation']
+    assert 'org' not in e or e['org'] in orgs
+    for r in e['sources']+e.get('alternate',[]):
+        assert set(r)<={'url','label','note','type'}
+        u=urllib.parse.urlsplit(r['url'])
+        assert u.scheme=='https' and u.hostname and not u.username and not u.password
+    for g in e['guests']:
+        assert set(g)<={'name','role','url','org','detail','case'}
+        assert g['url'] in {r['url'] for r in e['sources']}
+        assert 'org' not in g or g['org'] in orgs
+for study in event_studies:
+    assert len(study['examples'])>=2 and all(x['id'] in event_ids for x in study['examples'])
+research=read('data/research.json')
+methods=read('data/event-methods.json')
+for rows in research.values():
+    for row in rows:
+        assert set(row)<={'org','title','group','meta','body','rows','refs'}
+        assert row['title'] and (row['refs'] or any(k=='存档题名' for k,_ in row['rows']))
+sources=[s for rows in research.values() for row in rows for s in row['refs']]
+sources.extend(s for e in events for g in e['guests'] for s in g['case']['refs'])
+for r in sources:
+    assert set(r)<={'label','note','url'}
+    u=urllib.parse.urlsplit(r['url'])
+    assert u.scheme=='https' and u.hostname and not u.username and not u.password
+assert not re.search(r'(?<!\d)1[3-9]\d{9}(?!\d)|[\w.+-]+@[\w.-]+\.|/Users/|mailto:|tel:|微信号',pack([events,event_studies,research,methods]))
+page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':firms,'sectors':sectors,'events':events,'eventStudies':event_studies,'methods':methods,'research':research})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8')).replace('/*EVENTS*/',Path('events.js').read_text('utf-8'))
+page=page.replace('/*RESEARCH*/',Path('research.js').read_text('utf-8')).replace('/*CALC*/',Path('calculator.js').read_text('utf-8'))
 out=ROOT/'dist'
 out.mkdir(exist_ok=True)
 (out/'index.html').write_text(page,'utf-8')

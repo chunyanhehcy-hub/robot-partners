@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "m01",
+    "host": "三一机器人",
+    "primary": "三一机器人",
+    "date": "2025.02.14",
+    "title": "星火燎原·再启新程｜2025年合作伙伴大会",
+    "city": "湖南长沙",
+    "size": "15 家供应商、18 家经销商获奖，另有大客户、协会和媒体参会",
+    "sector": "物流装备",
+    "agenda": "回顾工业车辆市场、无人叉车技术与供应链表现。经销商签约授牌后发布 C7 高压锂电叉车和 A6 仓储搬运车。",
+    "cooperation": "省级与授权经销商分别签订年度销量目标。经销商按市场与服务表现评奖，供应商按质量、保供及协作贡献评奖。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "微信报道",
+        "label": "微信《叉车》编辑部原创",
+        "url": "https://mp.weixin.qq.com/s/srRNoQoF-QHiQvB0kYjjGg"
+      },
+      {
+        "type": "补充资料",
+        "label": "匠客工程机械·获奖与签约",
+        "url": "https://www.jker.cn/article/16374.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "《工业车辆·叉车》网页版",
+        "url": "https://www.forkliftyp.com/?show=4559"
+      }
+    ],
+    "org": "三一机器人"
+  },
+  {
+    "id": "m02",
+    "host": "步科股份",
+    "primary": "步科股份",
+    "date": "2025.04.27",
+    "title": "华南区域经销商大会",
+    "city": "广东深圳",
+    "size": "华南核心经销商代表百余人",
+    "sector": "自动化与视觉",
+    "agenda": "产品团队讲解物流、包装和医疗方案。国内销售与渠道团队分别介绍大客户开发和经销制度。",
+    "cooperation": "厂商大客户服务团队与经销商共同开发重点客户，按行业提供产品和应用方案。",
+    "topics": [
+      "渠道政策"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "步科股份官网·深圳",
+        "url": "https://www.kinco.cn/news/company/115"
+      }
+    ],
+    "org": "步科股份"
+  },
+  {
+    "id": "m03",
+    "host": "节卡机器人",
+    "primary": "节卡机器人",
+    "date": "2025.05.20–22",
+    "title": "全球生态合作伙伴大会",
+    "city": "上海、江苏常州，含节卡常州工厂和星宇车灯智能工厂",
+    "size": "来自五大洲的合作伙伴及技术专家，未披露人数",
+    "sector": "工业机器人",
+    "agenda": "新品体验包括复合机器人看管多台 CNC 设备。参观节卡生产与质检环节，再到星宇车灯查看螺钉锁付、插件检测、灯罩除尘和电路板搬运。",
+    "cooperation": "厂商提供售前仿真、应用开发、交付管理和备件支持，海外伙伴结合当地市场拓展销售与服务。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "交付与维保"
+    ],
+    "guests": [
+      {
+        "name": "星宇车灯",
+        "role": "工厂参访",
+        "detail": "开放常州智能工厂，接待节卡机器人大会参会代表参访。",
+        "url": "https://www.jaka.com/zh/newsDetail/545",
+        "case": {
+          "sector": "项目与应用",
+          "title": "常州车灯工厂装配与检测",
+          "status": "工厂应用",
+          "detail": "常州智能工厂使用节卡机器人进行车灯螺钉锁付、插件检测、灯罩除尘及 PCB 板搬运。2025 年 5 月，工厂开放参访。",
+          "refs": [
+            {
+              "label": "节卡机器人 · 常州工厂参访",
+              "url": "https://www.jaka.com/zh/newsDetail/545",
+              "note": "正文待复核"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "补充资料",
+        "label": "节卡机器人供稿·518智能装备在线",
+        "url": "https://www.zhineng518.com/page119?article_id=11331"
+      },
+      {
+        "type": "会议主文",
+        "label": "节卡机器人官网",
+        "url": "https://www.jaka.com/zh/newsDetail/545",
+        "note": "正文待复核"
+      }
+    ]
+  },
+  {
+    "id": "m04",
+    "host": "华沿机器人",
+    "primary": "华沿机器人",
+    "date": "2025.05.23",
+    "title": "全球合作伙伴大会",
+    "city": "广东深圳",
+    "size": "200 余名制造企业、合作伙伴、高校院所及投资机构代表",
+    "sector": "工业机器人",
+    "agenda": "现场体验 S50 大负载协作机器人。韩国、巴西和墨西哥伙伴以视频介绍当地应用，生态伙伴演讲后颁发优秀合作伙伴奖。",
+    "cooperation": "集成商、代理商、终端用户和本体厂家共同讨论柔性产线需求，配套企业分享应用经验。",
+    "topics": [
+      "工位演示",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "华为",
+        "role": "伙伴发言",
+        "detail": "政务一网通军团代表在华沿机器人深圳大会作伙伴分享。",
+        "url": "https://www.huayan-robotics.com/about-us/news/2461.html",
+        "case": {
+          "sector": "会议交流",
+          "title": "政务领域伙伴交流",
+          "status": "伙伴发言",
+          "detail": "华为政务一网通军团参加华沿机器人深圳大会，并在伙伴环节发言。",
+          "refs": [
+            {
+              "label": "华沿机器人 · 深圳伙伴大会",
+              "url": "https://www.huayan-robotics.com/about-us/news/2461.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "西门子",
+        "role": "伙伴发言",
+        "detail": "在深圳大会参加华沿机器人合作伙伴分享环节。",
+        "url": "https://www.huayan-robotics.com/about-us/news/2461.html",
+        "case": {
+          "sector": "会议交流",
+          "title": "华沿机器人深圳伙伴交流",
+          "status": "伙伴发言",
+          "detail": "西门子参加华沿机器人深圳大会的合作伙伴分享环节。",
+          "refs": [
+            {
+              "label": "华沿机器人 · 深圳伙伴大会",
+              "url": "https://www.huayan-robotics.com/about-us/news/2461.html"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "华沿机器人官网",
+        "url": "https://www.huayan-robotics.com/about-us/news/2461.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "华沿机器人供稿·中华工控网",
+        "url": "https://www.gkong.com/news/121683.html"
+      }
+    ],
+    "org": "华沿机器人（原大族机器人）"
+  },
+  {
+    "id": "m05",
+    "host": "步科股份",
+    "primary": "步科股份",
+    "date": "2025.05.26",
+    "title": "华东、华北区域经销商大会",
+    "city": "江苏常州，含步科智能制造基地",
+    "size": "华东与华北两地经销商代表",
+    "sector": "自动化与视觉",
+    "agenda": "从区域销售转到工厂参观。产品负责人讲解人机界面、伺服驱动和变频器，各团队分别介绍市场推广、大客户协作和渠道支持。",
+    "cooperation": "厂商分配市场、销售、渠道三类支持工作，经销商到工厂查看自动化生产和仓储环节。",
+    "topics": [
+      "渠道政策",
+      "参访与培训"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "步科股份供稿·518智能装备在线",
+        "url": "https://www.zhineng518.com/page119?article_id=11373&brd=1"
+      }
+    ],
+    "org": "步科股份"
+  },
+  {
+    "id": "m06",
+    "host": "珞石机器人",
+    "primary": "珞石机器人",
+    "date": "2025.06.17–18",
+    "title": "山东省智能机器人产业生态合作发展大会暨第三届珞石机器人全球合作伙伴大会",
+    "city": "山东邹城",
+    "size": "600 余人，107 家供应商、300 余家下游客户",
+    "sector": "工业机器人",
+    "agenda": "福田康明斯介绍柔性自动化产线，中建钢构分享钢结构智能焊接。另设供应商专场、签约、颁奖和答谢晚宴。",
+    "cooperation": "与浪潮软件、山东新能船业签署战略协议，覆盖具身机器人与智能焊接，合作涉及联合研发、市场拓展和人才培养。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "福田康明斯",
+        "role": "工厂案例",
+        "detail": "介绍发动机工厂的自动化生产实践。",
+        "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html",
+        "org": "福田康明斯",
+        "case": {
+          "sector": "项目与应用",
+          "title": "发动机工厂柔性协作机器人",
+          "status": "工厂应用",
+          "detail": "发动机工厂引入数十台珞石柔性协作机器人。2025 年 6 月，福田康明斯在珞石大会上介绍工厂自动化生产实践。",
+          "refs": [
+            {
+              "label": "珞石机器人 · 邹城伙伴大会",
+              "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "中建钢构",
+        "role": "工艺案例",
+        "detail": "介绍钢结构生产中的智能制造实践。",
+        "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html",
+        "org": "中建钢构",
+        "case": {
+          "sector": "会议交流",
+          "title": "钢结构生产中的智能制造",
+          "status": "工艺分享",
+          "detail": "在珞石机器人邹城大会上分享钢结构生产中的智能制造实践。",
+          "refs": [
+            {
+              "label": "珞石机器人 · 邹城伙伴大会",
+              "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "浪潮软件",
+        "role": "战略签约",
+        "detail": "分别与珞石签约。大会公布的合作领域包括具身机器人和智能焊接。",
+        "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html",
+        "case": {
+          "sector": "渠道合作",
+          "title": "与珞石机器人签约",
+          "status": "合作签约",
+          "detail": "在邹城大会上与珞石机器人签约。大会披露了整体合作方向，未单列浪潮软件的工位及交付范围。",
+          "refs": [
+            {
+              "label": "珞石机器人 · 邹城伙伴大会",
+              "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "山东新能船业",
+        "role": "战略签约",
+        "detail": "分别与珞石签约。大会公布的合作领域包括具身机器人和智能焊接。",
+        "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html",
+        "org": "山东新能船业",
+        "case": {
+          "sector": "项目与应用",
+          "title": "船舶车间焊接、切割与物流改造",
+          "status": "车间改造",
+          "detail": "生产车间引入自动焊接、数控切割与 AMR 物流系统。企业另与珞石机器人签约，公开资料未说明该批设备由珞石供应。",
+          "refs": [
+            {
+              "label": "济宁能源 · 船舶生产车间改造",
+              "url": "https://shandongronghui.com/news/subsidiary/2025/0311_45465.html"
+            },
+            {
+              "label": "珞石机器人 · 邹城伙伴大会",
+              "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html"
+            },
+            {
+              "label": "鲁网 · 内河船舶自动化建造",
+              "url": "https://sd.sdnews.com.cn/jining/jnxw/202512/t20251222_4617809.htm"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "珞石机器人官网·邹城",
+        "url": "https://www.rokae.com/cn/news/show/2180/聚势赋能-合众致远丨第三届珞石机器人全球合作伙伴大会成功举办！.html"
+      }
+    ]
+  },
+  {
+    "id": "m07",
+    "host": "ABB机器人",
+    "primary": "ABB机器人",
+    "date": "2025.07.04",
+    "title": "中国区渠道合作伙伴大会",
+    "city": "浙江绍兴东山大观酒店",
+    "size": "中国区渠道伙伴，未披露人数",
+    "sector": "工业机器人",
+    "agenda": "主会在 7月 4日举行，场地方记录会期为 7月 3 至 5日。两位总裁分别介绍技术路线和中国本地创新，同期发布三大机器人系列。",
+    "cooperation": "以中国本地研发和制造为基础，面向电子、消费品及通用工业渠道展示 AI 视觉、力控与移动机器人组合。",
+    "topics": [
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "ABB机器人供稿·中华工控网",
+        "url": "https://www.gkong.com/news/122273.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "东山大观酒店·会期",
+        "url": "https://www.granddongshan.com/3161/20136/2021188"
+      }
+    ],
+    "org": "ABB"
+  },
+  {
+    "id": "m08",
+    "host": "奥普特",
+    "primary": "奥普特",
+    "date": "2025.07.11",
+    "title": "2025 全球生态伙伴大会·东莞站",
+    "city": "广东东莞",
+    "size": "工业自动化伙伴，首站",
+    "sector": "自动化与视觉",
+    "agenda": "先讲区域伙伴政策，再演示视觉检测和多工序集成。SmartWorks 接入第三方 PLC、机器人和视觉硬件。",
+    "cooperation": "共享客户线索，联合开拓商机。新行业由双方共组技术团队，合作方可基于视觉平台开发自有产品。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "奥普特供稿·中华工控网",
+        "url": "https://www.gkong.com/news/122328.html"
+      }
+    ]
+  },
+  {
+    "id": "m09",
+    "host": "智元机器人",
+    "primary": "智元机器人",
+    "date": "2025.08.21",
+    "title": "首届合作伙伴大会",
+    "city": "上海",
+    "size": "八类场景、百台机器人体验",
+    "sector": "具身智能",
+    "agenda": "主论坛发布商业战略、灵创平台及分层伙伴政策，现场展示工业制造、物流分拣等八类方案，启动创业营招募。",
+    "cooperation": "神州数码签约成为平台型增值伙伴，整合智元机器人和企业业务流程。行业伙伴负责专业研发、获客与交付。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "工位演示"
+    ],
+    "guests": [
+      {
+        "name": "神州数码（中国）",
+        "role": "平台签约",
+        "detail": "与智元签约成为平台型增值伙伴，将机器人应用接入企业业务流程。",
+        "url": "https://www.zidonghua.com.cn/m/news/brand/76300.html",
+        "org": "神州数码",
+        "case": {
+          "sector": "渠道合作",
+          "title": "仓储机器人渠道与具身智能合作",
+          "status": "渠道签约",
+          "detail": "2025 年成为智元平台型增值伙伴，并与极智嘉签署物流机器人渠道协议，拓展搬运、分拣项目。2026 年另与银河通用签约。",
+          "refs": [
+            {
+              "label": "极智嘉 · 神州数码渠道协议",
+              "url": "https://www.geekplus.com/zh-cn/resources/news/%E6%9E%81%E6%99%BA%E5%98%89%E4%B8%8E%E7%A5%9E%E5%B7%9E%E6%95%B0%E7%A0%81%E5%BC%BA%E5%BC%BA%E8%81%94%E6%89%8B%E5%85%B1%E4%BF%83%E7%89%A9%E6%B5%81%E4%BA%A7%E4%B8%9A%E6%99%BA%E6%85%A7%E5%8D%87%E7%BA%A7"
+            },
+            {
+              "label": "自动化网 · 智元签约",
+              "url": "https://www.zidonghua.com.cn/m/news/brand/76300.html",
+              "note": "正文待复核"
+            },
+            {
+              "label": "具身之家 · 银河通用签约",
+              "url": "https://www.jushenhome.com/news/1840"
+            },
+            {
+              "label": "行业报道 · 物流机器人渠道签约",
+              "url": "https://www.zhineng518.com/page119?article_id=11420"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "上观新闻·新民晚报",
+        "url": "https://www.jfdaily.com.cn/wx/detail.do?id=969099"
+      },
+      {
+        "type": "微信报道",
+        "label": "微信「人形机器人联盟」转引IT之家·灵创平台",
+        "url": "https://mp.weixin.qq.com/s/xrhEjOxMywujPBbw7iHwCg",
+        "note": "可能需微信验证"
+      },
+      {
+        "type": "补充资料",
+        "label": "自动化网·神州数码签约",
+        "url": "https://www.zidonghua.com.cn/m/news/brand/76300.html",
+        "note": "正文待复核"
+      }
+    ],
+    "org": "智元机器人"
+  },
+  {
+    "id": "m10",
+    "host": "诺力集团",
+    "primary": "诺力集团",
+    "date": "2025.09.09–11",
+    "title": "OPEN 2025 俄罗斯经销商大会",
+    "city": "俄罗斯",
+    "size": "为期 3 天，面向俄语区核心经销商",
+    "sector": "物流装备",
+    "agenda": "总部介绍具身智能机器人研发计划，当地团队展示 AGV、电动高位拣选车和叉车等产品，组织多轮培训、试驾及技能竞赛。",
+    "cooperation": "海外子公司负责本地渠道运营，总部提供产品培训和技术支持，区域负责人向优秀经销商颁发证书。",
+    "topics": [
+      "参访与培训"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "诺力集团官网",
+        "url": "https://www.nobleliftgroup.com/news/news-detail-1036.htm"
+      }
+    ]
+  },
+  {
+    "id": "m11",
+    "host": "智元机器人",
+    "primary": "智元机器人",
+    "date": "2025.09.23",
+    "title": "区域合作伙伴大会·北京场",
+    "city": "北京",
+    "size": "38 家行业伙伴",
+    "sector": "具身智能",
+    "agenda": "渠道负责人介绍市场规划，团队讲解培训、市场与售后支持。现场为首批优秀伙伴授牌，展示远征 A2、灵犀 X2 等产品。",
+    "cooperation": "面向新签约伙伴提供限时采购抵用券，配套市场资源、技术培训和售后服务。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "京城网·北京场回顾",
+        "url": "https://www.jingcity.com/life/2025/09/75481.html"
+      }
+    ],
+    "org": "智元机器人"
+  },
+  {
+    "id": "m12",
+    "host": "华睿科技",
+    "primary": "华睿科技",
+    "date": "2025.11.20",
+    "title": "机器视觉生态伙伴大会·北京站",
+    "city": "北京",
+    "size": "华北地区上百位伙伴与行业专家",
+    "sector": "自动化与视觉",
+    "agenda": "技术团队介绍线阵相机、智能读码与机器人三维视觉引导，随后发布伙伴招募计划。",
+    "cooperation": "以区域巡回会议招募合作伙伴，提供研发支持、联合推广和培训。现场讨论系统部署及技术服务。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "华睿科技供稿·518智能装备在线",
+        "url": "https://www.zhineng518.com/page119?article_id=12735&brd=1"
+      }
+    ]
+  },
+  {
+    "id": "m13",
+    "host": "欧曼集团",
+    "primary": "欧曼集团",
+    "date": "2025.12.05",
+    "title": "欧曼集团生态合作伙伴大会",
+    "city": "南京富力万达嘉华酒店三楼会议厅",
+    "size": "仓储行业合作伙伴及集团物流团队",
+    "sector": "物流装备",
+    "agenda": "集团总经理介绍仓储业务规划，技术团队展示智能穿梭车和 WMS 3.0，讨论重型货物的密集存储及转运。",
+    "cooperation": "围绕仓内系统集成，分别展示穿梭车与 AGV 协同搬运、与堆垛机组合延长巷道两类配置。",
+    "topics": [
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "欧曼集团官网",
+        "url": "https://www.njouman.com/newsInfo/10.html"
+      }
+    ]
+  },
+  {
+    "id": "m14",
+    "host": "海康机器人",
+    "primary": "海康机器人",
+    "date": "2026.02.03",
+    "title": "融视驭动，智造新生｜西安分公司合作伙伴大会",
+    "city": "西安",
+    "size": "天之博特邀请陕西工业职业技术大学、西安职业技术学院等 7 所院校参加",
+    "sector": "自动化与视觉",
+    "agenda": "主会场介绍机器视觉、移动及关节机器人案例，教育专场讨论实训室、课程和师资培训，海康机器人向天之博特授予战略合作伙伴牌匾。",
+    "cooperation": "厂商提供产品及案例，天之博特组织院校参与。三方就共建产业学院、开发教材及共享岗位达成共识。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "天之博特",
+        "role": "产教合作",
+        "detail": "获海康机器人战略合作伙伴授牌，与厂商及院校讨论教材开发、岗位共享。",
+        "url": "https://www.tianbot.com/articles/tianbot-hikrobot-partnership-2026/",
+        "org": "天之博特",
+        "case": {
+          "sector": "渠道合作",
+          "title": "海康机器人产教合作",
+          "status": "伙伴授牌",
+          "detail": "获海康机器人战略合作伙伴授牌，与厂商及院校讨论教材开发、岗位共享。",
+          "refs": [
+            {
+              "label": "天之博特 · 海康机器人伙伴授牌",
+              "url": "https://www.tianbot.com/articles/tianbot-hikrobot-partnership-2026/"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "参会企业天之博特官网",
+        "url": "https://www.tianbot.com/articles/tianbot-hikrobot-partnership-2026/"
+      }
+    ],
+    "org": "海康机器人"
+  },
+  {
+    "id": "m15",
+    "host": "雷赛智能",
+    "primary": "雷赛智能",
+    "date": "2026.03.21",
+    "title": "华北渠道大会",
+    "city": "山东济南",
+    "size": "华北核心经销商，未披露人数",
+    "sector": "自动化与视觉",
+    "agenda": "公布年度渠道政策，讨论客户保护、分级支持及售后保障。方案团队结合行业案例讲解应用，随后表彰华北经销商。",
+    "cooperation": "按伙伴的行业专长和成长情况分配支持资源，分别设置新品推广、大客户开发及深耕行业激励。",
+    "topics": [
+      "渠道政策",
+      "交付与维保",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "雷赛智能供稿·中国传动网济南场",
+        "url": "https://www.chuandong.com/news/news267527.html"
+      }
+    ],
+    "org": "雷赛智能"
+  },
+  {
+    "id": "m16",
+    "host": "雷赛智能",
+    "primary": "雷赛智能",
+    "date": "2026.03.28",
+    "title": "全国渠道经销商大会华东专场",
+    "city": "江苏苏州太湖万豪酒店",
+    "size": "江苏、浙江、上海和安徽等地经销商及行业专家",
+    "sector": "自动化与视觉",
+    "agenda": "围绕消费电子、半导体、精密机床、物流机器人讨论华东需求，发布当年的渠道支持和激励政策。",
+    "cooperation": "厂商提供标准方案、客户保护和技术支持，经销商负责当地项目实施与客户服务。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "雷赛智能供稿·中国传动网苏州场",
+        "url": "https://www.chuandong.com/news/news267536.html"
+      }
+    ],
+    "org": "雷赛智能"
+  },
+  {
+    "id": "m17",
+    "host": "雷赛智能",
+    "primary": "雷赛智能",
+    "date": "2026.04.11",
+    "title": "华南渠道大会",
+    "city": "广东深圳",
+    "size": "华南区域渠道伙伴，未披露人数",
+    "sector": "自动化与视觉",
+    "agenda": "全国系列大会收官。发布发展、服务及商务三类政策，以摄像头组立机、功率固晶机等案例讲解工艺与产品组合，表彰优秀经销商。",
+    "cooperation": "由厂商方案团队提供行业应用和工艺支持，渠道伙伴围绕 3C、半导体、物流机器人等市场销售成套方案。",
+    "topics": [
+      "渠道政策",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "雷赛智能供稿·中国传动网深圳场",
+        "url": "https://www.chuandong.com/news/news267673.html"
+      }
+    ],
+    "org": "雷赛智能"
+  },
+  {
+    "id": "m18",
+    "host": "中国移动",
+    "primary": "中国移动",
+    "date": "2026.05.13",
+    "title": "首届具身智能合作伙伴大会",
+    "city": "浙江杭州",
+    "size": "产业企业、核心渠道商、协会及投资机构代表",
+    "sector": "具身智能",
+    "agenda": "政企交流后组织战略合作签约及皇冠代理商授牌。中国移动杭研、申昊科技和宇树科技分别发言。",
+    "cooperation": "中国移动杭州研发中心与星网锐捷签署战略合作协议，联合开发联网机器人应用。大会另设代理商授牌环节。",
+    "topics": [
+      "签约与授牌"
+    ],
+    "guests": [
+      {
+        "name": "申昊科技",
+        "role": "主题发言",
+        "detail": "在杭州会上就具身智能发展作主旨分享。",
+        "url": "https://news.sina.cn/sx/2026-05-14/detail-inhxvtwk0151131.d.html",
+        "org": "申昊科技",
+        "case": {
+          "sector": "会议交流",
+          "title": "杭州具身智能发展交流",
+          "status": "主题发言",
+          "detail": "在中国移动杭州大会上分享具身智能发展情况。",
+          "refs": [
+            {
+              "label": "新浪新闻 · 杭州大会",
+              "url": "https://news.sina.cn/sx/2026-05-14/detail-inhxvtwk0151131.d.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "星网锐捷",
+        "role": "联合开发",
+        "detail": "与中国移动杭州研发中心签署战略合作协议，联合开发联网机器人应用。",
+        "url": "https://finance.sina.com.cn/roll/2026-05-18/doc-inhyiewp8147930.shtml",
+        "org": "星网锐捷",
+        "case": {
+          "sector": "研发与采购",
+          "title": "联网机器人应用开发",
+          "status": "研发签约",
+          "detail": "与中国移动杭州研发中心签署战略合作协议，合作方向为联网机器人应用开发。",
+          "refs": [
+            {
+              "label": "星网锐捷供稿 · 联网机器人合作",
+              "url": "https://finance.sina.com.cn/roll/2026-05-18/doc-inhyiewp8147930.shtml"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "新浪新闻·杭州大会报道",
+        "url": "https://news.sina.cn/sx/2026-05-14/detail-inhxvtwk0151131.d.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "星网锐捷供稿·签约",
+        "url": "https://finance.sina.com.cn/roll/2026-05-18/doc-inhyiewp8147930.shtml"
+      }
+    ]
+  },
+  {
+    "id": "m19",
+    "host": "爱普生",
+    "primary": "爱普生",
+    "date": "2026.05.15",
+    "title": "工业机器人合作伙伴大会",
+    "city": "湖南张家界",
+    "size": "全国合作伙伴，未披露人数",
+    "sector": "工业机器人",
+    "agenda": "回顾上财年成绩，公布新财年市场和产品计划。大客户技术团队分享项目案例，会上分项表彰合作伙伴。",
+    "cooperation": "将销售贡献、销售进步、新品推广、潜力方案开拓和增值选件推广分别设奖，区分成熟渠道与应用方案开发贡献。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "深圳市长荣科机电设备有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售贡献奖、最佳销售进步奖、最佳新品推广奖、最佳增值选件推广奖、最佳培训推广奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "深圳市长荣科机电设备有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "从 3C 代理到焊接与 CNC 上下料",
+          "status": "联合方案",
+          "detail": "2025 年 2 月与大族机器人签署协作机器人代理协议。5 月，华沿机器人披露双方的自动化焊接与 CNC 上下料方案。",
+          "refs": [
+            {
+              "label": "大族机器人 · 代理签约",
+              "url": "https://www.huayan-robotics.com/about-us/news/2434.html"
+            },
+            {
+              "label": "华沿机器人 · 联合工位方案",
+              "url": "https://huayan-robotics.com/about-us/news/2463.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "苏州镒升机器人科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售贡献奖、最佳增值选件推广奖、最佳培训推广奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "苏州镒升机器人科技有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "手机产线工业机器人打样",
+          "status": "打样",
+          "detail": "海伦哲在投资者交流中披露，镒升向苹果手机产线供应工业机器人等产品。2025 年 9 月，新机型相关产品处于打样阶段。",
+          "refs": [
+            {
+              "label": "东方财富 · 海伦哲投资者交流",
+              "url": "https://finance.eastmoney.com/a/202509263525044644.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "珠海德馨众创智能科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售贡献奖、最佳新品推广奖、最佳培训推广奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "珠海德馨众创智能科技有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳销售贡献奖、最佳新品推广奖、最佳培训推广奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "昆山威普特机器人科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售贡献奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "昆山威普特机器人科技有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "汽车框架焊缝视觉检测",
+          "status": "专利授权",
+          "detail": "据专利授权报道，汽车框架焊缝视觉检测机器人于 2026 年获授权，专利号 CN224839958U。",
+          "refs": [
+            {
+              "label": "搜狐 · 专利授权报道",
+              "url": "https://news.sohu.com/a/1085594810_114984"
+            }
+          ]
+        }
+      },
+      {
+        "name": "江苏新惕姆智能装备有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售贡献奖、最佳增值选件推广奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "江苏新惕姆智能装备有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "手机装配微型螺丝锁付",
+          "status": "联合开发",
+          "detail": "与爱普生联合开发 M0.6 至 M1.2 微型螺丝锁付方案，适用于手机装配工位。访谈未披露终端品牌。",
+          "refs": [
+            {
+              "label": "新报网 · 方案商访谈",
+              "url": "https://www.xinbaomu.com/info/87372.shtml"
+            }
+          ]
+        }
+      },
+      {
+        "name": "北京日扬弘创智能装备有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售进步奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "北京日扬弘创智能装备有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 系统集成商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳销售进步奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "杭州立铭自动化系统有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳销售进步奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "杭州立铭自动化系统有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳销售进步奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "厦门控智电子科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳新品推广奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "厦门控智电子科技有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 区域方案合作商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳新品推广奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "青岛立隆佳自动化有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "青岛立隆佳自动化有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "深圳市因特格机器人有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "深圳市因特格机器人有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "苏州悦控自动化科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "苏州悦控自动化科技有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "机械与电气部件采购",
+          "status": "框架协议",
+          "detail": "鸿仕达招股书列出与苏州悦控的机械、电气类采购框架协议，报告期末协议仍在履行。",
+          "refs": [
+            {
+              "label": "鸿仕达招股书 · 采购合同",
+              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12072877"
+            }
+          ]
+        }
+      },
+      {
+        "name": "吉林省吉邦自动化科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "吉林省吉邦自动化科技有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "深圳富欣达自动化有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "深圳富欣达自动化有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 系统集成商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "浙江戈冉德机器人科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "浙江戈冉德机器人科技有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人方案开拓",
+          "status": "伙伴表彰",
+          "detail": "浙江公司获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。戈冉德官网将浙江与昆山业务机构分别列示。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            },
+            {
+              "label": "戈冉德 · 业务机构",
+              "url": "https://great-robotics.com/"
+            }
+          ]
+        }
+      },
+      {
+        "name": "上海玑智自动化科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "上海玑智自动化科技有限公司",
+        "case": {
+          "sector": "研发与采购",
+          "title": "以诺工业园 PCBA 自动测试线",
+          "status": "中标",
+          "detail": "2025 年 2 月 18 日中标广东以诺通讯 2 号厂房二楼 SMT 车间自动测试线，金额 536 万元。公告未披露验收情况。",
+          "refs": [
+            {
+              "label": "广东志正 · 中标公告",
+              "url": "https://zztender.com/announce/info?announceId=a3d7fc78-81e3-4821-accd-5333ff1f92fd"
+            }
+          ]
+        }
+      },
+      {
+        "name": "北京艾德创机器人科技有限公司",
+        "role": "渠道获奖",
+        "detail": "获爱普生工业机器人 2025年度最佳潜力方案开拓奖。",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html",
+        "org": "北京艾德创机器人科技有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "爱普生工业机器人 · 经销商",
+          "status": "伙伴表彰",
+          "detail": "获爱普生工业机器人 2025 年度最佳潜力方案开拓奖。",
+          "refs": [
+            {
+              "label": "爱普生中国 · 年度伙伴表彰",
+              "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "爱普生中国官网",
+        "url": "https://www.epson.com.cn/robots/press-releases/20260518.html"
+      }
+    ]
+  },
+  {
+    "id": "m20",
+    "host": "施耐德电气",
+    "primary": "施耐德电气",
+    "date": "2026.05.18（报道日）",
+    "title": "工业新生态伙伴峰会",
+    "city": "山东烟台",
+    "size": "工业客户、自动化集成商与软件企业",
+    "sector": "自动化与视觉",
+    "agenda": "企业与集成商同台介绍半导体和柔性生产应用，展示开放自动化平台及工业软件协作方式。",
+    "cooperation": "向开发者、系统集成商和解决方案企业开放联合开发与场景验证，厂商提供技术支持、认证和项目机会。",
+    "topics": [
+      "伙伴招募",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "上海艾动信息科技",
+        "role": "联合开发",
+        "detail": "与施耐德团队共同介绍厂务运营管理智能体的实践。",
+        "url": "https://www.gkong.com/company/schneider/newsdetail.ashx?id=125927",
+        "org": "上海艾动信息科技",
+        "case": {
+          "sector": "会议交流",
+          "title": "厂务运营管理智能体",
+          "status": "应用分享",
+          "detail": "与施耐德电气团队共同介绍智能体在厂务运营管理中的应用实践。",
+          "refs": [
+            {
+              "label": "施耐德电气供稿 · 厂务运营实践",
+              "url": "https://www.gkong.com/company/schneider/newsdetail.ashx?id=125927"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "施耐德电气供稿·中华工控网",
+        "url": "https://www.gkong.com/company/schneider/newsdetail.ashx?id=125927"
+      }
+    ]
+  },
+  {
+    "id": "m21",
+    "host": "普渡机器人",
+    "primary": "普渡机器人",
+    "date": "2026.05.20",
+    "title": "AI in Action｜2026 全国经销商大会",
+    "city": "广东深圳",
+    "size": "全国核心经销伙伴，覆盖 4 条产品线",
+    "sector": "物流装备",
+    "agenda": "展示工业配送、服务配送、商用清洁与具身智能产品线的进展，向优秀伙伴颁发授权奖牌。",
+    "cooperation": "围绕各行业实际应用组织产品展示，表彰在开拓客户、交付项目及行业应用上有贡献的经销伙伴。",
+    "topics": [
+      "签约与授牌",
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "普渡机器人官网",
+        "url": "https://www.pudutech.com/zh-CN/news/pudu-2026-national-distributor-conference-ai-in-action"
+      },
+      {
+        "type": "补充资料",
+        "label": "深圳市人工智能产业协会",
+        "url": "https://szaicx.com/hydt/25173.html"
+      }
+    ]
+  },
+  {
+    "id": "m22",
+    "host": "极速跃迁",
+    "primary": "极速跃迁",
+    "date": "2026.07.10（报道日）",
+    "title": "HyperWall Node 发布暨渠道商大会",
+    "city": "江苏苏州科技馆",
+    "size": "物流、仓储、电商和制造业客户，系统集成商、渠道、投资及媒体代表",
+    "sector": "物流装备",
+    "agenda": "连续演示 AMR 配送、HyperPick 机械臂供包和 HyperWall Node 多维分拣。伙伴发言后，圆桌讨论分拣方案选型。",
+    "cooperation": "面向系统集成商、区域代理和行业服务商发布渠道政策，支持产品选型、技术支持、联合营销与项目交付。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "工位演示",
+      "交付与维保"
+    ],
+    "guests": [
+      {
+        "name": "物集数行",
+        "role": "分拣圆桌",
+        "detail": "参与分拣与仓储方案圆桌讨论。",
+        "url": "https://www.hyperleap.com.cn/newsinfo35.html",
+        "org": "物集数行",
+        "case": {
+          "sector": "会议交流",
+          "title": "分拣与仓储方案交流",
+          "status": "圆桌讨论",
+          "detail": "参加极速跃迁分拣圆桌，讨论分拣与仓储方案。",
+          "refs": [
+            {
+              "label": "极速跃迁 · 仓储分拣圆桌",
+              "url": "https://www.hyperleap.com.cn/newsinfo35.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "魔法原子",
+        "role": "分拣圆桌",
+        "detail": "与产品、产业及资本市场代表讨论仓储分拣方案。",
+        "url": "https://www.hyperleap.com.cn/newsinfo35.html",
+        "org": "魔法原子",
+        "case": {
+          "sector": "会议交流",
+          "title": "仓储分拣方案与产业合作",
+          "status": "圆桌讨论",
+          "detail": "参加极速跃迁的分拣圆桌，与产品、产业和投资机构代表讨论仓储分拣方案。",
+          "refs": [
+            {
+              "label": "极速跃迁 · 仓储分拣圆桌",
+              "url": "https://www.hyperleap.com.cn/newsinfo35.html"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "极速跃迁官网·7月14日报道",
+        "url": "https://www.hyperleap.com.cn/newsinfo35.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "机器人在线·7月10日报道",
+        "url": "https://www.sohu.com/a/1048581977_562020"
+      }
+    ]
+  },
+  {
+    "id": "m23",
+    "host": "智元机器人",
+    "primary": "智元机器人",
+    "date": "2026.08.20",
+    "title": "生态合作伙伴城市智汇·厦门站",
+    "city": "福建厦门",
+    "size": "闽南渠道企业、开发者、行业客户与院校代表",
+    "sector": "具身智能",
+    "agenda": "智元介绍伙伴准入条件、支持资源和部署激励，联合主办方元启创新展示本地开发与交付能力。",
+    "cooperation": "智元提供机器人平台和政策支持。元启创新在机器人上加装硬件，开发巡检、监控和报表功能。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "元启创新",
+        "role": "区域主办",
+        "detail": "与智元开发者社区主办厦门站，介绍区域应用合作。",
+        "url": "https://yuanqirobot.com/news/n1789726681640",
+        "org": "元启创新",
+        "case": {
+          "sector": "会议交流",
+          "title": "厦门开发者活动",
+          "status": "区域联办",
+          "detail": "与智元开发者社区共同主办厦门站，介绍区域机器人应用合作。",
+          "refs": [
+            {
+              "label": "元启创新 · 厦门站活动",
+              "url": "https://yuanqirobot.com/news/n1789726681640"
+            }
+          ]
+        }
+      },
+      {
+        "name": "厦门象屿商业发展",
+        "role": "园区协办",
+        "detail": "协办厦门站，介绍园区机器人巡逻实践。",
+        "url": "https://yuanqirobot.com/news/n1789726681640",
+        "org": "厦门象屿商业发展",
+        "case": {
+          "sector": "会议交流",
+          "title": "园区机器人巡逻",
+          "status": "应用分享",
+          "detail": "协办智元开发者社区厦门站，分享园区机器人巡逻实践。",
+          "refs": [
+            {
+              "label": "元启创新 · 厦门站活动",
+              "url": "https://yuanqirobot.com/news/n1789726681640"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "元启创新官网·厦门站",
+        "url": "https://yuanqirobot.com/news/n1789726681640"
+      }
+    ],
+    "org": "智元机器人"
+  },
+  {
+    "id": "m24",
+    "host": "中联重科",
+    "primary": "中联重科",
+    "date": "2026.08.27",
+    "title": "智能物流装备全球经销商大会",
+    "city": "安徽马鞍山郑蒲港新区智能物流装备新基地",
+    "size": "8月 26日启动的系列活动有 300 余名经销商、供应商、协会与媒体代表参与",
+    "sector": "物流装备",
+    "agenda": "8月 26日启动新基地、发布产品，展示高位货架、装卸车、堆叠及平面搬运中的多机调度。27日举行全球经销商大会，洽谈市场及产品合作。",
+    "cooperation": "经销商实地考察产线和整车测试条件，厂商同步建设当地销售、配件供应及售后服务网络。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "中联重科供稿·中国工程机械商贸网",
+        "url": "https://news.21-sun.com/detail/2026/08/20260828091521949.shtml"
+      },
+      {
+        "type": "补充资料",
+        "label": "新浪财经·马鞍山系列活动",
+        "url": "https://finance.sina.com.cn/roll/2026-08-28/doc-inipwnxp4431292.shtml"
+      }
+    ]
+  },
+  {
+    "id": "m25",
+    "host": "智元机器人",
+    "primary": "智元机器人",
+    "date": "2026.11.05",
+    "title": "生态合作伙伴大会郑州站",
+    "city": "河南郑州",
+    "size": "应用企业、渠道伙伴及行业专家",
+    "sector": "具身智能",
+    "agenda": "众诚科技介绍企业项目实施能力，智元展示不同形态的机器人，并讲解渠道分级、项目报备和部署激励。",
+    "cooperation": "由区域伙伴承接应用项目，原厂提供报备保护和培训，并按研发验证与批量部署阶段提供支持。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [
+      {
+        "name": "众诚科技",
+        "role": "区域联办",
+        "detail": "与智元创新、智元开发者社区联合主办郑州站，讨论区域应用开发与交付。",
+        "url": "https://www.cocyber.com.cn/newsList?articleId=1271",
+        "org": "众诚科技",
+        "case": {
+          "sector": "会议交流",
+          "title": "郑州伙伴大会与本地服务",
+          "status": "区域联办",
+          "detail": "与智元创新、智元开发者社区联合主办郑州站，讨论通过本地集成和服务网络提供交付支持、培训及场景方案。",
+          "refs": [
+            {
+              "label": "众诚科技 · 郑州站活动",
+              "url": "https://www.cocyber.com.cn/newsList?articleId=1271"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "众诚科技官网·郑州站",
+        "url": "https://www.cocyber.com.cn/newsList?articleId=1271"
+      }
+    ],
+    "org": "智元机器人"
+  },
+  {
+    "id": "m26",
+    "host": "智元",
+    "primary": "智元机器人",
+    "date": "2026.04.17",
+    "title": "智元合作伙伴大会 APC 2026",
+    "city": "上海 · 张江科学会堂",
+    "size": "30 多个国家和地区，2,500 余名伙伴",
+    "sector": "具身智能",
+    "agenda": "上午介绍部署方案和技术进展，下午先按中国区商业伙伴、供应商、海外伙伴分场，再按工业、教育、四足机器人和租赁等方向交流。",
+    "cooperation": "商业伙伴讨论方案支持，供应商讨论量产质量，海外伙伴讨论渠道政策。教育分论坛有基地共建单位和产业学院示范项目签署合作备忘录。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "智元官网·大会回顾",
+        "url": "https://www.agibot.com.cn/news/company/apc-2026-155"
+      },
+      {
+        "type": "补充资料",
+        "label": "智元官网·分论坛与嘉宾",
+        "url": "https://www.agibot.com.cn/about/apc-2026"
+      },
+      {
+        "type": "补充资料",
+        "label": "智元官网·大会主旨演讲",
+        "url": "https://www.agibot.com.cn/news/company/apc-2026-154"
+      },
+      {
+        "type": "补充资料",
+        "label": "华声在线·教育分论坛",
+        "url": "https://hsjy.voc.com.cn/news/202604/32490415.html"
+      }
+    ],
+    "org": "智元机器人"
+  },
+  {
+    "id": "m27",
+    "host": "云深处科技",
+    "primary": "云深处科技",
+    "date": "2026.06.27",
+    "title": "全球合作伙伴大会",
+    "city": "杭州",
+    "size": "500 余位合作伙伴",
+    "sector": "具身智能",
+    "agenda": "展示人形、四足和轮足平台。将伙伴分为生态、渠道、服务三类，发布分级代理计划和培训权益，开放官方服务商认证。",
+    "cooperation": "销售、售前与交付团队为伙伴提供支持。代理等级与官方服务商认证分开设置。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "云深处科技官网",
+        "url": "https://www.deeprobotics.cn/news/detail/8.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "广州日报",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/06/29/0377afca6bba4e019065a04425b5862b.html"
+      }
+    ],
+    "org": "云深处科技"
+  },
+  {
+    "id": "m28",
+    "host": "珞石机器人",
+    "primary": "珞石机器人",
+    "date": "2026.07.17",
+    "title": "第四届全球合作伙伴大会",
+    "city": "北京",
+    "size": "千余位行业专家、学者和产业链伙伴",
+    "sector": "工业机器人",
+    "agenda": "三大展区演示双臂插拔、遥操作数据采集、激光焊接和免示教弧焊等应用。具身智能、智能焊接和工业制造分论坛与供应商大会同期举行。",
+    "cooperation": "把工艺演示、设备商交流和供应商专场放在同一会期，珞石与九家生态伙伴签署战略合作协议。",
+    "topics": [
+      "签约与授牌",
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "珞石机器人官网·北京",
+        "url": "https://www.rokae.com/cn/news/show/2532/全栈赋能-具身共生｜第四届珞石机器人全球合作伙伴大会成功举办，共启物理AI时代新篇章.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "中关村在线·新浪财经",
+        "url": "https://finance.sina.com.cn/roll/2026-07-20/doc-iniimuyc3003802.shtml"
+      }
+    ]
+  },
+  {
+    "id": "m29",
+    "host": "北京人形与优诺航",
+    "primary": "北京人形",
+    "date": "2026.08.28–29",
+    "title": "北京人形教育生态合作伙伴大会",
+    "city": "北京",
+    "size": "50 余家机构，70 多位伙伴",
+    "sector": "具身智能",
+    "agenda": "教育渠道伙伴走访展厅、中试基地和数据采集训练基地，查看机器人装配、测试与工艺验证，并讨论课程和实训基地建设。",
+    "cooperation": "原厂开放中试与训练条件，教育伙伴围绕学校实训需求讨论课程及实训基地合作。",
+    "topics": [
+      "参访与培训"
+    ],
+    "guests": [
+      {
+        "name": "北京优诺航",
+        "role": "教育联办",
+        "detail": "与北京人形共同主办教育生态伙伴大会。",
+        "url": "https://www.x-humanoid.com/shengtaidongtai/48",
+        "org": "北京优诺航",
+        "case": {
+          "sector": "会议交流",
+          "title": "北京教育生态伙伴大会",
+          "status": "联合主办",
+          "detail": "与北京人形共同主办教育生态伙伴大会。",
+          "refs": [
+            {
+              "label": "北京人形 · 教育生态伙伴大会",
+              "url": "https://www.x-humanoid.com/shengtaidongtai/48",
+              "note": "原链接待复核"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "北京人形官网",
+        "url": "https://www.x-humanoid.com/shengtaidongtai/48",
+        "note": "原链接待复核"
+      }
+    ]
+  },
+  {
+    "id": "m30",
+    "host": "宇树科技",
+    "primary": "宇树科技",
+    "date": "2026.10.22",
+    "title": "世界物理 AI 大会暨宇树合作伙伴生态大会",
+    "city": "杭州 · 国际博览中心二期",
+    "size": "3,000 余名嘉宾，40 余个展示专区",
+    "sector": "具身智能",
+    "agenda": "设置主论坛、七个平行分论坛和二十余场开放演讲。因时机器人将 H1 系列灵巧手装到宇树 G1 上，演示双手翻动茶叶。",
+    "cooperation": "由整机厂提供机器人平台，零部件伙伴现场演示灵巧手适配效果。",
+    "topics": [
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "证券时报·杭州大会报道",
+        "url": "https://finance.sina.com.cn/roll/2026-10-22/doc-iniwavxi5228260.shtml"
+      },
+      {
+        "type": "补充资料",
+        "label": "因时机器人参会报道",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-10-23/doc-iniweqhr5670074.shtml"
+      },
+      {
+        "type": "补充资料",
+        "label": "山东服装职业学院",
+        "url": "https://www.sdfzxy.edu.cn/info/1028/96151.htm"
+      },
+      {
+        "type": "补充资料",
+        "label": "闽南科技学院",
+        "url": "https://www.mku.edu.cn/info/1016/26807.htm"
+      },
+      {
+        "type": "补充资料",
+        "label": "德塔智能官网·参展记录",
+        "url": "https://deltai.com/news/world-physical-ai-2026",
+        "note": "原链接待复核"
+      }
+    ]
+  },
+  {
+    "id": "m31",
+    "host": "宇树科技",
+    "primary": "宇树科技",
+    "date": "2026.11.29–30",
+    "title": "全国合作伙伴生态大会",
+    "city": "成都 · 锦江区",
+    "size": "400 余名核心生态伙伴企业代表",
+    "sector": "具身智能",
+    "agenda": "成都基地揭牌，启动西南区域伙伴计划。原厂与伙伴共同展示方案，并与系统集成商、职业教育集团和巡检服务商等签约。",
+    "cooperation": "成都基地提供二次开发与实景验证条件，区域伙伴覆盖公共安全、教育、文旅和工业巡检等应用。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策",
+      "签约与授牌",
+      "工位演示"
+    ],
+    "guests": [
+      {
+        "name": "智瀚星途",
+        "role": "制造配套",
+        "detail": "介绍成都锦江具身智能制造基地建设进度。",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34597752",
+        "org": "智瀚星途",
+        "case": {
+          "sector": "项目与应用",
+          "title": "成都锦江具身智能制造基地",
+          "status": "建设中",
+          "detail": "在成都大会上介绍锦江具身智能制造基地的建设进度，披露阶段为在建。",
+          "refs": [
+            {
+              "label": "成都发布 · 锦江基地建设进展",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34597752"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "每日经济新闻·成都站",
+        "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkaqvsk3137452.shtml"
+      },
+      {
+        "type": "补充资料",
+        "label": "成都发布·澎湃政务号",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34597752"
+      },
+      {
+        "type": "补充资料",
+        "label": "今日西南·成都站",
+        "url": "https://www.jinrixinan.com/shehui/74067.html"
+      }
+    ]
+  },
+  {
+    "id": "m32",
+    "host": "银河通用",
+    "primary": "银河通用",
+    "date": "2026.12.09",
+    "title": "全球生态大会",
+    "city": "北京 · 中关村国家自主创新示范区展示中心颐和厅",
+    "size": "分渠道服务、行业场景、全球合作三组签约",
+    "sector": "具身智能",
+    "agenda": "会前议程列出行业方案、应用案例和签约。中国一汽具身智能实验室等参与开发者分享，会上按三类合作方向分别签约。",
+    "cooperation": "产业伙伴按渠道服务、行业场景、全球合作分组，合作计划包括共建示范项目、共同开发产品和市场拓展。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "携程集团",
+        "role": "应用分享",
+        "detail": "代表介绍具身智能机器人在文旅体验中的应用。",
+        "url": "https://www.infzm.com/contents/346991?source=131",
+        "case": {
+          "sector": "会议交流",
+          "title": "文旅体验与机器人应用",
+          "status": "应用分享",
+          "detail": "在银河通用大会介绍具身智能机器人在文旅体验中的应用。",
+          "refs": [
+            {
+              "label": "南方周末 · 大会回顾",
+              "url": "https://www.infzm.com/contents/346991?source=131"
+            }
+          ]
+        }
+      },
+      {
+        "name": "华润万象生活",
+        "role": "应用分享",
+        "detail": "代表介绍具身智能机器人在商业地产场景的应用。",
+        "url": "https://www.infzm.com/contents/346991?source=131",
+        "case": {
+          "sector": "会议交流",
+          "title": "商业地产机器人应用",
+          "status": "应用分享",
+          "detail": "在银河通用大会介绍具身智能机器人在商业地产场景的应用。",
+          "refs": [
+            {
+              "label": "南方周末 · 大会回顾",
+              "url": "https://www.infzm.com/contents/346991?source=131"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "南方周末·大会回顾",
+        "url": "https://www.infzm.com/contents/346991?source=131"
+      },
+      {
+        "type": "补充资料",
+        "label": "中关村协同创新平台·会前议程",
+        "url": "https://www.xxgcgzh.com/Activity/60.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "凤凰网·重庆签约方",
+        "url": "https://feng.ifeng.com/c/8yrG4sJMX8T"
+      },
+      {
+        "type": "补充资料",
+        "label": "北京国际科技创新中心·科技日报",
+        "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261210_268627.html"
+      }
+    ]
+  },
+  {
+    "id": "m33",
+    "host": "埃斯顿",
+    "primary": "埃斯顿",
+    "date": "2025.01.17",
+    "title": "全球合作伙伴发展峰会",
+    "city": "南京 · 含机器人智能产业园参访",
+    "size": "邀请全球 400 余家渠道伙伴",
+    "sector": "工业机器人",
+    "agenda": "参访机器人智能产业园，发布渠道政策和「星火计划」，展示 500 公斤级码垛机器人、控制器与协作臂。",
+    "cooperation": "「星火计划」面向渠道技术团队提供定制培训和真实项目演练。",
+    "topics": [
+      "渠道政策",
+      "参访与培训"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "埃斯顿官网·南京峰会",
+        "url": "https://www.estun.com/news/750.html",
+        "note": "原链接待复核"
+      }
+    ],
+    "org": "埃斯顿",
+    "alternate": [
+      {
+        "url": "https://www.gkong.com/news/120099.html",
+        "label": "中华工控网转载埃斯顿｜2025 全球合作伙伴发展峰会"
+      }
+    ]
+  },
+  {
+    "id": "m34",
+    "host": "海柔创新",
+    "primary": "海柔创新",
+    "date": "2025.03.19",
+    "title": "生态合作伙伴大会",
+    "city": "深圳",
+    "size": "面向渠道伙伴及本地交付服务商",
+    "sector": "物流装备",
+    "agenda": "发布闪攀机器人并解读年度政策。海柔提出签约后次月交付、季度回款的目标，同时推动方案、交易、交付和售后流程标准化。",
+    "cooperation": "海柔与省级服务商分担交付和运维。会后访谈中，海柔称国内八成项目与伙伴合作，超过九成项目由伙伴就近交付。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "518智能装备在线·海柔创新",
+        "url": "https://www.zhineng518.com/page119?article_id=10567"
+      },
+      {
+        "type": "补充资料",
+        "label": "热点科技·交付与运维专访",
+        "url": "https://www.itheat.com/index.php/view/52859.html"
+      }
+    ],
+    "org": "海柔创新"
+  },
+  {
+    "id": "m35",
+    "host": "三一机器人",
+    "primary": "三一机器人",
+    "date": "2025.10.24",
+    "title": "全球新品发布会与经销商订货签约",
+    "city": "长沙",
+    "size": "客户、经销商、供应商及媒体共 300 余人",
+    "sector": "物流装备",
+    "agenda": "发布 F7 和三支点电动叉车。现场展示 31 款产品，覆盖室内外搬运、窄通道和冷库作业。",
+    "cooperation": "三一机器人与经销商代表签署第四季度叉车订货协议，协议数量与实际交付量需分别核对。",
+    "topics": [
+      "签约与授牌",
+      "工位演示"
+    ],
+    "guests": [
+      {
+        "name": "汇川技术",
+        "role": "联合研发",
+        "detail": "与三一联合研发电动叉车八合一动力总成，并在发布会上致辞。",
+        "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+        "org": "汇川技术",
+        "case": {
+          "sector": "研发与采购",
+          "title": "电动叉车八合一动力总成",
+          "status": "联合研发",
+          "detail": "与三一共同研发电动叉车八合一动力总成，在三一新品发布活动中披露。",
+          "refs": [
+            {
+              "label": "三一产品旗舰店 · 新品与订货",
+              "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+              "note": "原链接待复核"
+            }
+          ]
+        }
+      },
+      {
+        "name": "JEGASA",
+        "role": "海外经销",
+        "detail": "墨西哥经销商在获奖代表发言环节介绍与三一的合作经历。",
+        "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+        "org": "JEGASA",
+        "case": {
+          "sector": "会议交流",
+          "title": "墨西哥经销商交流",
+          "status": "海外经销",
+          "detail": "墨西哥经销商 JEGASA 在长沙活动的获奖代表环节分享与三一的合作经历。",
+          "refs": [
+            {
+              "label": "三一产品旗舰店 · 新品与订货",
+              "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+              "note": "原链接待复核"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "三一产品旗舰店·新品与订货",
+        "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+        "note": "原链接待复核"
+      }
+    ],
+    "org": "三一机器人",
+    "alternate": [
+      {
+        "url": "https://m.sanygroup.com/activity/15628.html",
+        "label": "三一集团｜2025 三一机器人全球新品发布会"
+      }
+    ]
+  },
+  {
+    "id": "m36",
+    "host": "先临三维",
+    "primary": "先临三维",
+    "date": "2026.01.23",
+    "title": "工业 3D 扫描事业部合作伙伴大会",
+    "city": "杭州",
+    "size": "200 余位行业专家、伙伴代表和经销商",
+    "sector": "自动化与视觉",
+    "agenda": "航空与汽车行业用户分享项目，圆桌讨论精度、易用性和产线改造。与会者参观精度实验室和产品体验区。",
+    "cooperation": "华沿机器人负责机械臂运动和轨迹，先临提供三维扫描软硬件，两家联合开发和推广检测工作站。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "客户案例"
+    ],
+    "guests": [
+      {
+        "name": "欧准科技",
+        "role": "渠道获奖",
+        "detail": "在杭州举行的先临三维合作伙伴大会获得品牌拓展奖。",
+        "url": "https://www.szouz.com/news/967.html",
+        "case": {
+          "sector": "渠道合作",
+          "title": "先临三维品牌拓展",
+          "status": "伙伴表彰",
+          "detail": "在杭州举行的先临三维合作伙伴大会上获得品牌拓展奖。",
+          "refs": [
+            {
+              "label": "欧准科技 · 伙伴奖项",
+              "url": "https://www.szouz.com/news/967.html"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "先临三维官网",
+        "url": "https://www.shining3d.cn/news/article_2936"
+      },
+      {
+        "type": "补充资料",
+        "label": "华沿机器人·应用案例",
+        "url": "https://www.huayan-robotics.com/about-us/news/2549.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "欧准科技·获奖记录",
+        "url": "https://www.szouz.com/news/967.html"
+      }
+    ]
+  },
+  {
+    "id": "m37",
+    "host": "三一机器人",
+    "primary": "三一机器人",
+    "date": "2026.03.06",
+    "title": "合作伙伴大会",
+    "city": "长沙 · 会前参观三一机器人工厂",
+    "size": "30 余家经销商签约，协议涉及逾 5,000 台设备",
+    "sector": "物流装备",
+    "agenda": "会前参观工厂并试驾。供应商按协同、质量、价值评奖，经销商按五档表彰，签约后向省级及授权经销商授牌。",
+    "cooperation": "经销商承担区域销售，供应商围绕质量和保供协作。会上披露的设备数量为协议口径。",
+    "topics": [
+      "签约与授牌",
+      "参访与培训"
+    ],
+    "guests": [
+      {
+        "name": "厦门兴台盛机械设备租赁有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 银牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "昆山市丰廷叉车租赁有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 银牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "广西鼎盛智能物料搬运装备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 银牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "河南中皓机械设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "org": "河南中皓机械设备有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一叉车区域经销经验",
+          "status": "经销交流",
+          "detail": "2025 年 10 月在长沙分享经销经验，次年获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "三一产品旗舰店 · 新品与订货",
+              "url": "https://sanygroup.21-sun.com/news_detail/detail_6380.htm",
+              "note": "原链接待复核"
+            },
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "金鸣动力科技（苏州）有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 银牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "新疆三益智能设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 银牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "深圳时和岁丰实业有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度银牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "org": "深圳时和岁丰实业有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一电动叉车深圳旗舰店",
+          "status": "门店开业",
+          "detail": "2025 年 1 月门店开业，经营整车销售、配件供应与售后维修。次年获评三一机器人 2025 年度银牌经销商。",
+          "refs": [
+            {
+              "label": "《工业车辆·叉车》· 深圳旗舰店开业",
+              "url": "https://www.forkliftyp.com/?show=4459"
+            },
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "长沙龙腾设备租赁有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度金牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 金牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度金牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "上海江邮叉车有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度金牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 金牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度金牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "徐州富特机械设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度金牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 金牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度金牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "西安搬易通机械设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度金牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 金牌经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度金牌经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "四川菱德新源机械设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度金牌经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "org": "四川菱德新源机械设备有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一叉车四川渠道合作",
+          "status": "区域授权",
+          "detail": "2025 年 1 月参加三一叉车四川省级经销授权活动，次年获评三一机器人 2025 年度金牌经销商。",
+          "refs": [
+            {
+              "label": "《工业车辆·叉车》· 四川授权",
+              "url": "https://www.forkliftyp.com/?show=4434"
+            },
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "浙江立盛智能装备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度钻石经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 钻石经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度钻石经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      },
+      {
+        "name": "上海臻庆机械设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度钻石经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "org": "上海臻庆机械设备有限公司",
+        "case": {
+          "sector": "渠道合作",
+          "title": "昆山产业园叉车交付仪式",
+          "status": "交付观摩",
+          "detail": "2026 年 11 月，三一机器人在三一重机昆山产业园交付 16 台 F7 叉车。上海臻庆出席仪式，报道未说明其实施分工。",
+          "refs": [
+            {
+              "label": "铁臂商城 · 昆山交付仪式",
+              "url": "https://news.21-sun.com/detail/2026/11/20261119192040243.shtml"
+            },
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            },
+            {
+              "label": "匠客工程机械 · 经销商经验分享",
+              "url": "https://www.jker.cn/article/16374.html"
+            }
+          ]
+        }
+      },
+      {
+        "name": "青岛辰蕴工业设备有限公司",
+        "role": "经销商表彰",
+        "detail": "在 2026年长沙大会获评三一机器人 2025年度铂金经销商。",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA",
+        "case": {
+          "sector": "渠道合作",
+          "title": "三一机器人 · 铂金经销商",
+          "status": "经销表彰",
+          "detail": "在 2026 年长沙大会上获评三一机器人 2025 年度铂金经销商。",
+          "refs": [
+            {
+              "label": "叉车 Forklift · 转载三一机器人表彰名单",
+              "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "微信报道",
+        "label": "微信「叉车Forklift」转载三一机器人",
+        "url": "https://mp.weixin.qq.com/s/MgOOEW8-oxX8CHv4ZSSgdA"
+      },
+      {
+        "type": "补充资料",
+        "label": "红网·长沙签约报道",
+        "url": "https://economy.rednet.cn/content/646047/98/15745258.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "《工业车辆·叉车》网页版",
+        "url": "https://www.forkliftyp.com/?show=6956"
+      }
+    ],
+    "org": "三一机器人"
+  },
+  {
+    "id": "m38",
+    "host": "卡诺普",
+    "primary": "卡诺普",
+    "date": "2026.03.23",
+    "title": "第三届全球合作伙伴大会",
+    "city": "成都 · 卡诺普总部及智能制造基地",
+    "size": "近 50 位海外客户和合作伙伴",
+    "sector": "工业机器人",
+    "agenda": "海外客户先看核心部件生产、整机调试和质量检测，再看免示教焊接、涂胶、电池包搬运和轮毂去毛刺等二十余项方案。",
+    "cooperation": "以生产质量、样机调试和工艺演示为线索，向海外客户和合作伙伴介绍可集成的焊接与搬运方案。",
+    "topics": [
+      "工位演示",
+      "参访与培训"
+    ],
+    "guests": [
+      {
+        "name": "Lokermann",
+        "role": "海外参访",
+        "detail": "意大利焊接企业参加成都大会并参观卡诺普工厂。",
+        "url": "https://mp.weixin.qq.com/s/mJ1psKdq9AI6ghDz1_uthQ",
+        "org": "Lokermann",
+        "case": {
+          "sector": "会议交流",
+          "title": "意大利焊接企业参访卡诺普",
+          "status": "工厂参访",
+          "detail": "参加成都大会，参访卡诺普总部及智能制造基地。",
+          "refs": [
+            {
+              "label": "成都发布 · 卡诺普工厂参访",
+              "url": "https://mp.weixin.qq.com/s/mJ1psKdq9AI6ghDz1_uthQ",
+              "note": "可能需微信验证"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "卡诺普官网",
+        "url": "https://crprobot.com/d/gongsidongtai/139.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "成都发布·新浪财经",
+        "url": "https://finance.sina.com.cn/wm/2026-03-23/doc-inhryxfm7750641.shtml"
+      },
+      {
+        "type": "微信报道",
+        "label": "微信「成都发布」工厂现场",
+        "url": "https://mp.weixin.qq.com/s/mJ1psKdq9AI6ghDz1_uthQ",
+        "note": "可能需微信验证"
+      }
+    ]
+  },
+  {
+    "id": "m39",
+    "host": "ABB 机器人",
+    "primary": "ABB机器人",
+    "date": "2026.09.17–18",
+    "title": "中国区授权渠道合作伙伴培训大会",
+    "city": "珠海 · 香山会议中心",
+    "size": "面向全国授权渠道伙伴技术骨干",
+    "sector": "工业机器人",
+    "agenda": "渠道团队解读年度政策。讲师从机器人选型讲到 OmniCore 控制器配置和故障处理，再组织上机练习。",
+    "cooperation": "以知识答题、编程和实操联合考核。通过的伙伴工程师可获初级或中级认证。",
+    "topics": [
+      "渠道政策",
+      "参访与培训",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "ABB机器人供稿·中华工控网",
+        "url": "https://www.gkong.com/news/127267.html"
+      }
+    ],
+    "org": "ABB"
+  },
+  {
+    "id": "m40",
+    "host": "德马科技",
+    "primary": "德马科技",
+    "date": "2026.11.06–07",
+    "title": "GPC 2026 全球合作伙伴大会",
+    "city": "湖州 · 德马全球科创总部",
+    "size": "30 多个国家和地区，百余名伙伴与客户",
+    "sector": "物流装备",
+    "agenda": "现场展示交叉带和飞梭分拣设备供包、料箱转运与空箱回流、托盘与货架间拆码垛。公司披露的进度为内部概念验证。",
+    "cooperation": "德马提供方案、交付支持与全球供应链，当地伙伴负责客户开发、项目实施和售后。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "德马科技署名·MHI英文原文",
+        "url": "https://www.mhi.org/news/642752/gpc-2026-global-together-growth-beyond-damon-and-its-partners-unlock-new-growth-opportunities-in-unmanned-logistics"
+      },
+      {
+        "type": "补充资料",
+        "label": "湖州市新闻传媒中心·中文报道",
+        "url": "https://zj.ifeng.com/c/8yDYziqt376"
+      }
+    ],
+    "org": "德马科技"
+  },
+  {
+    "id": "m41",
+    "host": "埃斯顿",
+    "primary": "埃斯顿",
+    "date": "2026年",
+    "title": "弧焊产品渠道伙伴发展大会",
+    "city": "会址未见披露",
+    "size": "面向弧焊产品渠道伙伴",
+    "sector": "专题活动",
+    "agenda": "介绍总部及五大区域的服务网络。以 iER 弧焊机器人、薄板和中厚板焊接为例，讲解视觉、机器人和工艺软件的配合。",
+    "cooperation": "原厂将区域服务、专用设备和焊接工艺软件放在一起介绍，面向渠道伙伴推广成套焊接方案。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "埃斯顿官网·弧焊专场",
+        "url": "https://www.estun.com/news/877.html",
+        "note": "原链接待复核"
+      }
+    ],
+    "org": "埃斯顿"
+  },
+  {
+    "id": "m42",
+    "host": "人形机器人场景应用联盟",
+    "primary": "",
+    "date": "2026.06.25",
+    "title": "首届具身人形机器人集成商百人会",
+    "city": "杭州 · 会前公布场地为水博园大酒店",
+    "size": "行业组织主办，杭州飞阔科技、励展博览集团协办",
+    "sector": "专题活动",
+    "agenda": "上午围绕异形钣金上下料、物料转运与柔性拧紧讨论设备选择。下午转向搬运、分拣、巡检中的集成商分工和应用标准。",
+    "cooperation": "联盟与飞阔科技签署战略合作协议，发布《50+人形机器人场景应用落地图谱》。现场企业共同讨论工艺门槛与集成标准。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "励展博览集团·杭州百人会",
+        "url": "https://www.robotechasia.com/zh-cn/media/zhxw/2026/7/1.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "会前通知·会场",
+        "url": "https://www.robotechasia.com/zh-cn/media/zhxw/2026/6/5.html"
+      }
+    ]
+  },
+  {
+    "id": "m43",
+    "host": "仙工智能与火星加速器",
+    "primary": "仙工智能",
+    "date": "2026.08.20",
+    "title": "世界机器人大会展位活动与「阶梯之夜」",
+    "city": "北京 · 亦庄",
+    "size": "首批公布 20 家合作企业，晚间报名上限 100 人",
+    "sector": "专题活动",
+    "agenda": "下午在世界机器人大会展位发布「阶梯计划」。晚间预告安排资源匹配、首批伙伴每家三分钟介绍及项目交流。",
+    "cooperation": "首期公布 20 家合作企业，计划提供客户场景联合验证、供应链及全球销售支持。晚间对接环节按会前日程收录。",
+    "topics": [
+      "伙伴招募",
+      "渠道政策"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "仙工智能官网·阶梯计划",
+        "url": "https://cn.seer-group.com/media/350"
+      },
+      {
+        "type": "补充资料",
+        "label": "世界机器人大会·展位日程",
+        "url": "https://www.worldrobotconference.com/expo/event/274.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "AI活动·阶梯之夜报名页",
+        "url": "https://aieventmap.com/events/b79e289b-15ff-4d9f-b645-b64c2c850c6a"
+      }
+    ]
+  },
+  {
+    "id": "m44",
+    "host": "跨维智能",
+    "primary": "跨维智能",
+    "date": "2026.12.18",
+    "title": "人形机器人商业服务渠道合作大会",
+    "city": "广东深圳",
+    "size": "全国五十余位伙伴及渠道客户到场，五家代理商签约",
+    "sector": "具身智能",
+    "agenda": "介绍咖啡和零售小站的运营数据，讲解选址与运维，随后签署代理框架协议并授牌。",
+    "cooperation": "跨维提供机器人、选品和培训，伙伴提供场地和运营，可选采购、订阅、流水分成或联营。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "跨维智能官网·深圳渠道大会",
+        "url": "https://dexforce.com/news/mu9a3obfnziifxnj1afx4dgd"
+      }
+    ]
+  },
+  {
+    "id": "m45",
+    "host": "擎天租",
+    "primary": "擎天租",
+    "date": "2026.09.16",
+    "title": "擎天租首届生态伙伴大会（RaaS Land）",
+    "city": "上海",
+    "size": "整机厂商、二次开发商、城市运营商和行业客户四方参与",
+    "sector": "具身智能",
+    "agenda": "发布七类机器人服务产品，提出按完成的工作量计量服务，圆桌讨论设备、技术与运营分工。",
+    "cooperation": "擎天租与蓝色宇宙成立合资公司，为景区和博物馆提供机器人讲解、互动和演艺服务。",
+    "topics": [
+      "交付与维保",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "界面新闻·擎天租上海大会",
+        "url": "https://finance.sina.com.cn/jjxw/2026-09-16/doc-inirzwqv3703817.shtml"
+      },
+      {
+        "type": "补充资料",
+        "label": "信息时报",
+        "url": "https://xxsb.gz-cmc.com/pages/2026/09/17/fb47fff50c4a4245afa55b0130f4db8d.html"
+      }
+    ]
+  },
+  {
+    "id": "m46",
+    "host": "帝蛮神",
+    "primary": "帝蛮神",
+    "date": "2025.09.25",
+    "title": "帝蛮神机器人生态合作伙伴大会",
+    "city": "上海·iRIC智能制造与机器人国际联创中心",
+    "size": "数百人参会，包括上下游企业、机器人厂商和高校代表",
+    "sector": "具身智能",
+    "agenda": "技术团队展示巡逻和灭火案例，随后发布合作政策，举行单独及分组签约。",
+    "cooperation": "帝蛮神与威派格共建智慧水务场景，另与开普勒、魔法原子等五家机器人公司联合签约。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "iRIC智能制造与机器人·搜狐号",
+        "url": "https://m.sohu.com/a/942838948_121382551/"
+      }
+    ]
+  },
+  {
+    "id": "m47",
+    "host": "中科慧灵",
+    "primary": "中科慧灵",
+    "date": "2026.04.10",
+    "title": "中科慧灵2026生态伙伴大会",
+    "city": "北京",
+    "size": "技术、行业方案、渠道经销和产学研四类伙伴",
+    "sector": "具身智能",
+    "agenda": "四台机器人组队演奏，随后展示双臂轮式机器人 W2 和科研机型，公布四类伙伴的合作方向。",
+    "cooperation": "技术伙伴参与产品开发，行业伙伴提供具体应用场景，经销商负责渠道，院校与科研机构参与研究。",
+    "topics": [
+      "伙伴招募",
+      "工位演示"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "北京海淀官方发布",
+        "url": "https://peking.bjd.com.cn/content/s69ddc915e4b0cd719ea08257.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "央广网·搜狐转载",
+        "url": "https://www.sohu.com/a/1007842641_362042"
+      }
+    ]
+  },
+  {
+    "id": "m48",
+    "host": "越疆科技",
+    "primary": "越疆科技",
+    "date": "2026.12.12",
+    "title": "2026越疆中国及亚太教育生态合作伙伴大会",
+    "city": "广东深圳越疆总部",
+    "size": "中国及亚太地区院校、科研机构和教育伙伴近200人参加。",
+    "sector": "具身智能",
+    "agenda": "上午参访总部，展示七种教学场景。院校代表说明实验室和课程需求，越疆向晋级代理商授牌。",
+    "cooperation": "越疆把工厂项目转为教学资源，教育伙伴对接院校的实训室、课程和科研需求，会上签约新伙伴。",
+    "topics": [
+      "渠道政策",
+      "签约与授牌",
+      "参访与培训"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "越疆供稿·518智能装备在线",
+        "url": "https://www.zhineng518.com/page119?article_id=15664"
+      }
+    ]
+  },
+  {
+    "id": "m49",
+    "host": "埃夫特",
+    "primary": "埃夫特",
+    "date": "2025.02.28",
+    "title": "首届智能机器人通用技术底座开发者大会暨2025埃夫特合作伙伴大会",
+    "city": "安徽芜湖",
+    "size": "数百位开发者、行业代表与专家学者到场。",
+    "sector": "工业机器人",
+    "agenda": "埃夫特等联合承办。会场发布开发工具与数据平台，伙伴在分论坛展示工业和服务应用。",
+    "cooperation": "终端用户、零部件商、机器人厂商和应用开发者签署协议，伙伴将各自的工艺知识转为应用。",
+    "topics": [
+      "签约与授牌",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "埃夫特官网",
+        "url": "https://efort.com.cn/index.php/news/newsdetail/514.html"
+      }
+    ]
+  },
+  {
+    "id": "m50",
+    "host": "库卡中国",
+    "primary": "库卡中国",
+    "date": "2025.03.04–06",
+    "title": "KUKA iiAutomate 2025 智能制造峰会",
+    "city": "广东佛山顺德·库卡学院及智能制造基地",
+    "size": "11个国家的100家企业派出220位专家参会",
+    "sector": "工业机器人",
+    "agenda": "参观机器人制造基地，集中展示19项技术。客户在弧焊、锁付及冲压工作站讨论工艺难点。",
+    "cooperation": "库卡开放产线，伊之密等客户考察多机连线冲压方案，与厂商讨论焊接标准化及视觉拆码垛。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "库卡中国供稿·中华工控网",
+        "url": "https://www.gkong.com/news/120722.html"
+      }
+    ],
+    "org": "KUKA"
+  },
+  {
+    "id": "m51",
+    "host": "富士康",
+    "primary": "富士康",
+    "date": "2025.07.30–31",
+    "title": "2025 富士康全球机器人科技峰会",
+    "city": "广东深圳龙华园区",
+    "size": "25家机器人企业到场，其他厂区通过连线参加论坛",
+    "sector": "工业机器人",
+    "agenda": "设置工业、协作、复合、人形四个机器人展区。第二天下午举行技术论坛，外地厂区连线参会。",
+    "cooperation": "富士康中央智造、中央采购与富士康大学合办，云智汇协办。智元与云智汇已签约，成都和郑州厂区仍在评估项目。",
+    "topics": [
+      "签约与授牌",
+      "工位演示",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "协办方云智汇官网",
+        "url": "https://www.maxnerva.com/about/news/707628722733125.shtml"
+      }
+    ]
+  },
+  {
+    "id": "m52",
+    "host": "大界机器人",
+    "primary": "大界机器人",
+    "date": "2026.09.22",
+    "title": "2026年工业具身创新生态大会",
+    "city": "上海宝山",
+    "size": "造船、核电、机器人企业、高校和投资机构参会",
+    "sector": "工业机器人",
+    "agenda": "场景方先说明生产难题，制造商、机器人企业和投资机构随后围绕工艺可靠性与数据采集展开圆桌讨论。",
+    "cooperation": "大界机器人参与主办并牵头发起工业具身产业生态联盟，将工厂、设备商、技术公司、高校与资本纳入同一合作机制。",
+    "topics": [
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "新华网客户端·宝山现场",
+        "url": "https://app.xinhuanet.com/news/article.html?articleId=20260924fc8ab002bda1437c9a312fe4f21b60d7"
+      }
+    ]
+  },
+  {
+    "id": "m53",
+    "host": "新松机器人",
+    "primary": "新松机器人",
+    "date": "2025.03.14",
+    "title": "新松工业机器人产业促进峰会暨合作伙伴大会",
+    "city": "辽宁沈阳",
+    "size": "超过200家产业链上下游企业派代表参会。",
+    "sector": "工业机器人",
+    "agenda": "产品中心介绍应用方案，销售中心发布市场策略。新松表彰年度伙伴并签署合作协议。",
+    "cooperation": "新松与仁新签署战略协议。渠道伙伴承担市场拓展及售后，新松提出加强系统集成与二次开发支持。",
+    "topics": [
+      "签约与授牌",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "新松机器人官网",
+        "url": "https://www.siasun.com/news-detail255.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "仁新机器人官网",
+        "url": "https://lerobotics.com/News/337.html"
+      }
+    ]
+  },
+  {
+    "id": "m54",
+    "host": "安徽合力",
+    "primary": "安徽合力",
+    "date": "2025.10.28–31",
+    "title": "2025 合力全球代理商大会",
+    "city": "安徽合肥·融创施柏阁大观酒店（闭幕式）",
+    "size": "来自 100 多个国家和地区的近 500 位海外代理商",
+    "sector": "物流装备",
+    "agenda": "展示无人驾驶及具身搬运机器人。闭幕式安排海外业务报告、三位代理商分享、评奖及荣誉顾问聘任。",
+    "cooperation": "代理商分享本地市场经验，厂商提供产品、品牌与服务支持，另聘海外业务顾问参与市场决策咨询。",
+    "topics": [
+      "工位演示",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "安徽合力官网·大会闭幕报道",
+        "url": "https://www.helichina.com/news/company/202511/t20251105_8893346.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "合力官网·开幕报道",
+        "url": "https://www.helichina.com/news/company/202511/t20251105_8893340.html"
+      }
+    ]
+  },
+  {
+    "id": "m55",
+    "host": "杭叉集团",
+    "primary": "杭叉集团",
+    "date": "2026.11.10–12",
+    "title": "杭叉第四届全球代理商大会",
+    "city": "浙江杭州·杭州国际博览中心、青山工业园及横畈科技园",
+    "size": "来自 100 多个国家和地区的约 500 名代理商代表",
+    "sector": "物流装备",
+    "agenda": "代理商走访焊接、装配和转运现场，试驾设备。厂商发布五款灵运叉车机器人，演示库位占用后改派任务。",
+    "cooperation": "厂商与代理商协商各地市场策略，共同投入品牌推广和人员培养，会上表彰长期合作及市场开拓伙伴。",
+    "topics": [
+      "工位演示",
+      "参访与培训"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "杭叉集团官网·第四届全球代理商大会",
+        "url": "https://www.zjhc.cn/new_cont_690437.html"
+      },
+      {
+        "type": "补充资料",
+        "label": "美通社·杭叉",
+        "url": "https://www.prnasia.com/story/555910-1.shtml"
+      }
+    ]
+  },
+  {
+    "id": "m56",
+    "host": "立镖机器人",
+    "primary": "立镖机器人",
+    "date": "2025.10.27–28",
+    "title": "立镖 2025 全球合作伙伴大会",
+    "city": "浙江杭州·立镖机器人总部",
+    "size": "公司披露，全球合作伙伴参会人数较上年翻倍",
+    "sector": "物流装备",
+    "agenda": "首日上午并设分拣技术课和商务圆桌。下午主会介绍料箱立库业务，伙伴分享零售仓与护照分拣项目。",
+    "cooperation": "立镖提供分拣及料箱存取设备，当地伙伴负责项目集成。销售按区域分组，大客户与本地支持另设专组。",
+    "topics": [
+      "工位演示",
+      "参访与培训",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "立镖机器人官网·大会回顾",
+        "url": "https://www.libiaorobot.com/zh/news/detail?id=306&type=2"
+      }
+    ]
+  },
+  {
+    "id": "m57",
+    "host": "徐工叉车",
+    "primary": "徐工叉车",
+    "date": "2026.01.13",
+    "title": "徐工叉车 2025年度经销商大会",
+    "city": "江苏徐州",
+    "size": "全国核心经销商、叉车事业部管理层和营销团队参会",
+    "sector": "物流装备",
+    "agenda": "回顾年度经营并发布次年计划，介绍电动物料搬运设备。租赁及循环业务团队分别讲解金融与二手车业务。",
+    "cooperation": "租赁平台连接主机厂、租赁商、服务商和终端用户，经销商可结合融资、租赁及二手设备业务服务客户。",
+    "topics": [
+      "渠道政策"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "《工业车辆·叉车》·徐州经销商大会报道",
+        "url": "https://www.forkliftyp.com/?show=6752"
+      },
+      {
+        "type": "微信报道",
+        "label": "微信《叉车》·徐工叉车",
+        "url": "https://mp.weixin.qq.com/s/hWiB2zEGFBNjUYRCK6eH-g",
+        "note": "可能需微信验证"
+      }
+    ]
+  },
+  {
+    "id": "m58",
+    "host": "江苏上骐集团",
+    "primary": "江苏上骐集团",
+    "date": "2026.01.23",
+    "title": "江苏上骐集团 2026 全球合作商大会",
+    "city": "江苏靖江·上骐重工制造基地",
+    "size": "全球 80 余家合作伙伴及地方政府、媒体代表参会",
+    "sector": "物流装备",
+    "agenda": "厂内展示无人搬运车与托盘堆垛车等设备。管理层介绍技术和商务支持，向年度合作伙伴及经销商颁奖。",
+    "cooperation": "原厂为代理商提供线上和现场培训、技术支持、方案定制及售后服务，并另设新品推广政策。",
+    "topics": [
+      "渠道政策",
+      "工位演示",
+      "参访与培训",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "《工业车辆·叉车》·上骐全球合作商大会报道",
+        "url": "https://www.forkliftyp.com/?show=6799"
+      },
+      {
+        "type": "补充资料",
+        "label": "靖江市企业家协会",
+        "url": "https://jjqyj.21deal.com/article/corporate-news/show/2030791350175764482"
+      },
+      {
+        "type": "微信报道",
+        "label": "微信《叉车》·江苏上骐集团",
+        "url": "https://mp.weixin.qq.com/s/fCscazB4Ij3Dpv3vugg-KQ",
+        "note": "可能需微信验证"
+      }
+    ]
+  },
+  {
+    "id": "m59",
+    "host": "禾川科技",
+    "primary": "禾川科技",
+    "date": "2025.03.01",
+    "title": "2025年禾川科技全国经销商大会",
+    "city": "禾川科技总部",
+    "size": "全国经销商、公司管理层及各产品线负责人",
+    "sector": "自动化与视觉",
+    "agenda": "先回顾上一阶段市场和渠道表现，再由产品团队介绍控制器、伺服、变频器和联保服务，最后表彰伙伴。",
+    "cooperation": "原厂解释产品与服务政策，经销商按细分行业开发客户。销售、服务和团队管理分别表彰。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "禾川科技供稿·中华工控网",
+        "url": "https://www.gkong.com/news/120525.html"
+      }
+    ]
+  },
+  {
+    "id": "m60",
+    "host": "台达机电",
+    "primary": "台达机电",
+    "date": "2025.02.17",
+    "title": "2025 台达机电中国区渠道商大会",
+    "city": "江苏苏州·同里湖畔",
+    "size": "百余家渠道伙伴参会",
+    "sector": "自动化与视觉",
+    "agenda": "管理层介绍渠道政策与市场开发方式，产品和服务部门分题讲解解决方案、渠道管理和运营维护。",
+    "cooperation": "原厂提供技术和本地服务支持，渠道伙伴根据客户需求组合设备、应用方案和运维服务。",
+    "topics": [
+      "渠道政策",
+      "交付与维保"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "中达电通供稿·中华工控网",
+        "url": "https://www.gkong.com/news/120357.html"
+      }
+    ]
+  },
+  {
+    "id": "m61",
+    "host": "罗克韦尔自动化",
+    "primary": "罗克韦尔自动化",
+    "date": "2025.12.02–03",
+    "title": "罗克韦尔中国 2026 财年业务启动会",
+    "city": "江苏苏州",
+    "size": "全球、亚太及中国区管理层和受邀分销伙伴参会",
+    "sector": "自动化与视觉",
+    "agenda": "回顾市场策略并说明新财年业务重点。全球销售与亚太区负责人向浙江华章自动化颁发中型业务分销奖。",
+    "cooperation": "年度业务部署与渠道表彰在同一场会议进行。中型业务单列奖项，按细分市场认可经销商贡献。",
+    "topics": [
+      "渠道政策"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "浙江华章自动化·参会记录",
+        "url": "https://www.huazhangautomation.com/news/detail/148"
+      }
+    ]
+  },
+  {
+    "id": "m62",
+    "host": "研华科技",
+    "primary": "研华科技",
+    "date": "2025.08.07–08",
+    "title": "2025 IoT Automation 产业伙伴峰会",
+    "city": "江苏昆山·制造中心及创新展示中心",
+    "size": "产业用户、技术专家及生态伙伴参会，发布 30 余款产品",
+    "sector": "自动化与视觉",
+    "agenda": "主会讨论边缘计算与工业智能体。圆桌之后安排创新展示中心、制造中心参访及实战培训。",
+    "cooperation": "产业用户提出现场问题，平台、硬件与应用伙伴对照制造和能源案例讨论边缘智能部署。",
+    "topics": [
+      "参访与培训",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "中华工控网·研华峰会",
+        "url": "https://www.gkong.com/news/122740.html"
+      }
+    ]
+  },
+  {
+    "id": "m63",
+    "host": "中望软件",
+    "primary": "中望软件",
+    "date": "2025.08.27–28",
+    "title": "ZWorld 2025 中望全球生态大会",
+    "city": "广东广州",
+    "size": "来自 30 多个国家和地区的 1,000 多位代表参加",
+    "sector": "自动化与视觉",
+    "agenda": "安排一场主题峰会、13 场行业论坛及专题会议，展示 40 多项行业方案与联合创新成果。",
+    "cooperation": "软件厂商介绍设计与制造工具，创维等客户讲解产品开发流程，生态伙伴同场展示行业方案。",
+    "topics": [
+      "工位演示",
+      "客户案例"
+    ],
+    "guests": [],
+    "sources": [
+      {
+        "type": "会议主文",
+        "label": "中望软件官网",
+        "url": "https://www.zwsoft.cn/news/291-15363.html"
+      }
+    ]
+  }
+]

@@ -99,7 +99,7 @@ function firmPanels(){
  const expanded=new Set(Array.from(document.querySelectorAll('.tm-firm[open]'),d=>d.dataset.org))
  const table=tmGrid('tm-companies',['企业','行业','主要职能','区域','线索总数 ↓',''],f.map(x=>{
   const c=chainOf(x.org,Object.keys(x.lanes)[0],Object.keys(x.segments)[0])
-  const cases=companyCases(x.org)
+  const cases=companyCases(x.org)+(typeof meetingLink==='function'?meetingLink(x.org):'')+(typeof researchLink==='function'?researchLink(x.org):'')
   const areas=Object.keys(x.areas).sort((a,b)=>x.areas[b]-x.areas[a]).filter(a=>a!=='待核实')
   const area=esc(areas.slice(0,2).join('、')||'待核实')+(areas.length>2?'<small>等 '+areas.length+' 区</small>':'')
   const links=(named?'<button data-showorg="'+esc(x.org)+'">查看该企业人选</button>':'')+cases
