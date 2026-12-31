@@ -1,0 +1,79 @@
+"""Generate the public reader. No login, private source or key is needed."""
+from pathlib import Path
+import os, json, datetime, shutil, re, sys, urllib.request, urllib.parse, time
+from collections import Counter
+ROOT=Path(__file__).resolve().parent
+os.chdir(ROOT)
+origin='https://industrial-ecosystem.experttoad257.chatgpt.site/api/news'
+mirror='https://chunyanhehcy-hub.github.io/robot-partners/news.json'
+def read(name):
+    return json.loads(Path(name).read_text('utf-8'))
+def pack(obj):
+    return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e')
+def validate(raw):
+    assert type(raw['items']) is list and 0<len(raw['items'])<=1500
+    assert raw['checkedAt'] and datetime.datetime.fromisoformat(raw['checkedAt'].replace('Z','+00:00'))
+    fields='title parties category stage date summary source url'.split()
+    rows=[]
+    for row in raw['items']:
+        rec={k:row[k] for k in fields}
+        assert all(isinstance(s,str) and 0<len(s)<=1400 for s in rec.values())
+        assert rec['category'] in ('快递物流','工业制造','渠道合作')
+        assert rec['stage'] in '签约 试点 订单 交付 投产 发布 扩建 验收 招标 中标'.split()
+        assert datetime.date.fromisoformat(rec['date'])
+        u=urllib.parse.urlsplit(rec['url'])
+        assert u.scheme=='https' and u.hostname and not u.username and not u.password
+        assert not re.search(r'(?<!\d)1[3-9]\d{9}(?!\d)|\S+@\w+\.',rec['summary']+rec['title'])
+        rows.append(rec)
+    return {'items':rows,'checkedAt':raw['checkedAt']}
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args):return None
+def fetch(url):
+    req=urllib.request.Request(url,headers={'Accept':'application/json','Cache-Control':'no-cache','User-Agent':'RobotPartners-Reader/1.0 (+https://github.com/chunyanhehcy-hub/robot-partners)'})
+    with urllib.request.build_opener(NoRedirect).open(req,timeout=18) as res:
+        assert res.headers.get_content_type()=='application/json'
+        return validate(json.loads(res.read(5000001)))
+def emit(flag):
+    if 'GITHUB_OUTPUT' in os.environ:
+        with open(os.environ['GITHUB_OUTPUT'],'a') as f: print('updated='+flag,file=f)
+news=validate(read('data/news.json'))
+live='--live' in sys.argv
+periodic=os.environ.get('GITHUB_EVENT_NAME')=='schedule'
+last=None
+if live:
+    try: last=fetch(mirror)
+    except Exception as e: print('Prior edition unavailable:',type(e).__name__)
+    fresh=None
+    for delay in (0,3,6):
+        time.sleep(delay)
+        try:
+            fresh=fetch(origin)
+            print('Fetched',len(fresh['items']),'public records',fresh['checkedAt'])
+            break
+        except Exception as e:print('Source check:',type(e).__name__,getattr(e,'code',''))
+    if not fresh and periodic: raise SystemExit('Source unavailable, published edition preserved')
+    editions=sorted([d for d in (news,last,fresh) if d],key=lambda d:d['checkedAt'],reverse=True)
+    titles=set()
+    urls=set()
+    merged=[]
+    for edition in editions:
+        for x in edition['items']:
+            if x['url'] in urls or x['title'] in titles:continue
+            urls.add(x['url']); titles.add(x['title']);merged.append(x)
+    news={'items':sorted(merged,key=lambda r:r['date'],reverse=True)[:1500],'checkedAt':editions[0]['checkedAt']}
+    if periodic and last==news:
+        print('No change to latest edition.')
+        emit('no')
+        raise SystemExit(0)
+lib=read('data/library.json')
+
+assert set(lib)=={'studies','sourceLinks'}
+print('News by year',Counter(r['date'][:4] for r in news['items']))
+page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib})).replace('<!--ART-->',Path('assets/robot.svg').read_text('utf-8'))
+out=ROOT/'dist'
+out.mkdir(exist_ok=True)
+(out/'index.html').write_text(page,'utf-8')
+(out/'news.json').write_text(pack(news),'utf-8')
+for name in ['industry.pdf','reader.pdf','guide.pdf','favicon.svg']:
+    shutil.copyfile('assets/'+name,out/name)
+emit('yes')

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>工业机器人生态合作研究</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#113961">
+<style>
+:root{--ink:#122f50;--muted:#48617a;--brand:#125bcb;--aqua:#036b65;--paper:#f4f7fb;--line:#d9e3ee;--medium:#e5effe;--soft:#f3f7fd}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);overflow-wrap:anywhere}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,input,select{font:inherit;color:inherit}button,a,select{cursor:pointer}button,select,input{border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 14px}button:hover,select:hover{border-color:#729ae2}select{appearance:none;padding-right:36px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath d='M3 6L8 11L13 6' stroke='%23275078' stroke-width='1.7' fill='none'/%3E%3C/svg%3E") no-repeat right 11px center}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #6ca6fe;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,3vw,2.5rem);letter-spacing:-.035em;line-height:1.25}h2{font-size:1.35rem;line-height:1.5}h3{font-size:1.15rem;line-height:1.5}.wrap{width:min(1160px,92%);margin:auto}header{background:#fff;border-bottom:1px solid var(--line)}.bar,nav,.row,.split,.tags,.controls,.pills,.byline{display:flex;align-items:center;gap:12px}.bar,.split{justify-content:space-between}.brand{font-size:1.15rem;font-weight:700;color:#0b315b;display:flex;align-items:center;gap:10px}.mark{width:34px;height:34px}nav{gap:28px}nav a{display:block;padding:21px 0 18px;color:var(--muted);font-weight:550;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--brand);color:var(--brand)}nav a:hover,.brand:hover,.action:hover{text-decoration:none}main{min-height:70vh;padding:28px 0}.hero{display:flex;align-items:center;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(107deg,#edf5ff 15%,#e4f1ff 54%,#d3e6fc);min-height:258px;border:1px solid #d1e1f4;padding:34px 38px}.art{position:absolute;right:0;top:0;width:50%;height:100%;display:flex;align-items:center;background-image:linear-gradient(#0865be0a 1px,transparent 1px),linear-gradient(90deg,#0865be0a 1px,transparent 1px);background-size:32px 32px}.art svg{width:100%;height:auto}.intro{z-index:1;width:57%}.intro p{margin:12px 0 21px;color:#39536d}.line{font-size:.88rem;color:#275daf;font-weight:650;margin-bottom:12px;letter-spacing:.04em}.action{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;font-size:.95rem;line-height:1.6;background:white;border-radius:9px;font-weight:600;box-shadow:0 1px 4px #1039620a}.main,.on{background:var(--brand);color:#fff;border-color:var(--brand)}.action:hover,.on:hover{box-shadow:0 3px 12px #0b427d25}.pills,.controls,.tags,.row{flex-wrap:wrap;gap:8px}.pills button{border-radius:20px;font-size:.92rem;line-height:1.5}.pills{margin:14px 0 18px}.split{margin:26px 0 12px;flex-wrap:wrap}.grid{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.card,.feed,.cell,.panel{background:white;border:1px solid var(--line);border-radius:14px}.card,.panel{padding:23px}.card,.cell{position:relative}.card:hover,.cell:hover{border-color:#b1c9e4}.card h2{margin-top:7px}.card p,.cell p,.entry p,.panel p{color:#405774}.pill,.count{display:inline-flex;align-items:center;background:#eef4fd;color:#2358a2;font-size:.86rem;padding:3px 9px;border-radius:6px;font-weight:550}.green{background:#e4f4ef;color:var(--aqua)}.thumb{font-weight:650;color:#2359a7}.diagram{background:var(--soft);border-radius:9px;display:grid;grid-template-columns:minmax(0,1fr) minmax(88px,.85fr) minmax(0,1fr);align-items:center;text-align:center;padding:18px 10px;margin:15px 0;gap:6px;font-size:.95rem}.diagram b{font-weight:600}.diagram i{font-size:.86rem;color:var(--brand);font-style:normal;border-bottom:1px solid #87addd;position:relative;bottom:9px;padding:0 0 3px}.diagram i:after,.diagram i:before{content:'';position:absolute;bottom:-3px;width:5px;height:5px;background:#4582d8;border-radius:50%}.diagram i:after{right:0}.diagram i:before{left:0}
+details{border-top:1px solid #e7edf5;margin-top:15px;padding-top:12px}summary{font-size:.96rem;color:var(--brand);font-weight:560;cursor:pointer}details p{margin:10px 0}.byline,.meta,small{font-size:.895rem;color:var(--muted)}.byline{flex-wrap:wrap;justify-content:space-between;gap:7px;margin-top:12px}.page-title p{color:var(--muted);max-width:810px;margin-top:10px}.page-title{margin:6px 0 22px}.controls input{flex:1;min-width:170px}.controls select,.controls input,.controls button{font-size:.96rem;min-height:44px}.controls{margin-top:14px}.panel .pills{margin:0 0 10px}.panel .controls+.byline{margin-top:14px}.stats{margin:16px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.feed{overflow:hidden}.entry{display:grid;grid-template-columns:116px 1fr;gap:18px;padding:23px 26px;border-top:1px solid var(--line)}.entry:first-child{border:0}time{font-variant-numeric:tabular-nums;color:#345477;font-weight:550}.entry h3{margin:8px 0 5px}.entry h3 a{color:var(--ink)}.tags small{max-width:100%}.entry p{max-width:900px}.more{display:block;margin:22px auto;color:var(--brand)}.cell{padding:19px 21px;display:flex;flex-direction:column;gap:9px}.cell h3{font-size:1.26rem}.cell p{flex-grow:1}.cell .byline{margin:0}.cell details{margin-top:4px}.cell .row{gap:10px}.cell small{line-height:1.55}.geo{color:var(--aqua);font-weight:550}.clear{color:var(--brand);border:0;background:transparent}.empty{text-align:center;padding:40px 14px;background:#fff;border-radius:14px}.file h2{margin-bottom:10px}.file .row{margin-top:16px}.file a{font-weight:600}.qnav{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}footer{padding:14px 0 32px}footer .split{border-top:1px solid var(--line);padding:19px 0;margin:0;color:var(--muted);font-size:.92rem}button[disabled]{opacity:.65}.deep{font-size:.95rem;font-weight:600}.jump{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row a + a{margin-left:4px}#status{font-variant-numeric:tabular-nums}.hero .row a{margin-left:0}.card .tags{justify-content:space-between}.file .pill{background:#fff0ee;color:#a74936}
+@media(max-width:920px){.bar{display:block}.brand{padding-top:14px}nav{gap:24px}nav a{padding:13px 0 11px}.hero{padding:24px;min-height:220px}.hero h1{font-size:1.8rem}.intro{width:60%}.art{width:44%;right:-1%}.intro p{margin:9px 0 15px}.controls input{flex-basis:100%}}
+@media(max-width:720px){.wrap{width:93%}main{padding:16px 0}.grid{grid-template-columns:1fr;gap:12px}.hero{align-items:flex-start;padding:21px 19px 0;flex-direction:column}.art{position:relative;right:0;width:100%;height:134px;justify-content:center;margin-top:10px}.art svg{height:100%;max-width:340px}.intro{width:100%}.hero h1{font-size:clamp(1.47rem,6.5vw,1.85rem)}.intro p{font-size:.97rem}.action{padding:9px 12px}.card,.entry,.panel,.cell{padding:16px}.entry{display:block}.entry time{display:block;font-size:.9rem;margin-bottom:8px}.brand{font-size:1.04rem}.mark{width:28px;height:28px}nav{gap:4px;justify-content:space-between}nav a{font-size:clamp(.84rem,3.55vw,1rem)}.split{margin-top:19px}.controls select{max-width:100%;flex:1;min-width:122px}.controls{gap:7px}.controls button{padding:8px 9px}.pills{gap:6px}.pills button{font-size:.9rem;padding:7px 10px}.line{margin-bottom:8px}.diagram{padding-inline:7px;gap:3px;font-size:.9rem}.card .tags{align-items:flex-start}.page-title h1{font-size:1.65rem}.page-title p{font-size:.96rem}footer .split{line-height:1.6}.hero .row{gap:7px}}
+</style></head>
+<body><header><div class="wrap bar"><a class="brand" href="#models"><svg class="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#155be2"/><path d="M6 14L20 6L34 14L20 22Z" fill="white"/><path d="M7 20L20 27.5L33 20M7 26.5L20 34L33 26.5" stroke="white" stroke-width="2.8" stroke-linejoin="round" fill="none"/></svg>工业机器人研究</a><nav aria-label="主导航"><a href="#models">生态合作</a><a href="#updates">行业动态</a><a href="#regions">区域团队</a><a href="#overseas">海外项目</a><a href="#library">专题资料</a></nav></div></header>
+<main class="wrap" id="app"><noscript>请用浏览器打开并允许 JavaScript，或直接阅读<a href="industry.pdf">生态合作全景图</a>。</noscript></main>
+<footer><div class="wrap split"><span>工业机器人生态合作研究　·　公开资料</span><span class="jump"><a href="#updates">查看动态</a><a href="#library">中文手册</a><a href="#models">合作模式</a></span></div></footer>
+<template id="art"><!--ART--></template>
+<script>
+'use strict';
+const D=/*DATA*/;
+const $=s=>document.querySelector(s), app=$('#app'),lib=D.lib;
+let route='',params=new URLSearchParams(),news=D.news,limit=18,busy=false;
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const external=(u,label)=>/^https:\/\//.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(label)+'</a>':'';
+const select=(k,label,a)=>'<select id="'+k+'" aria-label="'+label+'"><option value="">'+label+'</option>'+a.map(v=>'<option '+(params.get(k)===v?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>';
+const search=hint=>'<input id="q" type="search" aria-label="关键词搜索" value="'+esc(params.get('q'))+'" placeholder="'+hint+'">';
+const unique=items=>[...new Set(items.filter(Boolean))];
+const pills=(k,a)=>'<div class="pills">'+a.map((v,i)=>'<button data-key="'+k+'" data-v="'+esc(i?v:'')+'" class="'+((params.get(k)||'')===(i?v:'')?'on':'')+'">'+esc(v)+'</button>').join('')+'</div>';
+const stamp=()=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(news.checkedAt));
+const has=(key,value)=>!params.get(key)||value===params.get(key);
+const matches=x=>(params.get('q')||'').toLowerCase().trim().split(/\s+/).every(s=>x.toLowerCase().includes(s));
+const pageTitle=(a,b)=>'<div class="page-title"><h1>'+a+'</h1><p>'+b+'</p></div>';
+const empty='<div class="empty">没有符合条件的记录。<button class="clear" data-clear>清除筛选</button></div>';
+const box='<div id="results"></div>';
+const clearBtn='<button data-clear>重置</button>';
+const bar=()=>'<div class="byline"><span id="status" role="status">上次检索　'+stamp()+'（北京时间）</span><button class="clear" id="refresh">刷新动态</button></div>';
+const filters=['快递供包','三通一达','极兔','顺丰','京东','希音','海外项目','化工','新能源汽车','集成商'];
+const overseas=/海外仓|澳大利亚|德国|美国|韩国|英国|越南|马来西亚|印尼|新加坡|泰国|荷兰|日本|智利|波兰|巴西|欧洲|沙特|意大利|加拿大|北美|拉美|西班牙|南非|墨西哥|芬兰|丹麦|阿联酋|迪拜|东南亚|法国|新西兰|匈牙利|捷克|比利时|土耳其|瑞典|斯洛伐克|奥地利|葡萄牙|波兹南|莱比锡|利雅得|雅加达|阿根廷|百世国际|马尼拉/;
+const flag=(key,r)=>{const t=r.title+' '+r.parties+' '+r.summary;switch(key){
+case '快递供包':return /供包|供件|上包|拨件|扒件|包裹抓取/.test(t);
+case '三通一达':return /申通|中通快递|中通速递|中通启用|中通升级|中通转运|中通.{0,4}分拨|圆通|韵达/.test(t);
+case '海外项目':return overseas.test(t);
+case '化工':return /化工|石化|石油|化肥|化学品|树脂|涂料厂|橡胶厂|化学工|精细化学|聚乙烯|巴斯夫|万华化学/.test(t);
+case '新能源汽车':return /新能源汽车|新能源整车|电动汽车|比亚迪|理想汽车|极氪|小鹏|蔚来|赛力斯|特斯拉|广汽埃安|零跑|享界|小米汽车|长安深蓝|新能源车|动力电池|宁德时代/.test(t);
+case '集成商':return r.category==='渠道合作'||/集成商|系统集成/.test(t);
+case '希音':return /希音|SHEIN/i.test(t);
+case '京东':return /京东|JD Logistics|JINGDONG/i.test(t);
+default:return !key||t.includes(key)}};
+function home(){
+app.innerHTML='<section class="hero"><div class="intro"><div class="line">行业研究　 /　工业自动化</div><h1>工业机器人生态合作</h1><p>从快递供包、海外仓到工厂产线，追踪谁提供设备、谁负责集成、谁在现场使用。</p><div class="row"><a href="#updates" class="action main">行业动态 · '+news.items.length+'</a><a class="action" href="#regions">区域与一线团队</a></div></div><div class="art" aria-hidden="true">'+$('#art').innerHTML+'</div></section><div class="split"><h2>合作模式 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="industry.pdf" target="_blank">查看合作全景图</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box;
+}
+function models(){return '<div class="grid">'+lib.studies.filter(x=>has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div><h2>'+esc(x.title)+'</h2><div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p><details><summary>查看项目与出处</summary><p>'+esc(x.detail)+'</p><div class="row">'+external(x.source,'原始资料')+external(x.also,'补充资料')+'</div></details></article>').join('')+'</div><div class="split"><h2>按行业查看进展</h2><a href="#updates">全部动态</a></div><section class="row">'+filters.filter(f=>news.items.some(x=>flag(f,x))).map(f=>'<a href="#updates?topic='+encodeURIComponent(f)+'" class="action">'+f+'</a>').join('')+'</section>'}
+function bulletin(){
+let used=filters.filter(f=>route==='overseas'?f!=='海外项目'&&news.items.some(x=>flag('海外项目',x)&&flag(f,x)):news.items.some(x=>flag(f,x)));
+app.innerHTML=pageTitle(route==='overseas'?'海外项目':'行业动态','收录公开公告、招采公示和媒体报道。按原文发布日期排序，可对照同一项目从签约到实际运行的进展。')+'<section class="panel">'+pills('topic',['全部专题',...used])+'<div class="controls">'+search('搜企业、国家、城市或工位')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
+}
+function stats(rows,label){return '<div class="stats"><h2>'+label+' <span class="count">'+rows.length+'</span></h2><span class="meta">'+(rows.length>limit?'已显示 '+limit+' 条':'')+'</span></div>'}
+const more=rows=>rows.length>limit?'<button data-more class="more">继续查看 · 还有 '+(rows.length-limit)+' 条</button>':'';
+function articles(){
+let rows=news.items.filter(x=>(route!=='overseas'||flag('海外项目',x))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
+return stats(rows,params.get('topic')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
+const teams=[
+['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','极智嘉'],
+['极智嘉','全国','仓储渠道','神州数码合作','区域渠道经理、渠道售前、生态合作经理','从制造、零售仓项目核实谁引入客户、谁负责集成、谁完成验收。','神州数码'],
+['极智嘉','海外','仓储集成','Invar Systems 零售仓','解决方案工程师、海外渠道经理','关注料箱系统与仓储软件、拣选工位及现场服务的分工。','Invar'],
+['顺丰','华北','分拣现场','天津空港分拨中心','中转场设备经理、工业工程师','关注机械臂供件速度、可处理包型和人工异常件处理。','天津顺丰'],
+['顺丰','西南','分拣现场','成都长兴转运中心','中转场运营经理、设备改造项目经理','核实小件设备与原有分拣流程如何衔接，现场改造由谁拍板。','长兴'],
+['中国邮政','华东','分拣现场','合肥邮区中心','处理中心设备主管、工艺工程师','核对单臂与双臂供件的作业节奏、人工接管及故障处理。','合肥邮区'],
+['中国邮政','东北','运营外包','长春邮区中心','生产外包采购经理、带设备外包项目经理','核实设备投资主体、供件台改造范围与运维责任。','长春邮区'],
+['中国邮政','华东','运营外包','杭州国际互换局','区域运营经理、供应商管理经理','区分邮政提供的设备与外包商负责的人员和工序。','杭州国际'],
+['中通','东北','分拣现场','佳木斯分拨作业','自动化负责人、大件分拣设备工程师','关注大件分拣和双层系统上线后的现场验证。','佳木斯'],
+['圆通','华南','分拣现场','汕头集运中心','集运中心设备经理、区域自动化项目经理','了解新场站选型与设备商联调的实际分工。','汕头'],
+['申通','全国','仓储集成','与菜鸟的设备合作','自动化项目经理、分拨工程师','了解设备从首批场站向其他分拨中心推广的条件。','申通'],
+['韵达','华东','仓储集成','上海韵达与未来清研','智慧分拨项目经理、方案经理','核实签约后是否已经确定试点场站和可测试的工位。','上海韵达'],
+['极兔','华北','分拣现场','北京顺义网点','区域设备主管、分拣系统项目经理','核实六面扫码改造和现场异常件的处理方式。','顺义'],
+['海柔创新','海外','仓储集成','波兰汽配仓','欧洲渠道经理、本地集成商项目经理','关注框架合作到首个项目之间的客户引入及交付责任。','Transsystem'],
+['海康机器人','海外','仓储集成','新加坡汽配仓','渠道售前、实施项目经理','了解集成商如何打通仓储管理系统与机器人调度接口。','Infolog'],
+['ABB','华东','区域服务与渠道交付','浙江机器人服务伙伴','授权服务经理、区域渠道经理','核实现场服务、备件和疑难问题升级机制。','ABB'],
+['优必选','华南','工厂应用','深圳龙华工业物流实训','工厂应用经理、现场项目工程师','了解从工厂实训到正式采购需要哪些验证。','龙华'],
+['京东物流','华南','仓储集成','东莞亚洲一号','仓储自动化规划师、区域交付经理','核实拣选、输送、分拣和倒笼系统的集成边界。','东莞'],
+['希音','海外','仓储集成','欧洲物流中心','海外仓自动化经理、分拣系统工程师','确认仓库运营、设备选型与本地安装的责任方。','希音'],
+['京东物流','海外','仓储集成','海外仓网络','海外解决方案经理、仓库实施经理','核实当地客户需求、设备供应和售后服务团队。','京东'],
+['宁德时代','华东','工厂应用','电池包下线测试','自动化设备经理、制造工程师','关注接头插拔的成功率、节拍与异常处理。','宁德时代'],
+['化工企业','华东','工厂应用','南京袋装物料卸车','装备主管、产线改造项目经理','核实袋型、抓取和装卸环境的要求。','南京袋装']
+];
+function roster(){
+app.innerHTML=pageTitle('区域与一线团队','从公开项目定位业务团队。地区指项目所在地或合作范围，所列岗位为寻访建议。')+'<section class="panel">'+pills('zone',['全部地区',...unique(teams.map(t=>t[1]))])+'<div class="controls">'+search('搜索公司、区域、岗位或项目')+select('focus','全部方向',unique(teams.map(t=>t[2])))+clearBtn+'</div></section>'+box
+}
+function profiles(){
+let rows=teams.filter(t=>has('focus',t[2])&&has('zone',t[1])&&matches(t.join(' ')));
+return stats(rows,'项目与岗位')+(rows.length?'<section class="grid">'+rows.slice(0,limit).map(([co,zone,tag,project,role,detail,kw])=>'<article class="cell"><div class="byline"><span class="pill">'+tag+'</span><span class="geo">'+zone+'</span></div><h3>'+co+' · '+project+'</h3><b>'+role+'</b><p>'+detail+'</p><div class="byline"><a href="#updates?q='+encodeURIComponent(kw)+'">查看相关进展</a></div></article>').join('')+'</section>'+more(rows):empty)
+}
+function library(){
+app.innerHTML=pageTitle('专题资料','中文导读与行业原文，可直接阅读或下载。')+'<div class="grid">'+[['industry','工业机器人生态合作模式全景图','对照设备厂商、系统集成商、运营方与终端工厂的合作方式。'],['reader','华为与优傲伙伴手册中文导读','查看实施和维保责任、产品兼容认证及伙伴上架流程。'],['guide','终端工厂案例与伙伴交付手册','按工厂、工位和交付环节查找项目案例与公开资料。']].map(([id,title,desc])=>'<article class="card file"><span class="pill">PDF</span><h2>'+title+'</h2><p>'+desc+'</p><div class="row"><a href="'+id+'.pdf" target="_blank">在线阅读</a><a href="'+id+'.pdf" download="'+title+'.pdf">下载文件</a></div></article>').join('')+'<article class="card"><h2>按年份回看</h2><p>按报道时间回顾行业合作、投产与招标记录。</p><div class="row">'+unique(news.items.map(x=>x.date.slice(0,4))).map(y=>'<a class="action" href="#updates?year='+y+'">'+y+' 年动态</a>').join('')+'</div></article></div><div class="split"><h2>厂商原文</h2></div><section class="grid">'+lib.sourceLinks.map(([co,t,u])=>'<div class="cell">'+external(u,co+' · '+t)+'</div>').join('')+'</section>'
+}
+function show(){
+ const out=$('#results');if(out)out.innerHTML=route==='models'?models():['updates','overseas'].includes(route)?articles():profiles()
+}
+function render(){
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(route==='models')home();else if(['updates','overseas'].includes(route))bulletin();else if(route==='library')library();else roster();
+ show()
+}
+function visit(){
+ const [key,arg]=location.hash.slice(1).split('?');route=['updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');limit=18;render();window.scrollTo(0,0);
+}
+function change(key,v,draw=false){
+ if(key){if(v)params.set(key,v);else params.delete(key)}else params=new URLSearchParams();
+ const args=params.toString();history.replaceState(null,'','#'+route+(args?'?'+args:''));limit=18;if(draw)render();else show();
+}
+app.addEventListener('input',e=>{if(e.target.id==='q')change('q',e.target.value)});
+app.addEventListener('change',e=>{if(e.target.matches('select'))change(e.target.id,e.target.value)});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-clear'))change('','',true);else if(b.dataset.key)change(b.dataset.key,b.dataset.v,true);else if(b.hasAttribute('data-more')){limit+=24;show()}else if(b.id==='refresh')sync(true)});
+async function sync(manual=false){
+ if(busy||document.hidden||location.protocol==='file:')return;
+ busy=true;const label=x=>{let l=$('#status');if(l)l.textContent=x};
+ if(manual)label('正在检查更新…');
+ try{
+ let r=await fetch('news.json?m='+Math.floor(Date.now()/60000),{cache:'no-store',credentials:'omit',redirect:'error'});
+ if(!r.ok)throw Error('offline');let v=await r.json();if(!v.checkedAt||!Array.isArray(v.items)||!v.items.length)throw Error('empty');
+ if(v.checkedAt>news.checkedAt||(v.checkedAt===news.checkedAt&&v.items.length>news.items.length)){
+ news=v;if(['updates','overseas','regions'].includes(route))show();else if(route==='models'||route==='library')render()
+ }
+ label('上次检索　'+stamp()+'（北京时间）'+(manual?' · 已核对':''));
+ }catch{label('暂时无法同步，显示已保存内容 · '+stamp())}finally{busy=false}
+}
+window.addEventListener('hashchange',visit);visit();sync();setInterval(sync,60000);document.addEventListener('visibilitychange',()=>sync())
+</script></body></html>

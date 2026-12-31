@@ -1,0 +1,132 @@
+{
+ "studies": [
+  {
+   "id": "joint",
+   "title": "场景联合开发",
+   "partner": "星动纪元 × 顺丰科技",
+   "cat": "联合开发",
+   "a": "机器人厂商",
+   "b": "场景方",
+   "edge": "联合研发",
+   "body": "机器人厂商提供产品和技术，快递企业提出实际作业需求，双方共同探索仓储和中转应用。",
+   "detail": "双方公布的合作包含联合开发和落地推广。公开签约信息没有说明具体站点采购量或结算方式。",
+   "source": "https://finance.sina.com.cn/tech/it/2026-01-16/doc-inhhpfku0589276.shtml"
+  },
+  {
+   "id": "si",
+   "title": "授权集成商交付",
+   "partner": "FANUC × MMCI",
+   "cat": "系统集成",
+   "a": "本体厂商",
+   "b": "集成商",
+   "edge": "授权与供货",
+   "body": "工厂向集成商提出包装需求。集成商选用机器人本体，负责工作站设计、安装和本地支持。",
+   "detail": "在 St. James 酒厂的包装项目中，MMCI 对人工流程做了评估，并采用发那科 M-410iC 实施码垛自动化。该授权网络案例来自美国市场。",
+   "source": "https://www.fanucamerica.com/case-studies/st-james-winery-boosts-efficiency-with-robotic-automation",
+   "also": "https://www.fanucamerica.com/integrators/robotics"
+  },
+  {
+   "id": "service",
+   "title": "运营商采购机器人服务",
+   "partner": "Agility Robotics × GXO",
+   "cat": "渠道与服务",
+   "a": "机器人厂商",
+   "b": "物流运营商",
+   "edge": "按服务提供",
+   "body": "物流运营商签订多年服务合同，在自己运营的客户仓库中使用机器人及调度平台。",
+   "detail": "GXO 在 SPANX 仓将周转箱从移动机器人移到输送带。双方从试点走向多年机器人服务合同，具体计价方式未公开。",
+   "source": "https://gxo.com/news_article/gxo-signs-industry-first-multi-year-agreement-with-agility-robotics/",
+   "also": "https://gxo.com/news_article/gxo-and-agility-robotics-expand-partnership-to-accelerate-deployment-of-humanoids-in-u-s-operations/"
+  },
+  {
+   "id": "supplier",
+   "title": "供应商与工厂双向验证",
+   "partner": "智元机器人 × 富临精工",
+   "cat": "联合开发",
+   "a": "机器人厂商",
+   "b": "零部件工厂",
+   "edge": "共同驻场",
+   "body": "零部件企业开放产线，双方用真实作业同时验证机器人系统和零部件性能。",
+   "detail": "富临精工的工厂承担料箱拆垛、搬运上料等作业，团队共同驻场采数。富临同时利用机器人平台验证电关节，兼有零部件研发和现场应用两种角色。",
+   "source": "https://www.cnfin.com/gs-lb/detail/20251115/4335727_1.html"
+  },
+  {
+   "id": "trial",
+   "title": "终端工厂试点",
+   "partner": "BMW × Figure",
+   "cat": "工厂试点",
+   "a": "终端工厂",
+   "b": "机器人厂商",
+   "edge": "工位测试",
+   "body": "工厂选定焊前钣金件取放工位，机器人先在测试环境学习动作，再接入实际班次。",
+   "detail": "宝马披露，斯帕坦堡工厂的 Figure 02 试点累计搬运超过 9 万件零部件，约 1,250 小时。统计对象为该试点的作业量。",
+   "source": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html"
+  },
+  {
+   "id": "compatible",
+   "title": "配套产品兼容认证",
+   "partner": "优傲 × UR+ 开发伙伴",
+   "cat": "系统集成",
+   "a": "配件与软件商",
+   "b": "UR+ 平台",
+   "edge": "兼容验证",
+   "body": "夹具、视觉或软件商与本体厂商共同定义接口。产品通过验证后进入选型目录。",
+   "detail": "UR+ 合作流程涵盖开发、测试、审批和产品上架。目录帮助开发伙伴取得销售线索，实际交易由相关方约定。",
+   "source": "https://www.universal-robots.com/partner/partner-program/",
+   "also": "https://www.universal-robots.com/media/1826132/urplus-profile.pdf#page=2"
+  },
+  {
+   "id": "warehouse",
+   "title": "整仓方案集成",
+   "partner": "海柔创新 × Dematic",
+   "cat": "系统集成",
+   "a": "仓储机器人厂商",
+   "b": "整仓集成商",
+   "edge": "方案选配",
+   "body": "机器人作为整仓方案中的可选设备，由集成商整合仓储软件、输送设备与现场服务。",
+   "detail": "欧洲合作框架覆盖培训、质量标准、文档、质保、备件、责任和交付条款。集成商仍能与其他技术供应商合作。",
+   "source": "https://www.hairobotics.com/news/dematic-and-hai-robotics-now-partnering-provide-flexible-amr-robotics-solutions",
+   "also": "https://www.hairobotics.com/partners"
+  },
+  {
+   "id": "care",
+   "title": "伙伴销售与分级售后",
+   "partner": "华为 × 行业伙伴",
+   "cat": "渠道与服务",
+   "a": "技术原厂",
+   "b": "行业伙伴",
+   "edge": "原厂支持",
+   "body": "商业市场伙伴可以报备商机，原厂提供售前支持。维保伙伴还可结合原厂能力交付自有服务。",
+   "detail": "跨行业参考。华为的商业伙伴政策涉及项目保护和联合投标支持。Co-Care 则由伙伴对客服务，华为提供疑难技术支持与备件。",
+   "source": "https://e.huawei.com/cn/news/2026/industries/commercial-market/upgrades-commercial-market-partner",
+   "also": "https://e.huawei.com/cn/solutions/services/o-m-operation-support-service/support-services/co-care-service"
+  }
+ ],
+ "sourceLinks": [
+  [
+   "华为 Co-Care",
+   "伙伴维保分工",
+   "https://e.huawei.com/cn/solutions/services/o-m-operation-support-service/support-services/co-care-service"
+  ],
+  [
+   "优傲 UR+",
+   "产品兼容认证",
+   "https://www.universal-robots.com/media/1826132/urplus-profile.pdf#page=2"
+  ],
+  [
+   "海柔创新",
+   "三方协作机制",
+   "https://www.hairobotics.com/partners"
+  ],
+  [
+   "Agility Robotics",
+   "机器人部署流程",
+   "https://www.agilityrobotics.com/content/agilitys-humanoid-deployment-process"
+  ],
+  [
+   "FANUC America",
+   "项目集成案例",
+   "https://www.fanucamerica.com/articles/why-successful-automation-projects-are-really-integration-projects"
+  ]
+ ]
+}
