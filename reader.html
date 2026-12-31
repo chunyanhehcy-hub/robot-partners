@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><title>工业机器人生态合作研究</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#002e65">
+<html lang="zh-CN"><head><meta charset="utf-8"><title>生态合作研究</title>
+<meta name="description" content="从快递分拣、仓储物流到工业制造，比较机器人原厂、集成商、运营商和终端工厂的合作模式与交付分工。">
+<meta property="og:title" content="生态合作研究"><meta property="og:type" content="website">
+<meta property="og:description" content="工业机器人如何进入现场？从联合开发、系统集成、渠道与服务、工厂试点四个方向对照企业案例。">
+<meta property="og:image" content="https://chunyanhehcy-hub.github.io/robot-partners/hero.jpg"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#002e65">
 <style>
 :root{--ink:#122f50;--muted:#48617a;--brand:#125bcb;--aqua:#036b65;--paper:#f4f7fb;--line:#d9e3ee;--medium:#e5effe;--soft:#f3f7fd}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);overflow-wrap:anywhere}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,input,select{font:inherit;color:inherit}button,a,select{cursor:pointer}button,select,input{border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 14px}button:hover,select:hover{border-color:#729ae2}select{appearance:none;padding-right:36px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath d='M3 6L8 11L13 6' stroke='%23275078' stroke-width='1.7' fill='none'/%3E%3C/svg%3E") no-repeat right 11px center}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #6ca6fe;outline-offset:3px}
@@ -9,9 +13,9 @@ details{border-top:1px solid #e7edf5;margin-top:15px;padding-top:12px}summary{fo
 @media(max-width:720px){.wrap{width:93%}main{padding:16px 0}.grid{grid-template-columns:1fr;gap:12px}.hero{align-items:flex-start;padding:21px 19px 0;flex-direction:column}.art{position:relative;right:0;width:100%;height:134px;justify-content:center;margin-top:10px}.art svg{height:100%;max-width:340px}.intro{width:100%}.hero h1{font-size:clamp(1.47rem,6.5vw,1.85rem)}.intro p{font-size:.97rem}.action{padding:9px 12px}.card,.entry,.panel,.cell{padding:16px}.entry{display:block}.entry time{display:block;font-size:.9rem;margin-bottom:8px}.brand{font-size:1.04rem}.mark{width:28px;height:28px}nav{gap:4px;justify-content:space-between}nav a{font-size:clamp(.84rem,3.55vw,1rem)}.split{margin-top:19px}.controls select{max-width:100%;flex:1;min-width:122px}.controls{gap:7px}.controls button{padding:8px 9px}.pills{gap:6px}.pills button{font-size:.9rem;padding:7px 10px}.line{margin-bottom:8px}.diagram{padding-inline:7px;gap:3px;font-size:.9rem}.card .tags{align-items:flex-start}.page-title h1{font-size:1.65rem}.page-title p{font-size:.96rem}footer .split{line-height:1.6}.hero .row{gap:7px}}
 /*DESIGN*/
 </style></head>
-<body><header><div class="wrap bar"><a class="brand" href="#models"><img src="ubtech.svg" alt="UBTECH">生态合作研究</a><nav aria-label="主导航"><a href="#models">生态合作</a><a href="#talent">人才地图</a><a href="#updates">行业动态</a><a href="#library">专题资料</a></nav></div></header>
+<body><header><div class="wrap bar"><a class="brand" href="#models"><img src="ubtech.svg" alt="UBTECH">生态合作研究</a><nav aria-label="主导航"><a href="#models">合作模式</a><a href="#talent">人才地图</a><a href="#updates">行业动态</a><a href="#library">专题资料</a></nav></div></header>
 <main class="wrap" id="app"><noscript>请用浏览器打开并允许 JavaScript，或直接阅读<a href="industry.pdf">生态合作全景图</a>。</noscript></main>
-<footer><div class="wrap split"><span>工业机器人生态合作研究　·　非官方研究站</span><span class="jump"><a href="#updates">查看动态</a><a href="#library">中文手册</a><a href="#models">合作模式</a></span></div></footer>
+<footer><div class="wrap split"><span>生态合作研究　·　非官方研究资料</span><span class="jump"><a href="#updates">查看动态</a><a href="#library">中文手册</a><a href="#models">合作模式</a></span></div></footer>
 
 <script>
 'use strict';
@@ -44,10 +48,26 @@ case '集成商':return r.category==='渠道合作'||/集成商|系统集成/.te
 case '希音':return /希音|SHEIN/i.test(t);
 case '京东':return /京东|JD Logistics|JINGDONG/i.test(t);
 case '极智嘉':return /极智嘉|geekplus/i.test(t);default:return !key||t.includes(key)}};
+const researchQuestions=[
+ ['联合开发','谁开放真实工位，谁把需求转化为产品？','要判断项目能否推广，先区分合作意向、现场测试和实际采购。'],
+ ['系统集成','谁掌握客户关系，谁把不同设备接成一套系统？','对照原厂、总包和配套商的角色，核实接口联调、整线验收与售后的分工。'],
+ ['渠道与服务','客户向谁购买设备或作业服务？','对照项目报备、服务合同和故障处理责任，区分经销、维保与按作业提供服务。'],
+ ['工厂试点','一个工位的试验能否推广到下一条产线？','先确认机器人实际完成了哪道工序，再看工厂披露的运行周期、生产节拍和应用范围。']
+]
+function compareModels(){
+ return researchQuestions.map(([cat,title,note])=>{
+  const cases=lib.studies.filter(x=>x.cat===cat)
+  return '<section class="research-block"><div class="tags"><span class="pill">'+cat+'</span><small>'+cases.length+' 个案例</small></div><h2>'+title+'</h2><p>'+note+'</p><table><thead><tr><th scope="col">案例与合作方式</th><th scope="col">各方分工</th><th scope="col">公开资料的范围</th></tr></thead><tbody>'+cases.map(x=>'<tr><th scope="row"><a href="#models?case='+encodeURIComponent(x.id)+'&amp;from=compare">'+esc(x.partner)+' →</a><small>'+esc(x.title)+'</small></th><td data-label="各方分工">'+esc(x.roles)+'</td><td data-label="公开资料的范围">'+esc(x.limits)+'</td></tr>').join('')+'</tbody></table></section>'
+ }).join('')
+}
 function home(){
 const selected=lib.studies.find(x=>x.id===params.get('case'))
-if(selected){app.innerHTML='<a href="#models">← 全部合作模式</a><div class="page-title subhead"><h1>'+esc(selected.title)+'</h1><p>'+esc(selected.partner)+'</p></div>'+box;return}
-app.innerHTML='<section class="feature"><div class="story"><div class="kicker">工业机器人　 /　 生态合作研究</div><h1>从作业现场看生态合作</h1><p>了解谁提出需求，谁把机器人接入产线，谁负责交付。沿项目找到相关企业和区域团队。</p><div class="row"><a href="#talent" class="action main">人才地图　→</a><a href="#updates" class="action">行业动态 · '+news.items.length+'</a></div></div><div class="movie"><video muted loop playsinline preload="metadata" poster="hero.jpg" aria-label="快递机器人供包仿真"><source src="hero.mp4" type="video/mp4"></video><div class="vbar"><span>场景仿真　/　快递供包</span><button id="motion">播放</button></div></div></section><div class="split"><h2>合作模式 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="industry.pdf" target="_blank" rel="noopener">查看合作全景图 ↗</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box
+if(!selected&&params.get('view')==='compare'){
+ app.innerHTML='<a href="#models">← 生态合作研究</a>'+pageTitle('合作模式对照',researchQuestions.length+' 类合作模式 · '+lib.studies.length+' 个案例。选择企业名称，查看项目进展、交付过程和原始资料。')+compareModels()
+ return
+}
+if(selected){app.innerHTML=(params.get('from')==='compare'?'<a href="#models?view=compare">← 合作模式对照</a>':'<a href="#models">← 全部合作案例</a>')+'<div class="page-title subhead"><h1>'+esc(selected.title)+'</h1><p>'+esc(selected.partner)+'</p></div>'+box;return}
+app.innerHTML='<section class="feature"><div class="story"><div class="kicker">工业机器人　 /　 快递物流与工业制造</div><h1>生态合作研究</h1><p>从快递供包到工厂装配，机器人如何进入现场？对照原厂、集成商和运营方的合作案例，看谁引入客户、谁负责交付、谁承担后续服务。</p><div class="row"><a href="#models?view=compare" class="action main">对比合作模式 →</a><a href="industry.pdf" target="_blank" rel="noopener" class="action">合作全景图 ↗</a></div></div><div class="movie"><video muted loop playsinline preload="metadata" poster="hero.jpg" aria-label="快递机器人供包仿真"><source src="hero.mp4" type="video/mp4"></video><div class="vbar"><span>场景仿真　/　快递供包</span><button id="motion">播放</button></div></div></section><div class="split"><h2>合作案例 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="#library">研究资料与中文手册 →</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box
 const v=app.querySelector('video'), btn=app.querySelector('#motion')
 if(v&&btn){const toggle=()=>{btn.textContent=v.paused?'播放':'暂停'};v.muted=true;v.addEventListener('pause',toggle);v.addEventListener('playing',toggle);btn.onclick=()=>v.paused?v.play().catch(toggle):v.pause()
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData)v.play().catch(toggle)}
