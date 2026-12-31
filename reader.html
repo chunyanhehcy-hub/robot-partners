@@ -75,7 +75,9 @@ const v=app.querySelector('video'), btn=app.querySelector('#motion')
 if(v&&btn){const toggle=()=>{btn.textContent=v.paused?'播放':'暂停'};v.muted=true;v.addEventListener('pause',toggle);v.addEventListener('playing',toggle);btn.onclick=()=>v.paused?v.play().catch(toggle):v.pause()
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData)v.play().catch(toggle)}
 }
-const modelDetails=x=>'<dl>'+[['项目进展',x.detail],['客户与合作方',x.roles],['交付与实施',x.delivery],['披露范围',x.limits],['对应团队与追问',x.job]].map(([a,b])=>'<dt>'+a+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl><div class="refs">'+external(x.source,x.label+' ↗')+external(x.also,x.label2+' ↗')+external(x.third,x.label3+' ↗')+'</div><div class="byline"><a href="#talent?'+(D.firms.some(r=>r.org===x.talent)?'org':'q')+'='+encodeURIComponent(x.talent)+'">查对应人才方向 →</a><a href="#models?case='+x.id+'">独立案例页</a>'+caseMeetings(x)+researchLink(x.talent)+'</div>'
+const modelSource=(u,l,d)=>u?external(u,(l||'查看原文')+' · '+(d||'日期待核实')+' ↗'):''
+const modelTalent=x=>D.firms.some(r=>r.org===x.talent)?'<a href="#talent?org='+encodeURIComponent(x.talent)+'">查对应企业人才 →</a>':D.firms.some(r=>Object.hasOwn(r.segments,x.talent))?'<a href="#talent?'+(named&&mapMode==='people'?'segment':'segments')+'='+encodeURIComponent(x.talent)+'">同类行业人才（非项目归属） →</a>':'<a href="#talent">项目人员待核实 · 查人才地图 →</a>'
+const modelDetails=x=>'<dl>'+[['公开进展',[x.stage,x.detail].filter(Boolean).join('　')],['客户与合作方',x.roles],['出资与结算',x.payer||'待核实'],['交付与实施',x.delivery],['验收',x.acceptance||'待核实'],['运维服务',x.service||'待核实'],['未披露或待核实',x.limits],['对应团队与追问',x.job]].map(([a,b])=>'<dt>'+a+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl><div class="refs">'+modelSource(x.source,x.label,x.sourceDate)+modelSource(x.also,x.label2,x.alsoDate)+modelSource(x.third,x.label3,x.thirdDate)+modelSource(x.extraUrl,x.extraLabel,x.extraDate)+(x.history||[]).map(a=>external(a.url,a.label)).join('')+'</div>'+(x.linkNote?'<aside class="news-note">'+esc(x.linkNote)+'</aside>':'')+'<div class="byline">'+modelTalent(x)+'<a href="#models?case='+x.id+'">独立案例页</a>'+caseMeetings(x)+researchLink(x.talent)+'</div>'
 function models(){
 const single=lib.studies.find(x=>x.id===params.get('case'))
 return '<div class="'+(single?'single':'grid')+'">'+lib.studies.filter(x=>single?single===x:has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div>'+(single?'':'<h3><a href="#models?case='+x.id+'">'+esc(x.title)+'</a></h3>')+'<div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p>'+(single?modelDetails(x):'<details><summary>查看分工、交付与原文</summary>'+modelDetails(x)+'</details>')+'</article>').join('')+'</div>'
@@ -120,7 +122,7 @@ function bulletin(){
  '<div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search('搜企业、项目、城市或工位')+'</label>'+region+select('stage','全部阶段',['招标','中标','签约','订单','试点','交付','验收','投产','扩建','发布'])+
  '<button id="tmToggle" aria-controls="extraFilters" aria-expanded="'+open+'">'+filterIcon+'更多筛选'+(tags.length?' ('+tags.length+')':'')+'</button></div>'+
  '<div class="tm-extra" id="extraFilters"'+(open?'':' hidden')+'><label>业务主题'+select('topic','全部主题',legacy?[topic,...subtopics]:subtopics)+'</label><label>发布年份'+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+'</label><label>原始分类'+select('cat','全部分类',['快递物流','工业制造','渠道合作'])+'</label>'+(route==='overseas'?'<label>海外地区'+select('market','全部海外地区',Object.keys(groupByMarket))+'</label>':'')+'</div>'+
- '<div class="tm-active" id="tmActive"'+(params.toString()||scope?'':' hidden')+'>'+tags.map(([k])=>'<button class="tm-token" data-key="'+k+'" data-v="">'+esc(params.get(k))+' ×</button>').join('')+'<button data-clear class="tm-reset">清空筛选</button></div></div>'+box+'</div>'+
+ '<div class="tm-active" id="tmActive"'+(params.toString()||scope?'':' hidden')+'>'+tags.map(([k])=>'<button class="tm-token" data-key="'+k+'" data-v="">'+esc(params.get(k))+' ×</button>').join('')+'<button data-clear class="tm-reset">清空筛选</button></div></div></div>'+box+
  '<div class="tm-foot">按原文发布日期排序。每小时检索，公开站每 20 分钟检查同步。项目进展以来源披露为准。</div></section>'
 }
 function stats(rows,label){return '<div class="stats"><h2>'+label+' <span class="count">'+rows.length+'</span></h2><span class="meta">'+(rows.length>limit?'已显示 '+limit+' 条':'')+'</span></div>'}
@@ -129,11 +131,26 @@ function talentOf(r){
 const t=[r.title,r.parties,r.summary].join(' '),a=D.firms.find(x=>x.org.length>=2&&t.includes(x.org))
 const s=a?'org='+encodeURIComponent(a.org):/京东|JINGDONG|JD Logistics/i.test(t)?'org=京东物流':/SHEIN/.test(t)?'org=希音':flag('化工',r)?'q=化工':flag('新能源汽车',r)?'q=汽车工厂':flag('海外项目',r)?'q=海外':r.category==='快递物流'?'q=快递分拣':''
 return '<a href="#talent'+(s?'?'+s:'')+'">'+(a?esc(a.org)+' · ':'')+'人才地图 →</a>'}
+const newsVerification=r=>{
+ const v=D.sourceNotes?.[r.url]
+ if(!v)return ''
+ return '<aside class="news-note">'+esc(v[0])+(v[1]?'　'+external(v[1],v[2]+' ↗'):'')+'</aside>'
+}
 function articles(){
 const active=$('#tmActive');if(active)active.hidden=!params.toString()&&route!=='overseas'
 let rows=news.items.filter(x=>has('sector',sectorOf(x))&&(params.get('scope')!=='cn'||!flag('海外项目',x))&&(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&(matches([x.title,x.summary,x.parties,x.source,x.date,x.category,sectorOf(x)].join(' '))||(['三通一达','希音','快递供包','集成商','新能源汽车','极智嘉','京东'].includes(params.get('q'))&&flag(params.get('q'),x))));
-const expanded=new Set(Array.from(document.querySelectorAll('.news-fold[open]'),d=>d.dataset.url))
-return newsInsight()+'<div class="news-stats stats"><h2>项目进展 <span class="count">'+rows.length+'</span></h2><small>按发布日期排序</small></div>'+(rows.length?'<div class="news-list">'+rows.slice(0,limit).map(r=>'<article><details class="tm-fold news-fold" data-url="'+esc(r.url)+'"'+(expanded.has(r.url)?' open':'')+'><summary><time>'+esc(r.date)+'</time><span class="stage" data-stage="'+esc(r.stage)+'">'+esc(r.stage)+'</span><strong>'+esc(r.title)+'</strong><small>'+esc(sectorOf(r))+'</small>'+caret+'</summary><div class="tm-body"><small>'+esc(r.parties)+'</small><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文 ↗')+talentOf(r)+'</div></div></details></article>').join('')+'</div>'+more(rows):empty)}
+const heading='<div class="news-stats stats"><h2>项目快讯 <span class="count">'+rows.length+'</span></h2><small>按原文发布日期排序</small></div>'
+if(!rows.length)return heading+empty
+const cards=rows.slice(0,limit).map(r=>{
+ const area=flag('海外项目',r)?'海外项目':'国内项目'
+ return '<article class="news-fold dispatch"><div class="dispatch-meta"><time datetime="'+esc(r.date)+'">'+esc(r.date)+'</time>'+
+ '<span class="dispatch-sector">'+esc(sectorOf(r))+'</span><span class="stage" data-stage="'+esc(r.stage)+'">'+esc(r.stage)+'</span><span class="dispatch-area">'+area+'</span>'+
+ '<span class="dispatch-firms">'+esc(r.parties)+'</span></div>'+
+ '<h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p>'+newsVerification(r)+
+ '<div class="byline"><span>'+external(r.url,r.source+' · 阅读原文 ↗')+'</span>'+talentOf(r)+'</div></article>'
+}).join('')
+return newsInsight()+heading+'<div class="news-list">'+cards+'</div>'+more(rows)
+}
 const teams=[
 ['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','苏州启用'],
 ['极智嘉','全国','仓储渠道','神州数码合作','区域渠道经理、渠道售前、生态合作经理','从制造、零售仓项目核实谁引入客户、谁负责集成、谁完成验收。','神州数码'],
@@ -198,7 +215,7 @@ function render(){
  show()
 }
 function visit(){
- const [key,arg]=location.hash.slice(1).split('?');route=['talent','events','updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');if(route==='updates'&&params.get('topic')==='海外项目'){route='overseas';params.delete('topic')}limit=18;render();window.scrollTo(0,0);
+ const [key,arg]=location.hash.slice(1).split('?');route=['talent','events','updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');if(route==='updates'&&params.get('topic')==='海外项目'){route='overseas';params.delete('topic')}if(route==='talent'&&named){if(dimensionPairs.some(([p])=>params.has(p)))mapMode='firms';else mapMode='people'}limit=18;render();window.scrollTo(0,0);
 }
 function change(key,v,draw=false){
  if(route==='library'&&key==='catalog')params.delete('group')

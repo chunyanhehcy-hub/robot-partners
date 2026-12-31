@@ -48,6 +48,8 @@ const directionNames={A:'快递经营',B:'物流设备与集成',C:'制造应用
 const filterIcon='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.3"/><circle cx="15" cy="17" r="2.3"/></svg>'
 const searchIcon='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>'
 const caret='<svg class="tm-caret" width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6.5 4 5 5-5 5"/></svg>'
+const hasProfile=r=>r.channel==='公开职业主页'||[r.profile,r.contact?.li].some(x=>/linkedin\.com/i.test(x||''))
+const originalBatches=new Set(['原始 54 人','顺丰专题 14 人','早期补充 10 人','上批区域 47 人'])
 function talent(){
  const firms=fullRoster(),orgCount=firms.length,peopleCount=firms.reduce((n,x)=>n+x.amount,0)
  const isP=mapMode==='people', list=isP?named:firms
@@ -55,23 +57,23 @@ function talent(){
  const keys=dimensionPairs.map(x=>x[+isP])
  const orgs=firms.map(r=>r.org).sort((a,b)=>a.localeCompare(b,'zh-CN'))
  const options=i=>unique(list.flatMap(r=>isP?[r[keys[i]]]:Object.keys(r[keys[i]]))).sort((a,b)=>a.localeCompare(b,'zh-CN'))
- const extra=[['org','企业',orgs],[keys[1],'市场',options(1)],[keys[4],'岗位层级',options(4)],[keys[5],'团队职能',options(5)],[keys[6],'来源批次',['原有名单',...options(6)]]]
+ const extra=[['org','企业',orgs],[keys[1],'市场',options(1)],[keys[4],'岗位层级',options(4)],[keys[5],'团队职能',options(5)],[keys[6],'来源批次',['原有名单','新增名单',...options(6)]]]
  if(isP)extra.push(['intent','沟通顺序',unique(named.map(x=>x.intent))],['channel','联络入口',unique(named.map(x=>x.channel))],['proof','核验情况',unique(named.map(x=>x.verify?.strength||'待核实'))])
  else extra.push(['min','线索覆盖',['已达 3 人','不足 3 人']])
  const active=extra.filter(([k])=>params.get(k))
  const tabs=[['','全部方向'],...Object.entries(directionNames)].map(([k,n])=>'<button type="button" data-key="'+keys[0]+'" data-v="'+k+'" aria-pressed="'+((params.get(keys[0])||'')===k)+'">'+n+'</button>').join('')
- const modeButton=isP?'<button id="firms">企业与组织</button>':'<button id="names">'+(named?'返回人才总表':'本地打开实名版')+'</button>'
+ const modeButton=isP?'<button id="firms">企业与组织</button>':'<button id="names">'+(named?'人才联络表':'打开本地联络表')+'</button>'
  const file=!named?'<input hidden id="tmfile" type="file" accept=".html"><div id="tmnotice" role="status"></div>':''
- const area=offline?'<a href="'+publicHome+'#talent" target="_blank" rel="noopener">公开研究站 ↗</a>':'<a href="#regions">区域项目索引 →</a>'
- const help=!named?'<details id="localHelp"><summary>如何查看实名和联络方式</summary><p>点击「本地打开实名版」并选择配套的内部版 HTML。文件仅在当前页面内存中读取，刷新后清除。</p></details>':''
+ const area='<a href="#regions">区域项目索引 →</a><a href="business.html">企业商务联络 →</a>'
+ const help=!named?'<details id="localHelp"><summary>如何查看实名和联络方式</summary><p>点击「打开本地联络表」并选择配套的内部版 HTML。文件仅在当前页面内存中读取，刷新后清除。</p></details>':''
  const selected=active.map(([k,label])=>'<button class="tm-token" data-key="'+k+'" data-v="" aria-label="移除'+label+'筛选">'+esc(params.get(k))+' <span>×</span></button>').join('')
- app.innerHTML='<section class="tm-view"><div class="tm-heading"><div><h1>'+(isP?'人才总表':'人才地图')+'</h1><p class="meta">'+orgCount+' 家企业及业务主体　·　'+peopleCount+' 条人才线索</p></div><div class="tm-actions">'+modeButton+(offline?'<a href="https://industrial-partners.experttoad257.chatgpt.site/#talent" target="_blank" rel="noopener">原站资料</a>':named?'<button id="clearPrivate">关闭实名版</button>':'')+'</div></div>'+file+
+ app.innerHTML='<section class="tm-view"><div class="tm-heading"><div><h1>'+(isP?'人才联络表':'人才地图')+'</h1><p class="meta">'+orgCount+' 家企业及业务主体　·　'+peopleCount+' 条人才线索</p></div><div class="tm-actions">'+modeButton+(offline?'<span class="local-only">仅本地</span>':named?'<button id="clearPrivate">关闭实名版</button>':'')+'</div></div>'+file+
  '<div class="tm-sheet"><div class="tm-tabs"><div role="group" aria-label="合作方向">'+tabs+'</div>'+area+'</div>'+
- '<div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search(isP?'搜姓名、企业、电话或项目':'搜企业、区域或职能')+'</label>'+select(keys[3],'全部行业',options(3))+select(keys[2],'全部区域',options(2))+
+ '<div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search(isP?'搜姓名、项目、城市、企业、电话或邮箱':'搜企业、区域或职能')+'</label>'+select(keys[3],'全部行业',options(3))+select(keys[2],'全部区域',options(2))+
  '<button id="tmToggle" aria-controls="extraFilters" aria-expanded="'+open+'">'+filterIcon+'更多筛选'+(active.length?' ('+active.length+')':'')+'</button></div>'+
  '<div class="tm-extra" id="extraFilters"'+(open?'':' hidden')+'>'+extra.map(([k,l,a])=>'<label>'+l+select(k,'全部'+l,a)+'</label>').join('')+'</div>'+
- '<div class="tm-active" id="tmActive"'+(params.toString()?'':' hidden')+'>'+selected+'<button class="tm-reset" data-clear>清空筛选</button></div></div>'+(isP?'<div class="tm-coverage"><button data-key="dial" data-v="'+(params.get('dial')?'':'yes')+'" aria-pressed="'+!!params.get('dial')+'">有电话 · '+named.filter(x=>x.contact?.phone).length+'</button><button data-key="proof" data-v="'+(params.get('proof')==='双源核对'?'':'双源核对')+'" aria-pressed="'+(params.get('proof')==='双源核对')+'">双源核对 · '+named.filter(x=>x.verify?.strength==='双源核对').length+'</button><span>展开任意一行查看交付分工与来源</span></div>':'')+box+'</div>'+
- '<div class="tm-foot">'+(isP?'职务和项目以资料时间为准。展开人员可查看来源及联络入口。':'企业按集团和曾用名归并，线索总数含历史及待核实记录。展开可看职能分布与合作路径。')+help+area+'</div></section>'
+ '<div class="tm-active" id="tmActive"'+(params.toString()?'':' hidden')+'>'+selected+'<button class="tm-reset" data-clear>清空筛选</button></div></div>'+(isP?'<div class="tm-coverage"><button data-key="dial" data-v="'+(params.get('dial')?'':'yes')+'" aria-pressed="'+!!params.get('dial')+'">有电话 · '+named.filter(x=>x.contact?.phone).length+'</button><button data-key="profile" data-v="'+(params.get('profile')?'':'yes')+'" aria-pressed="'+!!params.get('profile')+'">职业主页 · '+named.filter(hasProfile).length+'</button><button data-key="proof" data-v="'+(params.get('proof')==='双源核对'?'':'双源核对')+'" aria-pressed="'+(params.get('proof')==='双源核对')+'">双源核对 · '+named.filter(x=>x.verify?.strength==='双源核对').length+'</button><span>展开可见出处、核验依据和追问。</span></div>':'')+box+'</div>'+
+ '<div class="tm-foot">'+(isP?'号码未拨测。职业主页及来源供核对身份，未核实的微信不展示。':'企业按集团和曾用名归并，线索总数含历史及待核实记录。展开可看职能分布与合作路径。')+help+area+'</div></section>'
 }
 function tmStats(list,label){
  const unit=mapMode==='people'?'条':'家'
@@ -94,7 +96,7 @@ function memberList(org){
  return '<details class="orgTree"><summary>查看组织与人员分工 · '+aa.length+' 人</summary><small>按公开职能分组，跨时间记录不表示同时任职或直接汇报。</small>'+tags.map(k=>'<div class="branch"><b>'+esc(k)+'</b>'+aa.filter(x=>x.family===k).map(x=>'<p>'+esc(x.name)+'　'+esc(x.role)+(x.date?' · '+esc(x.date):'')+'</p>').join('')+'</div>').join('')+'</details>'
 }
 function firmPanels(){
- let f=fullRoster().filter(x=>has('org',x.org)&&matches([x.org,...['areas','segments','families','markets','tiers'].flatMap(k=>Object.keys(x[k])),...chainOf(x.org,Object.keys(x.lanes)[0],Object.keys(x.segments)[0])].join(' '))&&(!params.get('min')||(params.get('min')==='已达 3 人')===(x.amount>=3))&&['lanes','markets','areas','segments','tiers','families','batches'].every(k=>!params.get(k)||(k==='batches'&&params.get(k)==='原有名单'?Object.keys(x.batches).some(s=>!s.startsWith('本轮')):x[k][params.get(k)])))
+ let f=fullRoster().filter(x=>has('org',x.org)&&matches([x.org,...['areas','segments','families','markets','tiers'].flatMap(k=>Object.keys(x[k])),...chainOf(x.org,Object.keys(x.lanes)[0],Object.keys(x.segments)[0])].join(' '))&&(!params.get('min')||(params.get('min')==='已达 3 人')===(x.amount>=3))&&['lanes','markets','areas','segments','tiers','families','batches'].every(k=>!params.get(k)||(k==='batches'&&['原有名单','新增名单'].includes(params.get(k))?Object.keys(x.batches).some(s=>originalBatches.has(s)===(params.get(k)==='原有名单')):x[k][params.get(k)])))
  f.sort((a,b)=>b.amount-a.amount)
  const expanded=new Set(Array.from(document.querySelectorAll('.tm-firm[open]'),d=>d.dataset.org))
  const table=tmGrid('tm-companies',['企业','行业','主要职能','区域','线索总数 ↓',''],f.map(x=>{
@@ -104,13 +106,13 @@ function firmPanels(){
   const area=esc(areas.slice(0,2).join('、')||'待核实')+(areas.length>2?'<small>等 '+areas.length+' 区</small>':'')
   const links=(named?'<button data-showorg="'+esc(x.org)+'">查看该企业人选</button>':'')+cases
   return '<article><details class="tm-fold tm-firm" data-org="'+esc(x.org)+'"'+(expanded.has(x.org)||params.get('org')===x.org?' open':'')+'><summary class="tm-rail"><strong>'+esc(x.org)+'</strong><span>'+tmNames(x.segments)+'</span><span>'+tmNames(x.families,1)+'</span><span>'+area+'</span><b>'+x.amount+'</b>'+caret+'</summary>'+
-  '<div class="tm-body"><div class="tm-columns"><section><h3>建议走访顺序</h3>'+road(c)+'<p>'+esc(c[3])+'</p></section><section><h3>企业全部线索</h3><dl>'+tmMetric('团队职能',x.families)+tmMetric('岗位层级',x.tiers)+tmMetric('区域分布',x.areas)+tmMetric('合作方向',Object.fromEntries(Object.entries(x.lanes).map(([k,v])=>[lanes[k],v])))+tmMetric('来源批次',x.batches)+'</dl></section></div>'+memberList(x.org)+(links?'<div class="row">'+links+'</div>':'')+'</div></details></article>'
+  '<div class="tm-body"><div class="tm-columns"><section><h3>建议走访顺序</h3>'+road(c)+'<p>'+esc(c[3])+'</p></section><section><h3>企业全部线索</h3><dl>'+tmMetric('团队职能',x.families)+tmMetric('岗位层级',x.tiers)+tmMetric('区域分布',x.areas)+tmMetric('合作方向',Object.fromEntries(Object.entries(x.lanes).map(([k,v])=>[lanes[k],v])))+tmMetric('来源批次',x.batches)+'</dl></section></div>'+(["顺丰", "申通", "圆通", "中通", "京东物流", "极兔", "中国邮政", "韵达", "极智嘉", "海柔创新", "海康机器人", "中科微至", "FANUC", "ABB", "基恩士", "未来机器人", "SSI SCHÄFER", "埃斯顿", "欧姆龙", "劢微机器人", "宁德时代", "优傲", "KUKA", "Dematic", "智元机器人", "迦智科技"].includes(x.org)?'<a class="deep" href="business.html#'+encodeURIComponent(x.org)+'">该企业的公开商务入口 →</a>':'<small>企业商务入口待核实</small>')+memberList(x.org)+(links?'<div class="row">'+links+'</div>':'')+'</div></details></article>'
  }).join(''))
  return tmStats(f,'企业与组织')+(f.length?table:empty)
 }
 function companyCases(org){
  let studies=lib.studies.filter(x=>x.talent===org||x.partner.includes(org))
- return studies.map(study=>'<a href="'+(offline?publicHome:'')+'#models?case='+encodeURIComponent(study.id)+'">'+esc(studies.length>1?study.partner:'合作案例')+'</a>').join('')
+ return studies.map(study=>'<a href="'+(offline&&!D.research?publicHome:'')+'#models?case='+encodeURIComponent(study.id)+'">'+esc(studies.length>1?study.partner:'合作案例')+'</a>').join('')
 }
 function fullRoster(){
  if(!named)return D.firms
@@ -133,19 +135,34 @@ function recordLinks(r){
  link(r.profile,r.profile?.includes('linkedin.com')?'职业主页 · 待核':'业务资料')
  link(c.li,'职业主页 · 待核')
  for(const l of r.refs||[])link(l.url,l.title)
- link(r.source,'原始报道');link(r.source2,'补充资料')
+ link(r.source,'原始报道');link(r.source2,'补充资料');link(r.source3,'第三出处')
+ for(const [i,u] of (r.originLinks||[]).entries()){
+  if(/^http:\/\//.test(u))refs.set(u,'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">历史链接（HTTP，待核实）↗</a>')
+  else link(u,'原表来源 '+(i+1))
+ }
  for(const [i,u] of (r.extraSources||[]).entries())link(u,'关联资料 '+(i+1))
- return [...refs.values()].join('')
+ return [...refs.values()].join('')||'<small>原文待补，暂不能独立确认。</small>'
 }
 function phoneCell(r){
- const c=r.contact||{}
- if(!c.phone)return r.channel==='公开职业主页'?'<small>有职业主页</small>':'<span class="tm-dash">—</span>'
- return '<span class="tm-number">'+String(c.phone).split('、').map(esc).join('<br>')+'</span><small>'+esc(r.channel==='项目限定'?'仅限原项目':r.phoneNote?.startsWith('原资料')?'原号码待复核':'署名业务电话')+'</small>'
+ const c=r.contact||{}, fields=[]
+ if(c.phone){
+  const nums=String(c.phone).split('、').map(value=>{
+   const phone=value.trim(), ext=phone.match(/^(0[0-9]{2,3}-[0-9]{7,8})-([0-9]{1,6})$/)
+   const dial=(ext?ext[1]:phone).replace(/[^0-9+]/g,'')+(ext?';ext='+ext[2]:'')
+   return r.channel==='项目限定'?esc(phone):'<a href="tel:'+dial+'" aria-label="拨打 '+esc(phone)+'">'+esc(phone)+'</a>'
+  })
+  fields.push('<span class="tm-number">'+nums.join('<br>')+'</span><small>'+esc(r.channel==='项目限定'?'仅限原项目':r.phoneNote?.startsWith('原资料')?'原号码待复核':'署名业务电话')+'</small>')
+ }
+ if(c.email)fields.push('<a class="personmail" href="mailto:'+esc(encodeURI(c.email))+'">'+esc(c.email)+'</a>')
+ if(c.wx)fields.push('<small>工作微信　'+esc(c.wx)+'</small>')
+ const profile=c.li||r.profile||(r.channel==='公开职业主页'?[r.source,r.source2,r.source3].find(x=>/linkedin\.com\/in\//.test(x||'')):null)
+ if(profile&&/^https:/.test(profile))fields.push(external(profile,profile.includes('linkedin.com')?'领英主页 ↗':'业务资料 ↗'))
+ return fields.length?fields.join(''):'<span class="tm-dash">待核实</span>'
 }
 function recordDetail(r){
  const c=r.contact||{}, v=r.verify||{}
  const pieces=[
-  ['个人与职务',v.identity||r.co+' · '+r.role],
+  ['披露日期',r.date||r.auditDate||'待核实'],['个人与职务',v.identity||r.co+' · '+r.role],
   ['项目情况',r.project],['交付分工',v.delivery||r.directory?.person||r.participation||'个人交付范围待核实'],
   ['核验说明',v.check||'按原文确认任职时间及项目职责。'],
   ['合作单位',r.partners||r.cooperation],['工厂或现场',r.site],['企业项目',r.orgCase],
@@ -157,15 +174,16 @@ function recordDetail(r){
 }
 function personPanels(){
  const checkKey=r=>r.verify?.strength||'待核实'
- const rows=named.filter(r=>['org','market','tier','family','segment','area','intent','lane','channel'].every(k=>has(k,r[k]))&&has('proof',checkKey(r))&&(!params.get('dial')||r.contact?.phone)&&(!params.get('batch')||(params.get('batch')==='原有名单'?!r.new:params.get('batch')===r.batch))&&matches([r.name,r.co,r.org,r.otherOrg,r.focus,r.place,r.role,r.project,r.topic,r.date,r.segment,r.market,r.area,r.family,r.verify?.delivery,r.orgCase,r.contact?.phone,(r.cases||[]).map(c=>c[1]).join(' ')].join(' ')))
- const order=r=>r.channel==='署名业务电话'?(r.org==='中科微至'||r.org==='三一机器人'||r.org==='安徽实贝自动化科技有限公司'?0:r.area==='海外'?2:1):r.channel==='项目限定'?3:4
+ const rows=named.filter(r=>['org','market','tier','family','segment','area','intent','lane','channel'].every(k=>has(k,r[k]))&&has('proof',checkKey(r))&&(!params.get('profile')||hasProfile(r))&&(!params.get('dial')||r.contact?.phone)&&(!params.get('batch')||(params.get('batch')==='原有名单'?!r.new:params.get('batch')==='新增名单'?!!r.new:params.get('batch')===r.batch))&&matches([r.name,r.co,r.org,r.otherOrg,r.focus,r.place,r.zone,r.site,r.partners,r.cooperation,r.participation,r.role,r.project,r.topic,r.date,r.segment,r.market,r.area,r.family,r.verify?.delivery,r.orgCase,r.contact?.phone,r.contact?.email,r.contact?.wx,r.profile,(r.cases||[]).map(c=>[c[0],c[1],c[3],c[5],c[6]].join(' ')).join(' ')].join(' ')))
+ const order=r=>r.channel==='署名业务电话'?(r.org==='中科微至'||r.org==='三一机器人'||r.org==='安徽实贝自动化科技有限公司'?0:r.area==='海外'?2:1):r.channel==='项目限定'?3:r.contact?.email?4:(r.profile||r.contact?.li)?5:6
  rows.sort((a,b)=>order(a)-order(b))
  const expanded=new Set(Array.from(document.querySelectorAll('.tm-person[open]'),d=>d.dataset.person))
- const heading=['姓名','企业与岗位','业务电话','项目与交付','核验情况','']
+ const heading=['姓名 / 区域','企业与岗位','联系方式','项目与交付','交叉核验','']
  const table=tmGrid('tm-people',heading,rows.map(r=>{
   const v=r.verify||{},label=checkKey(r),position=r.place||r.area
-  const scope=v.delivery||r.project||r.directory?.person
-  return '<article class="person"><details class="tm-fold tm-person" data-person="'+esc(r.name)+'"'+(expanded.has(r.name)?' open':'')+'><summary class="tm-rail"><span><strong>'+esc(r.name)+'</strong><small>'+esc(r.area)+'</small></span><span class="tm-position">'+esc(r.co)+'<small>'+esc(r.role)+'</small></span><span class="tm-phone">'+phoneCell(r)+'</span><span class="tm-work">'+(v.stage?'<b>'+esc(v.stage)+'</b>':'')+esc(scope)+'</span><span class="tm-proof" data-mark="'+esc(label)+'">'+esc(label)+'</span>'+caret+'</summary>'+recordDetail(r)+'</details></article>'
+  const scope=r.project||r.orgCase||v.delivery||r.directory?.person||'待核实'
+  const delivery=v.delivery&&v.delivery!==scope?v.delivery:r.participation&&r.participation!==scope&&v.stage!==r.participation?r.participation:v.delivery===scope?'':'个人交付范围待核实'
+  return '<article class="person"><details class="tm-fold tm-person" data-person="'+esc([r.name,r.co,r.role,r.project].join('|'))+'"'+(expanded.has([r.name,r.co,r.role,r.project].join('|'))?' open':'')+'><summary class="tm-rail"><span><strong>'+esc(r.name)+'</strong><small>'+esc(r.area)+'</small></span><span class="tm-position">'+esc(r.co)+'<small>'+esc(r.role)+'</small></span><span class="tm-phone">'+phoneCell(r)+'</span><span class="tm-work">'+(v.stage?'<b>'+esc(v.stage)+'</b>':'')+esc(scope)+(delivery?'<small class="tm-handover">交付分工　'+esc(delivery)+'</small>':'')+'</span><span class="tm-proof" data-mark="'+esc(label)+'">'+esc(label)+'<small>查看依据</small></span>'+caret+'</summary>'+recordDetail(r)+'</details></article>'
  }).join(''))
  return tmStats(rows,'人才总表')+(rows.length?table:empty)
 }

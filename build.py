@@ -111,12 +111,12 @@ for r in sources:
     u=urllib.parse.urlsplit(r['url'])
     assert u.scheme=='https' and u.hostname and not u.username and not u.password
 assert not re.search(r'(?<!\d)1[3-9]\d{9}(?!\d)|[\w.+-]+@[\w.-]+\.|/Users/|mailto:|tel:|微信号',pack([events,event_studies,research,methods]))
-page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':firms,'sectors':sectors,'events':events,'eventStudies':event_studies,'methods':methods,'research':research})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8')).replace('/*EVENTS*/',Path('events.js').read_text('utf-8'))
+page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'sourceNotes':read('data/source-notes.json'),'news':news,'lib':lib,'firms':firms,'sectors':sectors,'events':events,'eventStudies':event_studies,'methods':methods,'research':research})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8')).replace('/*EVENTS*/',Path('events.js').read_text('utf-8'))
 page=page.replace('/*RESEARCH*/',Path('research.js').read_text('utf-8')).replace('/*CALC*/',Path('calculator.js').read_text('utf-8'))
 out=ROOT/'dist'
 out.mkdir(exist_ok=True)
 (out/'index.html').write_text(page,'utf-8')
 (out/'news.json').write_text(pack(news),'utf-8')
-for name in ['industry.pdf','reader.pdf','guide.pdf','favicon.svg','ubtech.svg','hero.mp4','hero.jpg']:
+for name in ['business.html','industry.pdf','reader.pdf','guide.pdf','favicon.svg','ubtech.svg','hero.mp4','hero.jpg']:
     shutil.copyfile('assets/'+name,out/name)
 emit('yes')
