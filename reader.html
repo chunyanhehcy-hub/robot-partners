@@ -31,33 +31,34 @@ const empty='<div class="empty">没有符合条件的记录。<button class="cle
 const box='<div id="results"></div>';
 const clearBtn='<button data-clear>重置</button>';
 const bar=()=>'<div class="byline"><span id="status" role="status">上次检索　'+stamp()+'（北京时间）</span><button class="clear" id="refresh">刷新动态</button></div>';
-const filters=['快递供包','三通一达','极兔','顺丰','京东','希音','海外项目','化工','新能源汽车','集成商'];
-const overseas=/海外仓|澳大利亚|德国|美国|韩国|英国|越南|马来西亚|印尼|新加坡|泰国|荷兰|日本|智利|波兰|巴西|欧洲|沙特|意大利|加拿大|北美|拉美|西班牙|南非|墨西哥|芬兰|丹麦|阿联酋|迪拜|东南亚|法国|新西兰|匈牙利|捷克|比利时|土耳其|瑞典|斯洛伐克|奥地利|葡萄牙|波兹南|莱比锡|利雅得|雅加达|阿根廷|百世国际|马尼拉/;
+const filters=['快递供包','三通一达','极兔','顺丰','京东','希音','极智嘉','海外项目','化工','新能源汽车','集成商'];
+const overseas=/海外仓|NAPA Auto Parts|Invar Systems|DHL 供应链|澳大利亚|德国|美国|韩国|英国|越南|马来西亚|印尼|新加坡|泰国|荷兰|日本|智利|波兰|巴西|欧洲|沙特|意大利|加拿大|北美|拉美|西班牙|南非|墨西哥|芬兰|丹麦|阿联酋|迪拜|东南亚|法国|新西兰|匈牙利|捷克|比利时|土耳其|瑞典|斯洛伐克|奥地利|葡萄牙|波兹南|莱比锡|利雅得|雅加达|阿根廷|百世国际|马尼拉/;
 const flag=(key,r)=>{const t=r.title+' '+r.parties+' '+r.summary;switch(key){
 case '快递供包':return /供包|供件|上包|拨件|扒件|包裹抓取/.test(t);
-case '三通一达':return /申通|中通快递|中通速递|中通启用|中通升级|中通转运|中通.{0,4}分拨|圆通|韵达/.test(t);
+case '三通一达':return /申通|中通|圆通|韵达/.test(t);
 case '海外项目':return overseas.test(t);
-case '化工':return /化工|石化|石油|化肥|化学品|树脂|涂料厂|橡胶厂|化学工|精细化学|聚乙烯|巴斯夫|万华化学/.test(t);
-case '新能源汽车':return /新能源汽车|新能源整车|电动汽车|比亚迪|理想汽车|极氪|小鹏|蔚来|赛力斯|特斯拉|广汽埃安|零跑|享界|小米汽车|长安深蓝|新能源车|动力电池|宁德时代/.test(t);
+case '化工':return /化工|石化|石油|化肥|新洋丰|复合肥|聚烯烃|化学品|树脂|涂料厂|橡胶厂|化学工|精细化学|聚乙烯|巴斯夫|万华化学/.test(t);
+case '新能源汽车':return /新能源.*(?:车|MPV)|上汽通用上海金桥|新能源整车|电动汽车|比亚迪|理想汽车|极氪|小鹏|蔚来|赛力斯|特斯拉|广汽埃安|零跑|享界|小米汽车|长安深蓝|新能源车|动力电池|宁德时代/.test(t);
 case '集成商':return r.category==='渠道合作'||/集成商|系统集成/.test(t);
 case '希音':return /希音|SHEIN/i.test(t);
 case '京东':return /京东|JD Logistics|JINGDONG/i.test(t);
-default:return !key||t.includes(key)}};
+case '极智嘉':return /极智嘉|geekplus/i.test(t);default:return !key||t.includes(key)}};
 function home(){
 app.innerHTML='<section class="hero"><div class="intro"><div class="line">行业研究　 /　工业自动化</div><h1>工业机器人生态合作</h1><p>从快递供包、海外仓到工厂产线，追踪谁提供设备、谁负责集成、谁在现场使用。</p><div class="row"><a href="#updates" class="action main">行业动态 · '+news.items.length+'</a><a class="action" href="#regions">区域与一线团队</a></div></div><div class="art" aria-hidden="true">'+$('#art').innerHTML+'</div></section><div class="split"><h2>合作模式 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="industry.pdf" target="_blank">查看合作全景图</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box;
 }
-function models(){return '<div class="grid">'+lib.studies.filter(x=>has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div><h2>'+esc(x.title)+'</h2><div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p><details><summary>查看项目与出处</summary><p>'+esc(x.detail)+'</p><div class="row">'+external(x.source,'原始资料')+external(x.also,'补充资料')+'</div></details></article>').join('')+'</div><div class="split"><h2>按行业查看进展</h2><a href="#updates">全部动态</a></div><section class="row">'+filters.filter(f=>news.items.some(x=>flag(f,x))).map(f=>'<a href="#updates?topic='+encodeURIComponent(f)+'" class="action">'+f+'</a>').join('')+'</section>'}
+function models(){return '<div class="grid">'+lib.studies.filter(x=>has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div><h2>'+esc(x.title)+'</h2><div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p><details><summary>查看项目与出处</summary><p>'+esc(x.detail)+'</p><div class="row">'+external(x.source,'原始资料')+external(x.also,'补充资料')+'</div></details></article>').join('')+'</div><div class="split"><h2>按行业查看进展</h2><a href="#updates">全部动态</a></div><section class="row">'+filters.filter(f=>news.items.some(x=>flag(f,x))).map(f=>'<a href="#updates?topic='+encodeURIComponent(f)+'" class="action">'+f+' · '+news.items.filter(x=>flag(f,x)).length+'</a>').join('')+'</section>'}
+const groupByMarket={'欧洲':/欧洲|欧盟|英国|德国|荷兰|爱尔兰|意大利|捷克|瑞士|葡萄牙|波兰|芬兰|丹麦|法国|西班牙|匈牙利|比利时|莱比锡|波兹南/,'美洲':/美国|加拿大|南美|北美|拉美|墨西哥|巴西|智利|洛杉矶|NAPA Auto Parts/,'亚太':/东南亚|马来西亚|印尼|越南|泰国|新加坡|日本|韩国|澳大利亚|新西兰/,'中东及非洲':/中东|非洲|南非|阿联酋|迪拜|沙特|利雅得/};
 function bulletin(){
 let used=filters.filter(f=>route==='overseas'?f!=='海外项目'&&news.items.some(x=>flag('海外项目',x)&&flag(f,x)):news.items.some(x=>flag(f,x)));
-app.innerHTML=pageTitle(route==='overseas'?'海外项目':'行业动态','收录公开公告、招采公示和媒体报道。按原文发布日期排序，可对照同一项目从签约到实际运行的进展。')+'<section class="panel">'+pills('topic',['全部专题',...used])+'<div class="controls">'+search('搜企业、国家、城市或工位')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
+app.innerHTML=pageTitle(route==='overseas'?'海外项目':'行业动态','按原文发布日期排列，投产标记表示报道时已经运行。云端每小时检索，阅读版每 20 分钟检查同步。')+'<section class="panel">'+pills('topic',['全部专题',...used])+'<div class="controls">'+search('搜企业、国家、城市或工位')+(route==='overseas'?select('market','全部地区',Object.keys(groupByMarket)):'')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
 }
 function stats(rows,label){return '<div class="stats"><h2>'+label+' <span class="count">'+rows.length+'</span></h2><span class="meta">'+(rows.length>limit?'已显示 '+limit+' 条':'')+'</span></div>'}
 const more=rows=>rows.length>limit?'<button data-more class="more">继续查看 · 还有 '+(rows.length-limit)+' 条</button>':'';
 function articles(){
-let rows=news.items.filter(x=>(route!=='overseas'||flag('海外项目',x))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
-return stats(rows,params.get('topic')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
+let rows=news.items.filter(x=>(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
+return stats(rows,params.get('topic')||params.get('market')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
 const teams=[
-['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','极智嘉'],
+['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','苏州启用'],
 ['极智嘉','全国','仓储渠道','神州数码合作','区域渠道经理、渠道售前、生态合作经理','从制造、零售仓项目核实谁引入客户、谁负责集成、谁完成验收。','神州数码'],
 ['极智嘉','海外','仓储集成','Invar Systems 零售仓','解决方案工程师、海外渠道经理','关注料箱系统与仓储软件、拣选工位及现场服务的分工。','Invar'],
 ['顺丰','华北','分拣现场','天津空港分拨中心','中转场设备经理、工业工程师','关注机械臂供件速度、可处理包型和人工异常件处理。','天津顺丰'],
@@ -75,9 +76,25 @@ const teams=[
 ['ABB','华东','区域服务与渠道交付','浙江机器人服务伙伴','授权服务经理、区域渠道经理','核实现场服务、备件和疑难问题升级机制。','ABB'],
 ['优必选','华南','工厂应用','深圳龙华工业物流实训','工厂应用经理、现场项目工程师','了解从工厂实训到正式采购需要哪些验证。','龙华'],
 ['京东物流','华南','仓储集成','东莞亚洲一号','仓储自动化规划师、区域交付经理','核实拣选、输送、分拣和倒笼系统的集成边界。','东莞'],
-['希音','海外','仓储集成','欧洲物流中心','海外仓自动化经理、分拣系统工程师','确认仓库运营、设备选型与本地安装的责任方。','希音'],
-['京东物流','海外','仓储集成','海外仓网络','海外解决方案经理、仓库实施经理','核实当地客户需求、设备供应和售后服务团队。','京东'],
+['希音','海外','仓储集成','欧洲物流中心','海外仓自动化经理、分拣系统工程师','确认仓库运营、设备选型与本地安装的责任方。','希音在波兰'],
+['京东物流','海外','仓储集成','海外仓网络','海外解决方案经理、仓库实施经理','核实当地客户需求、设备供应和售后服务团队。','京东物流首座'],
 ['宁德时代','华东','工厂应用','电池包下线测试','自动化设备经理、制造工程师','关注接头插拔的成功率、节拍与异常处理。','宁德时代'],
+['中通','华南','分拣现场','惠州沥林镇转运中心','设备改造经理、场地运营负责人','关注六面扫描与摆轮分拣的衔接，梳理装卸车和换袋环节的人工作业。','中通惠州'],
+['圆通','华北','分拣现场','廊坊北方总部基地','出港库操作主管、设备管理经理','了解窄带线上的包裹识别和装车前的异常处理。','圆通廊坊'],
+['申通','西南','分拣现场','四川内江转运中心','操作主管、自动化运维工程师','核实六面扫描、图像识别和环线格口的联调方式。','申通内江'],
+['韵达','华东','分拣现场','苏州省内枢纽','转运中心设备主管、输送线项目经理','查找矩阵分拣与伸缩机改造涉及的现场设备团队。','韵达苏州'],
+['极兔','海外','仓储集成','越南西宁省分拣中心','海外工程项目经理、自动化规划师','项目已公布签约。核实仓库建设、自动输送和分拣系统分别由谁选型。','西宁省'],
+['极智嘉','海外','仓储集成','波兰波兹南第三方物流仓','当地销售经理、货架到人方案经理','关注客户仓储系统与机器人拣选工位的对接。','波兹南'],
+['极智嘉','海外','仓储集成','沙特利雅得 Starlinks 仓','中东渠道经理、现场交付经理','了解料箱机器人和分拣设备如何协作，以及当地交付服务由谁负责。','利雅得'],
+['海柔创新','海外','仓储集成','美国洛杉矶万邑通仓','北美售前工程师、仓库自动化经理','关注高位取箱和地面搬运之间的协同效率。','万邑通'],
+['希音','华南','仓储集成','肇庆湾区西部智慧产业园','分拨规划经理、仓储自动化项目经理','园区已交付，重点核实分拣系统的采购和联调进度。','希音肇庆'],
+['京东物流','海外','仓储集成','德国奥伯豪森仓','欧洲仓储规划师、自动化实施经理','了解穿梭车、搬运车及拣选工位如何接入原仓。','奥伯豪森'],
+['新洋丰','华中','工厂应用','湖北荆门复合肥装车','包装车间设备主管、装车系统项目经理','了解车厢扫描、袋装物抓取和机械臂码放工位的协作。','新洋丰'],
+['国能新疆化工','西北','工厂应用','乌鲁木齐聚烯烃仓储','生产技术部工程师、立库集成项目经理','核对自动装袋、机械臂码垛和立体库的设备接口。','国能新疆'],
+['湖北宜化','华中','工厂应用','宜昌肥料发运','立库工艺负责人、物流装备经理','关注袋装肥料拣选、库内转运与出库装车。','湖北宜化'],
+['赛力斯','西南','工厂应用','重庆龙兴总装线','总装工艺工程师、设备改造项目经理','梳理底盘、电池和轮胎装配中的机器人工作站分工。','龙兴工厂'],
+['比亚迪','华中','工厂应用','郑州整车工厂','焊装设备主管、自动化项目经理','核实车型切换时的工位改造、设备选型和验收权限。','郑州比亚迪'],
+['理想汽车','华北','工厂应用','北京顺义天幕装配','总装车间技术主管、装配集成经理','关注天幕装配的定位、节拍和现场验收。','理想汽车'],
 ['化工企业','华东','工厂应用','南京袋装物料卸车','装备主管、产线改造项目经理','核实袋型、抓取和装卸环境的要求。','南京袋装']
 ];
 function roster(){
