@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><title>工业机器人生态合作研究</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#113961">
+<html lang="zh-CN"><head><meta charset="utf-8"><title>工业机器人生态合作研究</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="icon" href="favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#002e65">
 <style>
 :root{--ink:#122f50;--muted:#48617a;--brand:#125bcb;--aqua:#036b65;--paper:#f4f7fb;--line:#d9e3ee;--medium:#e5effe;--soft:#f3f7fd}
 *{box-sizing:border-box}body{margin:0;color:var(--ink);font:1rem/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);overflow-wrap:anywhere}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,input,select{font:inherit;color:inherit}button,a,select{cursor:pointer}button,select,input{border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 14px}button:hover,select:hover{border-color:#729ae2}select{appearance:none;padding-right:36px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' width='16' height='16'%3E%3Cpath d='M3 6L8 11L13 6' stroke='%23275078' stroke-width='1.7' fill='none'/%3E%3C/svg%3E") no-repeat right 11px center}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #6ca6fe;outline-offset:3px}
@@ -7,11 +7,12 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,3vw,2.5rem);letter-spacing:-.035e
 details{border-top:1px solid #e7edf5;margin-top:15px;padding-top:12px}summary{font-size:.96rem;color:var(--brand);font-weight:560;cursor:pointer}details p{margin:10px 0}.byline,.meta,small{font-size:.895rem;color:var(--muted)}.byline{flex-wrap:wrap;justify-content:space-between;gap:7px;margin-top:12px}.page-title p{color:var(--muted);max-width:810px;margin-top:10px}.page-title{margin:6px 0 22px}.controls input{flex:1;min-width:170px}.controls select,.controls input,.controls button{font-size:.96rem;min-height:44px}.controls{margin-top:14px}.panel .pills{margin:0 0 10px}.panel .controls+.byline{margin-top:14px}.stats{margin:16px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.feed{overflow:hidden}.entry{display:grid;grid-template-columns:116px 1fr;gap:18px;padding:23px 26px;border-top:1px solid var(--line)}.entry:first-child{border:0}time{font-variant-numeric:tabular-nums;color:#345477;font-weight:550}.entry h3{margin:8px 0 5px}.entry h3 a{color:var(--ink)}.tags small{max-width:100%}.entry p{max-width:900px}.more{display:block;margin:22px auto;color:var(--brand)}.cell{padding:19px 21px;display:flex;flex-direction:column;gap:9px}.cell h3{font-size:1.26rem}.cell p{flex-grow:1}.cell .byline{margin:0}.cell details{margin-top:4px}.cell .row{gap:10px}.cell small{line-height:1.55}.geo{color:var(--aqua);font-weight:550}.clear{color:var(--brand);border:0;background:transparent}.empty{text-align:center;padding:40px 14px;background:#fff;border-radius:14px}.file h2{margin-bottom:10px}.file .row{margin-top:16px}.file a{font-weight:600}.qnav{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}footer{padding:14px 0 32px}footer .split{border-top:1px solid var(--line);padding:19px 0;margin:0;color:var(--muted);font-size:.92rem}button[disabled]{opacity:.65}.deep{font-size:.95rem;font-weight:600}.jump{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.row a + a{margin-left:4px}#status{font-variant-numeric:tabular-nums}.hero .row a{margin-left:0}.card .tags{justify-content:space-between}.file .pill{background:#fff0ee;color:#a74936}
 @media(max-width:920px){.bar{display:block}.brand{padding-top:14px}nav{gap:24px}nav a{padding:13px 0 11px}.hero{padding:24px;min-height:220px}.hero h1{font-size:1.8rem}.intro{width:60%}.art{width:44%;right:-1%}.intro p{margin:9px 0 15px}.controls input{flex-basis:100%}}
 @media(max-width:720px){.wrap{width:93%}main{padding:16px 0}.grid{grid-template-columns:1fr;gap:12px}.hero{align-items:flex-start;padding:21px 19px 0;flex-direction:column}.art{position:relative;right:0;width:100%;height:134px;justify-content:center;margin-top:10px}.art svg{height:100%;max-width:340px}.intro{width:100%}.hero h1{font-size:clamp(1.47rem,6.5vw,1.85rem)}.intro p{font-size:.97rem}.action{padding:9px 12px}.card,.entry,.panel,.cell{padding:16px}.entry{display:block}.entry time{display:block;font-size:.9rem;margin-bottom:8px}.brand{font-size:1.04rem}.mark{width:28px;height:28px}nav{gap:4px;justify-content:space-between}nav a{font-size:clamp(.84rem,3.55vw,1rem)}.split{margin-top:19px}.controls select{max-width:100%;flex:1;min-width:122px}.controls{gap:7px}.controls button{padding:8px 9px}.pills{gap:6px}.pills button{font-size:.9rem;padding:7px 10px}.line{margin-bottom:8px}.diagram{padding-inline:7px;gap:3px;font-size:.9rem}.card .tags{align-items:flex-start}.page-title h1{font-size:1.65rem}.page-title p{font-size:.96rem}footer .split{line-height:1.6}.hero .row{gap:7px}}
+/*DESIGN*/
 </style></head>
-<body><header><div class="wrap bar"><a class="brand" href="#models"><svg class="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#155be2"/><path d="M6 14L20 6L34 14L20 22Z" fill="white"/><path d="M7 20L20 27.5L33 20M7 26.5L20 34L33 26.5" stroke="white" stroke-width="2.8" stroke-linejoin="round" fill="none"/></svg>工业机器人研究</a><nav aria-label="主导航"><a href="#models">生态合作</a><a href="#updates">行业动态</a><a href="#regions">区域团队</a><a href="#overseas">海外项目</a><a href="#library">专题资料</a></nav></div></header>
+<body><header><div class="wrap bar"><a class="brand" href="#models"><img src="ubtech.svg" alt="UBTECH">生态合作研究</a><nav aria-label="主导航"><a href="#models">生态合作</a><a href="#talent">人才地图</a><a href="#updates">行业动态</a><a href="#library">专题资料</a></nav></div></header>
 <main class="wrap" id="app"><noscript>请用浏览器打开并允许 JavaScript，或直接阅读<a href="industry.pdf">生态合作全景图</a>。</noscript></main>
-<footer><div class="wrap split"><span>工业机器人生态合作研究　·　公开资料</span><span class="jump"><a href="#updates">查看动态</a><a href="#library">中文手册</a><a href="#models">合作模式</a></span></div></footer>
-<template id="art"><!--ART--></template>
+<footer><div class="wrap split"><span>工业机器人生态合作研究　·　非官方研究站</span><span class="jump"><a href="#updates">查看动态</a><a href="#library">中文手册</a><a href="#models">合作模式</a></span></div></footer>
+
 <script>
 'use strict';
 const D=/*DATA*/;
@@ -19,7 +20,7 @@ const $=s=>document.querySelector(s), app=$('#app'),lib=D.lib;
 let route='',params=new URLSearchParams(),news=D.news,limit=18,busy=false;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const external=(u,label)=>/^https:\/\//.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(label)+'</a>':'';
-const select=(k,label,a)=>'<select id="'+k+'" aria-label="'+label+'"><option value="">'+label+'</option>'+a.map(v=>'<option '+(params.get(k)===v?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>';
+const select=(k,label,a)=>'<select id="'+k+'" aria-label="'+label+'"><option value="">'+label+'</option>'+a.map(v=>'<option value="'+esc(v)+'" '+(params.get(k)===v?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select>';
 const search=hint=>'<input id="q" type="search" aria-label="关键词搜索" value="'+esc(params.get('q'))+'" placeholder="'+hint+'">';
 const unique=items=>[...new Set(items.filter(Boolean))];
 const pills=(k,a)=>'<div class="pills">'+a.map((v,i)=>'<button data-key="'+k+'" data-v="'+esc(i?v:'')+'" class="'+((params.get(k)||'')===(i?v:'')?'on':'')+'">'+esc(v)+'</button>').join('')+'</div>';
@@ -44,19 +45,32 @@ case '希音':return /希音|SHEIN/i.test(t);
 case '京东':return /京东|JD Logistics|JINGDONG/i.test(t);
 case '极智嘉':return /极智嘉|geekplus/i.test(t);default:return !key||t.includes(key)}};
 function home(){
-app.innerHTML='<section class="hero"><div class="intro"><div class="line">行业研究　 /　工业自动化</div><h1>工业机器人生态合作</h1><p>从快递供包、海外仓到工厂产线，追踪谁提供设备、谁负责集成、谁在现场使用。</p><div class="row"><a href="#updates" class="action main">行业动态 · '+news.items.length+'</a><a class="action" href="#regions">区域与一线团队</a></div></div><div class="art" aria-hidden="true">'+$('#art').innerHTML+'</div></section><div class="split"><h2>合作模式 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="industry.pdf" target="_blank">查看合作全景图</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box;
+const selected=lib.studies.find(x=>x.id===params.get('case'))
+if(selected){app.innerHTML='<a href="#models">← 全部合作模式</a><div class="page-title subhead"><h1>'+esc(selected.title)+'</h1><p>'+esc(selected.partner)+'</p></div>'+box;return}
+app.innerHTML='<section class="feature"><div class="story"><div class="kicker">工业机器人　 /　 生态合作研究</div><h1>从作业现场看生态合作</h1><p>了解谁提出需求，谁把机器人接入产线，谁负责交付。沿项目找到相关企业和区域团队。</p><div class="row"><a href="#talent" class="action main">人才地图　→</a><a href="#updates" class="action">行业动态 · '+news.items.length+'</a></div></div><div class="movie"><video muted loop playsinline preload="metadata" poster="hero.jpg" aria-label="快递机器人供包仿真"><source src="hero.mp4" type="video/mp4"></video><div class="vbar"><span>场景仿真　/　快递供包</span><button id="motion">播放</button></div></div></section><div class="split"><h2>合作模式 <span class="count">'+lib.studies.length+'</span></h2><a class="deep" href="industry.pdf" target="_blank" rel="noopener">查看合作全景图 ↗</a></div>'+pills('type',['全部','渠道与服务','系统集成','联合开发','工厂试点'])+box
+const v=app.querySelector('video'), btn=app.querySelector('#motion')
+if(v&&btn){const toggle=()=>{btn.textContent=v.paused?'播放':'暂停'};v.muted=true;v.addEventListener('pause',toggle);v.addEventListener('playing',toggle);btn.onclick=()=>v.paused?v.play().catch(toggle):v.pause()
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData)v.play().catch(toggle)}
 }
-function models(){return '<div class="grid">'+lib.studies.filter(x=>has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div><h2>'+esc(x.title)+'</h2><div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p><details><summary>查看项目与出处</summary><p>'+esc(x.detail)+'</p><div class="row">'+external(x.source,'原始资料')+external(x.also,'补充资料')+'</div></details></article>').join('')+'</div><div class="split"><h2>按行业查看进展</h2><a href="#updates">全部动态</a></div><section class="row">'+filters.filter(f=>news.items.some(x=>flag(f,x))).map(f=>'<a href="#updates?topic='+encodeURIComponent(f)+'" class="action">'+f+' · '+news.items.filter(x=>flag(f,x)).length+'</a>').join('')+'</section>'}
+const modelDetails=x=>'<dl>'+[['项目进展',x.detail],['客户与合作方',x.roles],['交付与实施',x.delivery],['披露范围',x.limits],['对应团队与追问',x.job]].map(([a,b])=>'<dt>'+a+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl><div class="refs">'+external(x.source,x.label+' ↗')+external(x.also,x.label2+' ↗')+external(x.third,x.label3+' ↗')+'</div><div class="byline"><a href="#talent?'+(D.firms.some(r=>r.org===x.talent)?'org':'q')+'='+encodeURIComponent(x.talent)+'">查对应人才方向 →</a><a href="#models?case='+x.id+'">独立案例页</a></div>'
+function models(){
+const single=lib.studies.find(x=>x.id===params.get('case'))
+return '<div class="'+(single?'single':'grid')+'">'+lib.studies.filter(x=>single?single===x:has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div>'+(single?'':'<h3><a href="#models?case='+x.id+'">'+esc(x.title)+'</a></h3>')+'<div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p>'+(single?modelDetails(x):'<details><summary>查看分工、交付与原文</summary>'+modelDetails(x)+'</details>')+'</article>').join('')+'</div>'
+}
 const groupByMarket={'欧洲':/欧洲|欧盟|英国|德国|荷兰|爱尔兰|意大利|捷克|瑞士|葡萄牙|波兰|芬兰|丹麦|法国|西班牙|匈牙利|比利时|莱比锡|波兹南/,'美洲':/美国|加拿大|南美|北美|拉美|墨西哥|巴西|智利|洛杉矶|NAPA Auto Parts/,'亚太':/东南亚|马来西亚|印尼|越南|泰国|新加坡|日本|韩国|澳大利亚|新西兰/,'中东及非洲':/中东|非洲|南非|阿联酋|迪拜|沙特|利雅得/};
 function bulletin(){
-let used=filters.filter(f=>route==='overseas'?f!=='海外项目'&&news.items.some(x=>flag('海外项目',x)&&flag(f,x)):news.items.some(x=>flag(f,x)));
-app.innerHTML=pageTitle(route==='overseas'?'海外项目':'行业动态','按原文发布日期排列，投产标记表示报道时已经运行。云端每小时检索，阅读版每 20 分钟检查同步。')+'<section class="panel">'+pills('topic',['全部专题',...used])+'<div class="controls">'+search('搜企业、国家、城市或工位')+(route==='overseas'?select('market','全部地区',Object.keys(groupByMarket)):'')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
+let used=filters.filter(f=>f!=='海外项目').filter(f=>route==='overseas'?f!=='海外项目'&&news.items.some(x=>flag('海外项目',x)&&flag(f,x)):news.items.some(x=>flag(f,x)));
+app.innerHTML=pageTitle('行业动态','按原文发布日期整理。云端每小时检索，阅读页每 20 分钟检查同步。')+'<div class="tabs"><a class="'+(route==='updates'&&!params.get('scope')?'on':'')+'" href="#updates">全部项目</a><a class="'+(params.get('scope')==='cn'?'on':'')+'" href="#updates?scope=cn">国内项目</a><a class="'+(route==='overseas'?'on':'')+'" href="#overseas">海外项目</a></div>'+'<section class="panel">'+pills('topic',['全部专题',...used])+(params.get('topic')?'<a href="#talent?q='+encodeURIComponent(({'三通一达':'快递分拣','新能源汽车':'汽车工厂','快递供包':'快递分拣'}[params.get('topic')]||params.get('topic'))+'')+'">查看对应人才地图 →</a>':'')+'<div class="controls">'+search('搜企业、国家、城市或工位')+(route==='overseas'?select('market','全部地区',Object.keys(groupByMarket)):'')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
 }
 function stats(rows,label){return '<div class="stats"><h2>'+label+' <span class="count">'+rows.length+'</span></h2><span class="meta">'+(rows.length>limit?'已显示 '+limit+' 条':'')+'</span></div>'}
 const more=rows=>rows.length>limit?'<button data-more class="more">继续查看 · 还有 '+(rows.length-limit)+' 条</button>':'';
+function talentOf(r){
+const t=[r.title,r.parties,r.summary].join(' '),a=D.firms.find(x=>x.org.length>=2&&t.includes(x.org))
+const s=a?'org='+encodeURIComponent(a.org):/京东|JINGDONG|JD Logistics/i.test(t)?'org=京东物流':/SHEIN/.test(t)?'org=希音':flag('化工',r)?'q=化工':flag('新能源汽车',r)?'q=汽车工厂':flag('海外项目',r)?'q=海外':r.category==='快递物流'?'q=快递分拣':''
+return '<a href="#talent'+(s?'?'+s:'')+'">'+(a?esc(a.org)+' · ':'')+'人才地图 →</a>'}
 function articles(){
-let rows=news.items.filter(x=>(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
-return stats(rows,params.get('topic')||params.get('market')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
+let rows=news.items.filter(x=>(params.get('scope')!=='cn'||!flag('海外项目',x))&&(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
+return stats(rows,params.get('topic')||params.get('market')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+talentOf(r)+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
 const teams=[
 ['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','苏州启用'],
 ['极智嘉','全国','仓储渠道','神州数码合作','区域渠道经理、渠道售前、生态合作经理','从制造、零售仓项目核实谁引入客户、谁负责集成、谁完成验收。','神州数码'],
@@ -98,7 +112,7 @@ const teams=[
 ['化工企业','华东','工厂应用','南京袋装物料卸车','装备主管、产线改造项目经理','核实袋型、抓取和装卸环境的要求。','南京袋装']
 ];
 function roster(){
-app.innerHTML=pageTitle('区域与一线团队','从公开项目定位业务团队。地区指项目所在地或合作范围，所列岗位为寻访建议。')+'<section class="panel">'+pills('zone',['全部地区',...unique(teams.map(t=>t[1]))])+'<div class="controls">'+search('搜索公司、区域、岗位或项目')+select('focus','全部方向',unique(teams.map(t=>t[2])))+clearBtn+'</div></section>'+box
+app.innerHTML='<a href="#talent">← 全部人才地图</a>'+pageTitle('区域与一线团队','从公开项目定位业务团队。地区指项目所在地或合作范围，所列岗位为寻访建议。')+'<section class="panel">'+pills('zone',['全部地区',...unique(teams.map(t=>t[1]))])+'<div class="controls">'+search('搜索公司、区域、岗位或项目')+select('focus','全部方向',unique(teams.map(t=>t[2])))+clearBtn+'</div></section>'+box
 }
 function profiles(){
 let rows=teams.filter(t=>has('focus',t[2])&&has('zone',t[1])&&matches(t.join(' ')));
@@ -107,23 +121,24 @@ return stats(rows,'项目与岗位')+(rows.length?'<section class="grid">'+rows.
 function library(){
 app.innerHTML=pageTitle('专题资料','中文导读与行业原文，可直接阅读或下载。')+'<div class="grid">'+[['industry','工业机器人生态合作模式全景图','对照设备厂商、系统集成商、运营方与终端工厂的合作方式。'],['reader','华为与优傲伙伴手册中文导读','查看实施和维保责任、产品兼容认证及伙伴上架流程。'],['guide','终端工厂案例与伙伴交付手册','按工厂、工位和交付环节查找项目案例与公开资料。']].map(([id,title,desc])=>'<article class="card file"><span class="pill">PDF</span><h2>'+title+'</h2><p>'+desc+'</p><div class="row"><a href="'+id+'.pdf" target="_blank">在线阅读</a><a href="'+id+'.pdf" download="'+title+'.pdf">下载文件</a></div></article>').join('')+'<article class="card"><h2>按年份回看</h2><p>按报道时间回顾行业合作、投产与招标记录。</p><div class="row">'+unique(news.items.map(x=>x.date.slice(0,4))).map(y=>'<a class="action" href="#updates?year='+y+'">'+y+' 年动态</a>').join('')+'</div></article></div><div class="split"><h2>厂商原文</h2></div><section class="grid">'+lib.sourceLinks.map(([co,t,u])=>'<div class="cell">'+external(u,co+' · '+t)+'</div>').join('')+'</section>'
 }
+/*TALENT*/
 function show(){
- const out=$('#results');if(out)out.innerHTML=route==='models'?models():['updates','overseas'].includes(route)?articles():profiles()
+ const out=$('#results');if(out)out.innerHTML=route==='talent'?talentResults():route==='models'?models():['updates','overseas'].includes(route)?articles():profiles()
 }
 function render(){
- document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- if(route==='models')home();else if(['updates','overseas'].includes(route))bulletin();else if(route==='library')library();else roster();
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+(route==='overseas'?'updates':route==='regions'?'talent':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(route==='talent')talent();else if(route==='models')home();else if(['updates','overseas'].includes(route))bulletin();else if(route==='library')library();else roster();
  show()
 }
 function visit(){
- const [key,arg]=location.hash.slice(1).split('?');route=['updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');limit=18;render();window.scrollTo(0,0);
+ const [key,arg]=location.hash.slice(1).split('?');route=['talent','updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');if(route==='updates'&&params.get('topic')==='海外项目'){route='overseas';params.delete('topic')}limit=18;render();window.scrollTo(0,0);
 }
 function change(key,v,draw=false){
  if(key){if(v)params.set(key,v);else params.delete(key)}else params=new URLSearchParams();
- const args=params.toString();history.replaceState(null,'','#'+route+(args?'?'+args:''));limit=18;if(draw)render();else show();
+ const args=params.toString();if(!offline&&!(route==='talent'&&named)){try{history.replaceState(null,'','#'+route+(args?'?'+args:''))}catch{}}limit=18;if(draw)render();else show();
 }
 app.addEventListener('input',e=>{if(e.target.id==='q')change('q',e.target.value)});
-app.addEventListener('change',e=>{if(e.target.matches('select'))change(e.target.id,e.target.value)});
+app.addEventListener('change',e=>{if(e.target.matches('select'))change(e.target.id,e.target.value,true)});
 app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-clear'))change('','',true);else if(b.dataset.key)change(b.dataset.key,b.dataset.v,true);else if(b.hasAttribute('data-more')){limit+=24;show()}else if(b.id==='refresh')sync(true)});
 async function sync(manual=false){
  if(busy||document.hidden||location.protocol==='file:')return;
@@ -133,7 +148,7 @@ async function sync(manual=false){
  let r=await fetch('news.json?m='+Math.floor(Date.now()/60000),{cache:'no-store',credentials:'omit',redirect:'error'});
  if(!r.ok)throw Error('offline');let v=await r.json();if(!v.checkedAt||!Array.isArray(v.items)||!v.items.length)throw Error('empty');
  if(v.checkedAt>news.checkedAt||(v.checkedAt===news.checkedAt&&v.items.length>news.items.length)){
- news=v;if(['updates','overseas','regions'].includes(route))show();else if(route==='models'||route==='library')render()
+ news=v;if(['updates','overseas','regions'].includes(route))show();else if(route==='library')render()
  }
  label('上次检索　'+stamp()+'（北京时间）'+(manual?' · 已核对':''));
  }catch{label('暂时无法同步，显示已保存内容 · '+stamp())}finally{busy=false}

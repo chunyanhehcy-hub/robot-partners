@@ -66,14 +66,19 @@ if live:
         emit('no')
         raise SystemExit(0)
 lib=read('data/library.json')
+for group in read('data/talent.json'):
+    assert set(group)=={'org','amount','batches','markets','segments','families','areas','tiers','lanes'}
+    assert isinstance(group['org'],str) and group['amount']>0
+    assert all(sum(group[k].values())==group['amount'] for k in set(group)-{'org','amount'})
+    assert not re.search(r'(?<!\d)1[3-9]\d{9}(?!\d)|https?://|@',pack(group))
 
 assert set(lib)=={'studies','sourceLinks'}
 print('News by year',Counter(r['date'][:4] for r in news['items']))
-page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib})).replace('<!--ART-->',Path('assets/robot.svg').read_text('utf-8'))
+page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':read('data/talent.json')})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8'))
 out=ROOT/'dist'
 out.mkdir(exist_ok=True)
 (out/'index.html').write_text(page,'utf-8')
 (out/'news.json').write_text(pack(news),'utf-8')
-for name in ['industry.pdf','reader.pdf','guide.pdf','favicon.svg']:
+for name in ['industry.pdf','reader.pdf','guide.pdf','favicon.svg','ubtech.svg','hero.mp4','hero.jpg']:
     shutil.copyfile('assets/'+name,out/name)
 emit('yes')
