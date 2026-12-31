@@ -36,9 +36,12 @@ const empty='<div class="empty">没有符合条件的记录。<button class="cle
 const box='<div id="results"></div>';
 const clearBtn='<button data-clear>重置</button>';
 const bar=()=>'<div class="byline"><span id="status" role="status">上次检索　'+stamp()+'（北京时间）</span><button class="clear" id="refresh">刷新动态</button></div>';
-const filters=['快递供包','三通一达','极兔','顺丰','京东','希音','极智嘉','海外项目','化工','新能源汽车','集成商'];
 const overseas=/海外仓|NAPA Auto Parts|Invar Systems|DHL 供应链|澳大利亚|德国|美国|韩国|英国|越南|马来西亚|印尼|新加坡|泰国|荷兰|日本|智利|波兰|巴西|欧洲|沙特|意大利|加拿大|北美|拉美|西班牙|南非|墨西哥|芬兰|丹麦|阿联酋|迪拜|东南亚|法国|新西兰|匈牙利|捷克|比利时|土耳其|瑞典|斯洛伐克|奥地利|葡萄牙|波兹南|莱比锡|利雅得|雅加达|阿根廷|百世国际|马尼拉/;
 const flag=(key,r)=>{const t=r.title+' '+r.parties+' '+r.summary;switch(key){
+case '运营外包':return /外包|承包商|承包方/.test(t);
+case '装卸与码垛':return /卸货|装卸|装车|卸车|码垛|拆垛|倒笼/.test(t);
+case '视觉与质检':return /视觉|质检|外观检|瑕疵|质量检|六面扫|读码/.test(t);
+case '上下料':return /上下料|下料|上料|送料/.test(t);
 case '快递供包':return /供包|供件|上包|拨件|扒件|包裹抓取/.test(t);
 case '三通一达':return /申通|中通|圆通|韵达/.test(t);
 case '海外项目':return overseas.test(t);
@@ -78,9 +81,47 @@ const single=lib.studies.find(x=>x.id===params.get('case'))
 return '<div class="'+(single?'single':'grid')+'">'+lib.studies.filter(x=>single?single===x:has('type',x.cat)).map(x=>'<article class="card"><div class="tags"><span class="pill">'+esc(x.cat)+'</span><small>'+esc(x.partner)+'</small></div>'+(single?'':'<h3><a href="#models?case='+x.id+'">'+esc(x.title)+'</a></h3>')+'<div class="diagram"><b>'+esc(x.a)+'</b><i>'+esc(x.edge)+'</i><b>'+esc(x.b)+'</b></div><p>'+esc(x.body)+'</p>'+(single?modelDetails(x):'<details><summary>查看分工、交付与原文</summary>'+modelDetails(x)+'</details>')+'</article>').join('')+'</div>'
 }
 const groupByMarket={'欧洲':/欧洲|欧盟|英国|德国|荷兰|爱尔兰|意大利|捷克|瑞士|葡萄牙|波兰|芬兰|丹麦|法国|西班牙|匈牙利|比利时|莱比锡|波兹南/,'美洲':/美国|加拿大|南美|北美|拉美|墨西哥|巴西|智利|洛杉矶|NAPA Auto Parts/,'亚太':/东南亚|马来西亚|印尼|越南|泰国|新加坡|日本|韩国|澳大利亚|新西兰/,'中东及非洲':/中东|非洲|南非|阿联酋|迪拜|沙特|利雅得/};
+const sectors=['快递分拣','仓储物流','工业制造','渠道与集成']
+function sectorOf(x){
+ const known=D.sectors?.[x.url]
+ if(sectors.includes(known))return known
+ const t=x.title+' '+x.summary
+ if(/转运中心|邮区中心|邮件处理|供包|供件|快件|交叉带|集包中心|分拨|快递分拣/.test(t))return sectors[0]
+ if(/仓库|配送中心|履约中心|电商仓|海外仓|拣选|料箱库|仓储中心/.test(t))return sectors[1]
+ if(/生产线|产线|车间|工厂|化工|钢厂|车厂|焊装|电池包|上下料/.test(t))return sectors[2]
+ if(/经销|渠道|代理商|服务中心|授权|生态伙伴|集成伙伴/.test(t))return sectors[3]
+ return ({快递物流:sectors[1],工业制造:sectors[2],渠道合作:sectors[3]})[x.category]||sectors[3]
+}
+const newsLens={
+ '快递分拣':['供包机器人到了现场，哪些工作还要人工做？','天津顺丰空港','天津顺丰由机械臂抓取小件，大件和异形件仍由员工处理。','合肥邮区中心上线','合肥邮区中心的供件设备可切换到人工操作。','看供包项目时，要同时问清适用件型、人工补位和故障切换。'],
+ '仓储物流':['仓库自动化项目，谁负责整仓交付？','NAPA 选定','NAPA 项目由 Hy-Tek 负责设计和集成，海柔提供机器人系统，订单阶段已做实仓测试。','海柔与 Milestone','英国 CDW 项目已由当地集成商与海柔交付料箱存取系统。','沿总包方核对方案选型、现场调试和验收，可区分已获订单与已完成交付。'],
+ '工业制造':['同样进入电池工厂，机器人实际做的是哪道工序？','上汽通用上海金桥工厂','上汽通用的应用是识别电芯位置并规划抓取路径。','千寻智能“小墨”','宁德时代的案例是电池包下线测试，机器人插拔测试接头并报告异常。','前者关注来料定位和抓取，后者要看插接精度、力度和异常处理。'],
+ '渠道与集成':['集成伙伴和服务伙伴分别做什么？','ABB 在澳大利亚新增','澳大利亚的 Alnico Systems 将机器人、视觉与输送系统集成到方案中。','ABB 公布浙江','浙江服务伙伴依托原厂技术和备件，承接维护、翻新与升级。','拓展新工位时找有选型权的集成商，了解存量改造时可从维保伙伴切入。'],
+ '全部':['同样是邮件处理外包，谁投入分拣设备？','邢台邮政再次招标','邢台的清河、宁晋标段要求外包商投入设备并负责维保。','杭州国际互换局招标','杭州国际互换局由邮政提供设备，外包商主要组织人员和作业。','两份公告都处于招标阶段。找合作方前，先看标书里谁出设备、谁有改线权限。']
+}
+function newsInsight(){
+ if([...params.keys()].some(k=>k!=='sector')||route==='overseas')return ''
+ const item=newsLens[params.get('sector')||'全部'];if(!item)return ''
+ const [question,t1,y1,t2,y2,lesson]=item
+ const a=news.items.find(x=>x.title.includes(t1)),b=news.items.find(x=>x.title.includes(t2))
+ if(!a||!b)return ''
+ return '<details class="tm-insight"><summary><span>案例对照</span>'+question+caret+'</summary><div><p>'+y1+' '+external(a.url,'原文 ↗')+'</p><p>'+y2+' '+external(b.url,'原文 ↗')+'</p><b>'+lesson+'</b></div></details>'
+}
+const subtopics=['快递供包','运营外包','装卸与码垛','视觉与质检','上下料','化工','新能源汽车','集成商']
 function bulletin(){
-let used=filters.filter(f=>f!=='海外项目').filter(f=>route==='overseas'?f!=='海外项目'&&news.items.some(x=>flag('海外项目',x)&&flag(f,x)):news.items.some(x=>flag(f,x)));
-app.innerHTML=pageTitle('行业动态','按原文发布日期整理。云端每小时检索，阅读页每 20 分钟检查同步。')+'<div class="tabs"><a class="'+(route==='updates'&&!params.get('scope')?'on':'')+'" href="#updates">全部项目</a><a class="'+(params.get('scope')==='cn'?'on':'')+'" href="#updates?scope=cn">国内项目</a><a class="'+(route==='overseas'?'on':'')+'" href="#overseas">海外项目</a></div>'+'<section class="panel">'+pills('topic',['全部专题',...used])+(params.get('topic')?'<a href="#talent?q='+encodeURIComponent(({'三通一达':'快递分拣','新能源汽车':'汽车工厂','快递供包':'快递分拣'}[params.get('topic')]||params.get('topic'))+'')+'">查看对应人才地图 →</a>':'')+'<div class="controls">'+search('搜企业、国家、城市或工位')+(route==='overseas'?select('market','全部地区',Object.keys(groupByMarket)):'')+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+select('cat','全部行业',['快递物流','工业制造','渠道合作'])+select('stage','全部阶段',['签约','试点','订单','交付','投产','发布','扩建','验收','招标','中标'])+clearBtn+'</div>'+bar()+'</section><div class="qnav"><span class="meta">快递企业</span><div class="jump">'+['中通','圆通','申通','韵达','极兔','顺丰','京东'].map(c=>'<a href="#updates?q='+encodeURIComponent(c)+'">'+c+'</a>').join('')+'</div></div>'+box
+ const open=$('#tmToggle')?.getAttribute('aria-expanded')==='true'
+ const scope=route==='overseas'?'海外项目':params.get('scope')==='cn'?'国内项目':''
+ const topic=params.get('topic'),legacy=topic&&!subtopics.includes(topic)
+ const region='<select id="geo" aria-label="项目地区">'+['全部地区','国内项目','海外项目'].map((t,i)=>'<option value="'+(i?t:'')+'"'+((scope||'全部地区')===t?' selected':'')+'>'+t+'</option>').join('')+'</select>'
+ const tabs=['',...sectors].map(k=>'<button data-key="sector" data-v="'+k+'" aria-pressed="'+((params.get('sector')||'')===k)+'">'+(k||'全部动态')+'</button>').join('')
+ const tags=[['topic','专题'],['year','年份'],['cat','原分类'],['market','海外地区']].filter(([k])=>params.get(k))
+ app.innerHTML='<section class="tm-view news-view"><div class="tm-heading"><div><h1>行业动态</h1><p id="status" role="status" class="meta">上次检索　'+stamp()+'（北京时间）</p></div><button id="refresh">刷新动态</button></div>'+
+ '<div class="tm-sheet"><div class="tm-tabs"><div role="group" aria-label="业务场景">'+tabs+'</div></div>'+
+ '<div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search('搜企业、项目、城市或工位')+'</label>'+region+select('stage','全部阶段',['招标','中标','签约','订单','试点','交付','验收','投产','扩建','发布'])+
+ '<button id="tmToggle" aria-controls="extraFilters" aria-expanded="'+open+'">'+filterIcon+'更多筛选'+(tags.length?' ('+tags.length+')':'')+'</button></div>'+
+ '<div class="tm-extra" id="extraFilters"'+(open?'':' hidden')+'><label>业务主题'+select('topic','全部主题',legacy?[topic,...subtopics]:subtopics)+'</label><label>发布年份'+select('year','全部年份',unique(news.items.map(x=>x.date.slice(0,4))).sort().reverse())+'</label><label>原始分类'+select('cat','全部分类',['快递物流','工业制造','渠道合作'])+'</label>'+(route==='overseas'?'<label>海外地区'+select('market','全部海外地区',Object.keys(groupByMarket))+'</label>':'')+'</div>'+
+ '<div class="tm-active" id="tmActive"'+(params.toString()||scope?'':' hidden')+'>'+tags.map(([k])=>'<button class="tm-token" data-key="'+k+'" data-v="">'+esc(params.get(k))+' ×</button>').join('')+'<button data-clear class="tm-reset">清空筛选</button></div></div>'+box+'</div>'+
+ '<div class="tm-foot">按原文发布日期排序。每小时检索，公开站每 20 分钟检查同步。项目进展以来源披露为准。</div></section>'
 }
 function stats(rows,label){return '<div class="stats"><h2>'+label+' <span class="count">'+rows.length+'</span></h2><span class="meta">'+(rows.length>limit?'已显示 '+limit+' 条':'')+'</span></div>'}
 const more=rows=>rows.length>limit?'<button data-more class="more">继续查看 · 还有 '+(rows.length-limit)+' 条</button>':'';
@@ -89,8 +130,10 @@ const t=[r.title,r.parties,r.summary].join(' '),a=D.firms.find(x=>x.org.length>=
 const s=a?'org='+encodeURIComponent(a.org):/京东|JINGDONG|JD Logistics/i.test(t)?'org=京东物流':/SHEIN/.test(t)?'org=希音':flag('化工',r)?'q=化工':flag('新能源汽车',r)?'q=汽车工厂':flag('海外项目',r)?'q=海外':r.category==='快递物流'?'q=快递分拣':''
 return '<a href="#talent'+(s?'?'+s:'')+'">'+(a?esc(a.org)+' · ':'')+'人才地图 →</a>'}
 function articles(){
-let rows=news.items.filter(x=>(params.get('scope')!=='cn'||!flag('海外项目',x))&&(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&matches([x.title,x.summary,x.parties,x.source,x.date,x.category].join(' ')));
-return stats(rows,params.get('topic')||params.get('market')||'项目进展')+(rows.length?'<section class="feed">'+rows.slice(0,limit).map(r=>'<article class="entry"><time>'+esc(r.date)+'</time><div><div class="tags"><span class="pill">'+esc(r.category)+'</span><span class="pill green">'+esc(r.stage)+'</span><small>'+esc(r.parties)+'</small></div><h3>'+external(r.url,r.title)+'</h3><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文')+talentOf(r)+'</div></div></article>').join('')+'</section>'+more(rows):empty)}
+const active=$('#tmActive');if(active)active.hidden=!params.toString()&&route!=='overseas'
+let rows=news.items.filter(x=>has('sector',sectorOf(x))&&(params.get('scope')!=='cn'||!flag('海外项目',x))&&(route!=='overseas'||(flag('海外项目',x)&&(!params.get('market')||groupByMarket[params.get('market')]?.test?.([x.title,x.parties,x.summary].join(' ')))))&&has('cat',x.category)&&has('stage',x.stage)&&has('year',x.date.slice(0,4))&&flag(params.get('topic'),x)&&(matches([x.title,x.summary,x.parties,x.source,x.date,x.category,sectorOf(x)].join(' '))||(['三通一达','希音','快递供包','集成商','新能源汽车','极智嘉','京东'].includes(params.get('q'))&&flag(params.get('q'),x))));
+const expanded=new Set(Array.from(document.querySelectorAll('.news-fold[open]'),d=>d.dataset.url))
+return newsInsight()+'<div class="news-stats stats"><h2>项目进展 <span class="count">'+rows.length+'</span></h2><small>按发布日期排序</small></div>'+(rows.length?'<div class="news-list">'+rows.slice(0,limit).map(r=>'<article><details class="tm-fold news-fold" data-url="'+esc(r.url)+'"'+(expanded.has(r.url)?' open':'')+'><summary><time>'+esc(r.date)+'</time><span class="stage" data-stage="'+esc(r.stage)+'">'+esc(r.stage)+'</span><strong>'+esc(r.title)+'</strong><small>'+esc(sectorOf(r))+'</small>'+caret+'</summary><div class="tm-body"><small>'+esc(r.parties)+'</small><p>'+esc(r.summary)+'</p><div class="byline">'+external(r.url,r.source+' · 原文 ↗')+talentOf(r)+'</div></div></details></article>').join('')+'</div>'+more(rows):empty)}
 const teams=[
 ['极智嘉','华东','区域服务与渠道交付','苏州服务中心','渠道服务经理、区域技术支持、项目交付经理','查看渠道培训、备件和驻场运维由谁承担，核对本人是否负责过集成商交接。','苏州启用'],
 ['极智嘉','全国','仓储渠道','神州数码合作','区域渠道经理、渠道售前、生态合作经理','从制造、零售仓项目核实谁引入客户、谁负责集成、谁完成验收。','神州数码'],
@@ -154,7 +197,11 @@ function visit(){
  const [key,arg]=location.hash.slice(1).split('?');route=['talent','updates','regions','overseas','library'].includes(key)?key:'models';params=new URLSearchParams(arg||'');if(route==='updates'&&params.get('topic')==='海外项目'){route='overseas';params.delete('topic')}limit=18;render();window.scrollTo(0,0);
 }
 function change(key,v,draw=false){
- if(key){if(v)params.set(key,v);else params.delete(key)}else params=new URLSearchParams();
+ if(key==='geo'){
+  route=v==='海外项目'?'overseas':'updates'
+  params.delete('market');params.delete('scope')
+  if(v==='国内项目')params.set('scope','cn')
+ }else if(key){if(v)params.set(key,v);else params.delete(key)}else{params=new URLSearchParams();if(route==='overseas')route='updates'}
  const args=params.toString();if(!offline&&!(route==='talent'&&named)){try{history.replaceState(null,'','#'+route+(args?'?'+args:''))}catch{}}limit=18;if(draw)render();else show();
 }
 app.addEventListener('input',e=>{if(e.target.id==='q')change('q',e.target.value)});

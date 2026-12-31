@@ -74,7 +74,9 @@ for group in read('data/talent.json'):
 
 assert set(lib)=={'studies','sourceLinks'}
 print('News by year',Counter(r['date'][:4] for r in news['items']))
-page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':read('data/talent.json')})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8'))
+sectors=read('data/sectors.json')
+assert all(u.startswith('https://') and label in ('快递分拣','仓储物流','工业制造','渠道与集成') for u,label in sectors.items())
+page=Path('reader.html').read_text('utf-8').replace('/*DATA*/',pack({'news':news,'lib':lib,'firms':read('data/talent.json'),'sectors':sectors})).replace('/*DESIGN*/',Path('design.css').read_text('utf-8')).replace('/*TALENT*/',Path('talent.js').read_text('utf-8'))
 out=ROOT/'dist'
 out.mkdir(exist_ok=True)
 (out/'index.html').write_text(page,'utf-8')
