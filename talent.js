@@ -130,7 +130,7 @@ function mapNavigation(active){
  return '<div class="map-nav" role="group" aria-label="人才地图视图">'+links.map(([id,href,label,n])=>'<a href="'+href+'" '+(id===active?'aria-current="page"':'')+'>'+directoryIcon(id)+label+(id==='firms'?'':' <span data-total="'+id+'">'+n+'</span>')+'</a>').join('')+'</div>'
 }
 function publicHeading(note,tab){
- return '<div class="tm-heading dir-heading"><div><h1>人才地图</h1><p class="meta">'+note+'</p></div><div class="tm-actions"><a class="biz-action" href="business.html">'+directoryIcon('contacts')+'企业联系方式</a></div></div>'+mapNavigation(tab)
+ return '<div class="tm-heading dir-heading"><div><h1>人才地图</h1><p class="meta">'+note+'<br><span style="color:#235d83">实名人才名单及个人联系方式由团队另行提供，仅供公司内部查阅。</span></p></div><div class="tm-actions"><a class="biz-action" href="business.html">'+directoryIcon('contacts')+'企业联系方式</a></div></div>'+mapNavigation(tab)
 }
 const domesticTotal=f=>f.markets['国内及跨区']||0
 const foreignTotal=f=>f.amount-domesticTotal(f)
