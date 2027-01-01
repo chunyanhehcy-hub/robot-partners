@@ -88,20 +88,56 @@ function projectsFor(org){
  }
  return orgProjects.get(org)||[]
 }
+// Thin, locally drawn symbols for navigation and industry labels.
+const directorySymbols={
+ firms:'M3 21h18M5 21V4h10v17m0-12h4v12M8 8h1m2 0h1m-4 4h1m2 0h1m-4 4h1m2 0h1',
+ projects:'M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM7 15l3-3 3 2 4-4',
+ regions:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ contacts:'M6 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1M3 8h4m-4 8h4m8-7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M9 17c.6-4 6.4-4 7 0',
+ parcel:'m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5V13',
+ storage:'M2 21V8l10-5 10 5v13M6 21V10h12v11M6 14h12M6 18h12',
+ conveyor:'M5 14h14a3 3 0 0 1 0 6H5a3 3 0 1 1 0-6M7 14V4h10v10m-5-10v4M6 17h.1m5.9 0h.1m5.9 0h.1',
+ network:'M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zm-3-6v3m-6 3v-3h12v3',
+ arm:'M3 21h12M6 21l2-7m4 7-1-7M7 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0m1-2L14 4a2.5 2.5 0 1 1 3 3l-5 6m5-7 3 4-2 2m2-2 2 2',
+ vehicle:'M3 17v-5l3-7h12l3 7v5H3Zm1-6h16M6 14h1m10 0h1M5 17v2m14-2v2',
+ factory:'M3 21V10l6 3V8l6 3V3h4l2 18H3Zm4-4h1m3 0h1m3 0h1',
+ battery:'M4 6h15v12H4zM22 10v4M12 9l-2 3h3l-2 3',
+ chemistry:'M9 3h6m-5 0v7l-6 9a1.4 1.4 0 0 0 1.3 2h13.4a1.4 1.4 0 0 0 1.3-2l-6-9V3m-6 12h8',
+ check:'M4 12l5 5L20 6'
+}
+const directoryIcon=key=>'<svg class="dir-icon" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="'+directorySymbols[key]+'"/></svg>'
+function industryMark(x){
+ const key=({'快递分拣':'parcel','电商与仓储':'storage','物流设备':'conveyor','集成商与渠道':'network','机器人与装备':'arm','汽车工厂':'vehicle','动力电池':'battery','化工':'chemistry'})[Object.keys(x.segments)[0]]||'factory'
+ return '<span class="dir-industry" data-symbol="'+key+'">'+directoryIcon(key)+'</span>'
+}
+function directoryFilters(firms,extra,options,open,tabs){
+ const active=extra.filter(([k])=>params.get(k)&&!(k==='markets'&&params.get(k)==='国内及跨区'))
+ if(directionNames[params.get('lanes')])active.unshift(['lanes','合作方向'])
+ const tokens=active.map(([k,label])=>'<button class="tm-token" data-key="'+k+'" data-v="" aria-label="移除'+label+'筛选">'+esc(k==='lanes'?directionNames[params.get(k)]:params.get(k))+' <span>×</span></button>').join('')
+ const count=firms.reduce((sum,x)=>sum+x.amount,0)
+ const note='<span id="dir-matches">'+firms.length+' 家企业 · '+count+' 条线索</span>'
+ app.innerHTML='<section class="tm-view dir-view">'+publicHeading(note,'firms')+
+ '<div class="tm-sheet"><div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search('搜企业、项目或电话')+'</label>'+
+ select('segments','全部行业',options(3))+select('areas','全部区域',options(2))+
+ '<button id="tmToggle" aria-label="更多筛选" aria-controls="extraFilters" aria-expanded="'+open+'">'+filterIcon+'<span>更多筛选</span>'+(active.length?'<b>'+active.length+'</b>':'')+'</button></div>'+
+ '<div id="extraFilters"'+(open?'':' hidden')+'><div class="tm-tabs"><div role="group" aria-label="合作方向">'+tabs+'</div></div><div class="tm-extra">'+extra.map(([k,l,values])=>'<label>'+l+select(k,'全部'+l,values)+'</label>').join('')+'</div></div>'+
+ '<div class="dir-bar">'+marketButtons()+'<div class="tm-active" id="tmActive"'+(params.toString()?'':' hidden')+'><button class="tm-reset" data-clear>清空筛选</button></div></div>'+
+ (tokens?'<div class="tm-active dir-tokens">'+tokens+'</div>':'')+'</div>'+box+'</div></section>'
+}
+
 function mapNavigation(active){
  const links=[['firms','#talent','企业与组织',D.firms.length],['projects',trackPage(''),'项目跟踪',news.items.length],['regions','#regions','区域岗位',teams.length]]
- return '<div class="map-nav" role="group" aria-label="人才地图视图">'+links.map(([id,href,label,n])=>'<a href="'+href+'" '+(id===active?'aria-current="page"':'')+'>'+label+' <span data-total="'+id+'">'+n+'</span></a>').join('')+'</div>'
+ return '<div class="map-nav" role="group" aria-label="人才地图视图">'+links.map(([id,href,label,n])=>'<a href="'+href+'" '+(id===active?'aria-current="page"':'')+'>'+directoryIcon(id)+label+(id==='firms'?'':' <span data-total="'+id+'">'+n+'</span>')+'</a>').join('')+'</div>'
 }
 function publicHeading(note,tab){
- return '<div class="tm-heading"><div><h1>人才地图</h1><p class="meta">'+note+'</p></div><div class="tm-actions"><a class="biz-action" href="business.html">企业联系方式 →</a></div></div>'+mapNavigation(tab)
+ return '<div class="tm-heading dir-heading"><div><h1>人才地图</h1><p class="meta">'+note+'</p></div><div class="tm-actions"><a class="biz-action" href="business.html">'+directoryIcon('contacts')+'企业联系方式</a></div></div>'+mapNavigation(tab)
 }
 const domesticTotal=f=>f.markets['国内及跨区']||0
 const foreignTotal=f=>f.amount-domesticTotal(f)
 const orgCountShown=f=>params.get('markets')?f.markets[params.get('markets')]||0:params.get('scope')==='abroad'?foreignTotal(f):f.amount
 function marketButtons(){
  const active=params.get('scope')==='abroad'||['中国企业出海','海外本地企业'].includes(params.get('markets'))?'abroad':params.get('markets')==='国内及跨区'?'cn':''
- const total=D.firms.reduce((n,f)=>n+domesticTotal(f),0),all=D.firms.reduce((n,f)=>n+f.amount,0)
- return '<div class="tm-coverage market-pick" role="group" aria-label="市场范围">'+[['','全部'],['cn','国内及跨区 '+total],['abroad','海外 '+(all-total)]].map(([k,t])=>'<button type="button" data-key="coverage" data-v="'+k+'" aria-pressed="'+(active===k)+'">'+t+'</button>').join('')+'<button type="button" data-key="withBiz" aria-pressed="'+!!params.get('withBiz')+'" data-v="'+(params.get('withBiz')?'':'yes')+'">有企业渠道</button><span>国内优先 · 数字为线索数</span></div>'
+ return '<div class="tm-coverage market-pick"><div role="group" aria-label="市场范围">'+[['','全部'],['cn','国内及跨区'],['abroad','海外']].map(([k,t])=>'<button type="button" data-key="coverage" data-v="'+k+'" aria-pressed="'+(active===k)+'">'+t+'</button>').join('')+'</div><button type="button" class="dir-biz" data-key="withBiz" aria-pressed="'+!!params.get('withBiz')+'" data-v="'+(params.get('withBiz')?'':'yes')+'">'+directoryIcon('check')+'有联系方式</button></div>'
 }
 function projectSummary(org){
  const rows=projectsFor(org)
@@ -120,7 +156,7 @@ function trackQuestion(r){
 function projectHome(){
  const orgs=D.firms.map(f=>f.org).filter(o=>projectsFor(o).length||o===params.get('org')).sort((a,b)=>a.localeCompare(b,'zh-CN'))
  const stages=['招标','中标','签约','订单','试点','交付','验收','投产','扩建','发布']
- app.innerHTML='<section class="tm-view">'+publicHeading('从公开项目查找相关企业与岗位方向。个人分工需另行核实。','projects')+
+ app.innerHTML='<section class="tm-view dir-tracking">'+publicHeading('按公开项目查找企业与岗位','projects')+
  '<div class="tm-sheet"><div class="tm-pad"><div class="tm-tools"><label class="tm-search">'+searchIcon+search('搜企业、项目、地点或岗位')+'</label>'+select('org','全部企业',orgs)+select('stage','全部阶段',stages)+clearBtn+'</div></div>'+
  '<div class="tm-coverage market-pick">'+['全部项目','国内项目','海外项目'].map((t,i)=>'<button data-key="where" data-v="'+(i?t:'')+'" aria-pressed="'+((params.get('where')||'')===(i?t:''))+'">'+t+'</button>').join('')+'<span id="status">上次检索　'+stamp()+'（北京时间）</span></div>'+box+'</div><div class="tm-foot">按参与方名称关联企业，岗位方向为寻访建议。项目进展以原文为准。<a href="#updates">行业动态 →</a></div></section>'
 }
@@ -147,6 +183,7 @@ function talent(){
  else extra.push(['min','线索覆盖',['已达 3 人','不足 3 人']])
  const active=extra.filter(([k])=>params.get(k))
  const tabs=[['','全部方向'],...Object.entries(directionNames)].map(([k,n])=>'<button type="button" data-key="'+keys[0]+'" data-v="'+k+'" aria-pressed="'+((params.get(keys[0])||'')===k)+'">'+n+'</button>').join('')
+ if(!named)return directoryFilters(firms,extra,options,open,tabs)
  const modeButton=(isP?'<button id="firms">企业与组织</button>':named?'<button id="names">人员联系方式</button>':'')+'<a class="biz-action" href="business.html">企业联系方式 →</a>'
  const file=named?'':mapNavigation('firms'),help=''
  const area=named?'<a href="#regions">区域项目索引 →</a>':''
@@ -172,7 +209,7 @@ function tmMetric(key,values){
 function tmNames(values,cap=2){
  let a=Object.keys(values).sort((k,l)=>values[l]-values[k])
  if(a.length>1)a=a.filter(x=>x!=='待核实')
- return esc(a.slice(0,cap).join('、'))+(a.length>cap?'<small>等 '+a.length+' 项</small>':'')
+ return esc(a.slice(0,cap).join('、'))
 }
 function memberList(org){
  if(!named)return ''
@@ -182,7 +219,7 @@ function memberList(org){
 const businessOf=org=>(D.business||[]).filter(c=>c.org===org)
 function directBiz(org){
  const a=businessOf(org)
- return a.map(c=>'<span class="comm-item"><small>'+esc(c.kind)+'</small>'+(c.type==='官网'?external(c.url,c.value+' ↗'):'<span class="comm-pair"><span>'+esc(c.value)+'</span><button type="button" class="comm-copy" data-value="'+esc(c.value)+'" aria-label="复制'+esc(c.org+c.type)+'">复制</button></span>')+'</span>').join('')||'<small>待补充</small>'
+ return a.map(c=>'<span class="comm-item" data-kind="'+esc(c.kind)+'"><small>'+esc(c.kind)+'</small>'+(c.type==='官网'?external(c.url,c.value+' ↗'):'<span class="comm-pair"><span>'+esc(c.value)+'</span><button type="button" class="comm-copy" data-value="'+esc(c.value)+'" aria-label="复制'+esc(c.org+c.type)+'">复制</button></span>')+'</span>').join('')||'<small aria-label="联系方式待补充">—</small>'
 }
 function firmPanels(){
  const term=(params.get('q')||'').trim().toLocaleLowerCase()
@@ -190,17 +227,19 @@ function firmPanels(){
  let f=fullRoster().filter(x=>(!exact||x.org===exact.org)&&(params.get('scope')!=='abroad'||foreignTotal(x)>0)&&(!params.get('withBiz')||businessOf(x.org).length)&&has('org',x.org)&&matches([x.org,...projectsFor(x.org).map(r=>r.title+' '+r.parties),...businessOf(x.org).flatMap(r=>[r.value,r.value.replace(/[^0-9]/g,''),r.purpose,r.channel,r.kind]),...['areas','segments','families','markets','tiers'].flatMap(k=>Object.keys(x[k])),...chainOf(x.org,Object.keys(x.lanes)[0],Object.keys(x.segments)[0])].join(' '))&&(!params.get('min')||(params.get('min')==='已达 3 人')===(orgCountShown(x)>=3))&&['lanes','markets','areas','segments','tiers','families','batches'].every(k=>!params.get(k)||(k==='batches'&&['原有名单','新增名单'].includes(params.get(k))?Object.keys(x.batches).some(s=>originalBatches.has(s)===(params.get(k)==='原有名单')):x[k][params.get(k)])))
  const foreignOnly=params.get('scope')==='abroad'||['中国企业出海','海外本地企业'].includes(params.get('markets'))
  f.sort((a,b)=>(foreignOnly?0:Number(!domesticTotal(a))-Number(!domesticTotal(b)))||orgCountShown(b)-orgCountShown(a)||a.org.localeCompare(b.org,'zh-CN'))
+ const counter=$('#dir-matches')
+ if(counter)counter.textContent=f.length+' 家企业'+(Array.from(params.keys()).every(k=>['markets','scope','withBiz','org','min'].includes(k))?' · '+f.reduce((n,x)=>n+orgCountShown(x),0)+' 条线索':'')
  const expanded=new Set(Array.from(document.querySelectorAll('.tm-firm[open]'),d=>d.dataset.org))
- const table=tmGrid('tm-companies',['企业 / 行业','职能 / 区域','近期项目与进展','企业联系方式','线索数',''],f.map(x=>{
+ const table=tmGrid('tm-companies',['企业','主要职能与区域','最新项目','公开联系方式','线索',''],f.map(x=>{
   const c=chainOf(x.org,Object.keys(x.lanes)[0],Object.keys(x.segments)[0])
   const cases=companyCases(x.org)+(typeof meetingLink==='function'?meetingLink(x.org):'')+(typeof researchLink==='function'?researchLink(x.org):'')
   const areas=Object.keys(x.areas).sort((a,b)=>x.areas[b]-x.areas[a]).filter(a=>a!=='待核实')
-  const area=esc(areas.slice(0,2).join('、')||'待核实')+(areas.length>2?'<small>等 '+areas.length+' 区</small>':'')
+  const area=esc(areas.slice(0,2).join('、')||'待核实')
   const jobs=projectsFor(x.org),recent=jobs[0]
-  const project=recent?'<span class="org-project"><small>'+esc(recent.date)+' · '+esc(recent.stage)+'</small><a href="'+trackPage(x.org)+'">'+esc(recent.title)+'</a></span>':'<span class="org-project"><small>暂无关联动态</small></span>'
+  const project=recent?'<span class="org-project"><span class="dir-milestone"><span class="stage" data-stage="'+esc(recent.stage)+'">'+esc(recent.stage)+'</span><time>'+esc(recent.date)+'</time></span><a href="'+trackPage(x.org)+'">'+esc(recent.title)+'</a></span>':'<span class="org-project dir-none"><small aria-label="暂无关联动态">—</small></span>'
   const links=(named?'<button data-showorg="'+esc(x.org)+'">查看该企业人选</button>':'')+cases
-  return '<article><details class="tm-fold tm-firm" data-org="'+esc(x.org)+'"'+(expanded.has(x.org)||params.get('org')===x.org?' open':'')+'><summary class="tm-rail"><span class="org-label"><strong>'+esc(x.org)+'</strong><small>'+tmNames(x.segments)+'</small></span><span class="org-role">'+tmNames(x.families,1)+'<small>'+area+'</small></span>'+project+'<span class="org-comm">'+directBiz(x.org)+'</span><b>'+orgCountShown(x)+'</b>'+caret+'</summary>'+
-  '<div class="tm-body"><div class="tm-columns"><section><h3>建议走访顺序</h3>'+road(c)+'<p>'+esc(c[3])+'</p></section><section><h3>企业全部线索</h3><dl>'+tmMetric('团队职能',x.families)+tmMetric('岗位层级',x.tiers)+tmMetric('区域分布',x.areas)+tmMetric('合作方向',Object.fromEntries(Object.entries(x.lanes).map(([k,v])=>[lanes[k],v])))+tmMetric('来源批次',x.batches)+'</dl></section></div>'+projectSummary(x.org)+(businessOf(x.org).length?'<a class="deep" href="business.html#'+encodeURIComponent(x.org)+'">该企业的公开商务入口 →</a>':'<small>企业商务入口待核实</small>')+memberList(x.org)+(links?'<div class="row">'+links+'</div>':'')+'</div></details></article>'
+  return '<article><details class="tm-fold tm-firm" data-org="'+esc(x.org)+'"'+(expanded.has(x.org)||params.get('org')===x.org?' open':'')+'><summary class="tm-rail"><span class="org-label">'+industryMark(x)+'<span><strong>'+esc(x.org)+'</strong><small>'+tmNames(x.segments)+'</small></span></span><span class="org-role">'+tmNames(x.families,1)+'<small>'+area+'</small></span>'+project+'<span class="org-comm'+(businessOf(x.org).length?'':' dir-none')+'">'+directBiz(x.org)+'</span><b class="dir-count" aria-label="'+orgCountShown(x)+' 条线索">'+orgCountShown(x)+'</b>'+caret+'</summary>'+
+  '<div class="tm-body"><div class="tm-columns"><section><h3>建议走访顺序</h3>'+road(c)+'<p>'+esc(c[3])+'</p></section><section><h3>企业全部线索</h3><dl>'+tmMetric('团队职能',x.families)+tmMetric('岗位层级',x.tiers)+tmMetric('区域分布',x.areas)+tmMetric('行业分布',x.segments)+tmMetric('合作方向',Object.fromEntries(Object.entries(x.lanes).map(([k,v])=>[lanes[k],v])))+tmMetric('来源批次',x.batches)+'</dl></section></div>'+projectSummary(x.org)+(businessOf(x.org).length?'<a class="deep" href="business.html#'+encodeURIComponent(x.org)+'">该企业的公开商务入口 →</a>':'<small>企业商务入口待核实</small>')+memberList(x.org)+(links?'<div class="row">'+links+'</div>':'')+'</div></details></article>'
  }).join(''))
  return tmStats(f,'企业与组织')+(f.length?table:empty)
 }
@@ -315,6 +354,7 @@ app.addEventListener('click',event=>{
 
 document.addEventListener('click',async ev=>{
  const b=ev.target.closest('button[data-value]');if(!b)return
+ ev.preventDefault()
  const v=b.dataset.value,orig=b.textContent
  try{
   try{await navigator.clipboard.writeText(v)}
