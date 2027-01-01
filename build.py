@@ -123,6 +123,6 @@ out=ROOT/'dist'
 out.mkdir(exist_ok=True)
 (out/'index.html').write_text(page,'utf-8')
 (out/'news.json').write_text(pack(news),'utf-8')
-for name in ['business.html','industry.pdf','reader.pdf','guide.pdf','favicon.svg','ubtech.svg','hero.mp4','hero.jpg']:
+for name in ['contacts.html','business.html','industry.pdf','reader.pdf','guide.pdf','favicon.svg','ubtech.svg','hero.mp4','hero.jpg']:
     shutil.copyfile('assets/'+name,out/name)
 emit('yes')
