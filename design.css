@@ -304,7 +304,7 @@ nav a{white-space:nowrap}
 
 .tm-actions .biz-action{background:#005eb8;color:#fff;font-size:16px;border-radius:8px;display:inline-flex;padding:10px 15px;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap;font-weight:600}
 .tm-actions .biz-action:hover{background:#004a92}
-.tm-directory.tm-companies .tm-rail{grid-template-columns:1.12fr .75fr 1fr .8fr 1.76fr 74px 18px}
+.tm-directory.tm-companies .tm-rail{grid-template-columns:1.06fr 1fr 1.72fr 1.35fr 60px 18px}
 .tm-companies .tm-rail .org-comm{text-align:left;overflow-wrap:anywhere}
 .tm-companies .tm-rail .org-comm small{display:block;margin:0;font-size:13px}
 .comm-item{display:block}.comm-item+.comm-item{margin-top:7px}
@@ -317,3 +317,39 @@ button.comm-copy{background:#f0f6fd;font-size:13px;border:1px solid #d4e1f2;bord
 .tm-companies .tm-rail .org-comm{grid-column:1/-1;grid-row:4;margin-top:7px;display:flex;flex-wrap:wrap;gap:7px 20px}
 .tm-companies .tm-rail .comm-item{margin:0}.tm-heading:has(.local-only){flex-wrap:wrap}.tm-heading:has(.local-only) .tm-actions{max-width:100%}
 }
+
+/* Company and project directory */
+.map-nav,.map-nav a,.news-orgs,.map-related>div,.mp-roles>div{display:flex;align-items:center}
+.map-nav{width:fit-content;max-width:100%;border-radius:11px;background:#e5edf7;padding:4px;gap:4px;margin:0 0 18px}
+.map-nav a{gap:9px;padding:8px 16px;border-radius:8px;line-height:1.5;color:#345470;font-weight:550;text-decoration:none}
+.map-nav a[aria-current=page]{background:#fff;color:#0058af;box-shadow:0 1px 5px #103c7020}
+.map-nav a:hover{color:#0057a8;background:#f8fbff}
+.map-nav a span{font-size:14px;color:#56728c;font-variant-numeric:tabular-nums}
+.market-pick{gap:8px}.market-pick button{padding:5px 12px}
+.tm-companies .org-label small,.tm-companies .org-role small,.tm-companies .org-project small{display:block;margin:2px 0 0;font-size:14px}
+.tm-companies .org-role small small,.tm-companies .org-label small small{display:inline;margin-left:4px}
+.tm-companies .org-project{line-height:1.55;font-size:15px}.tm-companies .org-project a{display:inline-block;margin-top:3px;color:#07589f}
+.tm-companies .tm-rail>.org-comm,.tm-companies .tm-rail>.org-role,.tm-companies .tm-rail>.org-label{min-width:0;overflow-wrap:anywhere}
+.tm-companies .tm-rail>.org-comm{font-size:15px}.tm-companies .tm-rail>.org-comm small{font-size:14px}
+.map-related{border-top:1px solid #dce7f2;margin:16px 0;padding-top:14px}
+.map-related>div{gap:8px 14px;flex-wrap:wrap;font-size:15px;margin-bottom:8px}.map-related>div:first-child{justify-content:space-between}
+.map-related time,.map-project time{color:#536c88;font-variant-numeric:tabular-nums}.news-orgs{flex-wrap:wrap;gap:5px 16px}
+.map-project{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:28px;padding:24px;border-top:1px solid #dce5ef;line-height:1.7}
+.mp-fact .dispatch-meta{flex-wrap:wrap;display:flex;gap:6px 15px;font-size:14px;align-items:center;color:#42617e}
+.mp-fact h3{font-size:20px;margin:8px 0;line-height:1.5}.mp-fact h3 a{color:#0d3259}.mp-fact p{color:#3f5872;margin:0 0 8px}
+.mp-roles{padding:2px 0 2px 22px;border-left:2px solid #dfeaf7;font-size:15px}.mp-roles strong{display:block;margin:4px 0}.mp-roles small{color:#526e87}
+.mp-roles p{color:#4a627d}.mp-roles>div{flex-wrap:wrap;gap:6px 15px;margin-top:10px}.mp-fact>a{font-size:14px}
+@media(max-width:960px) and (min-width:761px){
+.tm-directory.tm-companies .tm-rail{grid-template-columns:1fr .9fr 1.45fr 1.3fr 49px 16px;gap:10px}}
+@media(max-width:760px){
+.map-nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:12px;gap:2px}
+.map-nav a{justify-content:center;padding:9px 0;gap:4px;font-size:14px}.map-nav a span{font-size:13px}
+.tm-companies summary.tm-rail>.org-label{grid-area:1/1/2/2}.tm-companies summary.tm-rail>.org-role{grid-area:2/1/3/2}
+.tm-companies summary.tm-rail>.org-project{display:block;grid-area:3/1/4/-1;margin-top:4px}
+.tm-companies summary.tm-rail>b,.tm-companies summary.tm-rail>svg{grid-row:1/3}
+.tm-companies .org-label small,.tm-companies .org-role small{display:inline;margin-left:10px}
+.tm-companies .tm-rail>.org-comm{margin:5px 0 0;gap:5px 14px}.market-pick button{padding:5px 8px;white-space:nowrap}
+.map-project{grid-template-columns:1fr;padding:16px;gap:14px}.mp-roles{padding-left:12px}.mp-fact h3{font-size:18px}
+.map-related>div{gap:4px 10px}.map-related>div:not(:first-child) a{width:100%}
+}
+@media(max-width:405px){.map-nav a{flex-wrap:wrap;line-height:1.3;font-size:13px;gap:2px}.map-nav a span{font-size:12px}}
